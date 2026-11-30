@@ -2838,6 +2838,13 @@ QtObject {
             subPage: "session"
         },
         {
+            label: qsTr("Media speed"),
+            description: qsTr("Playback speed multiplier for animated session media"),
+            section: qsTr("Session"),
+            pageIdx: 7,
+            subPage: "session"
+        },
+        {
             label: qsTr("Enabled"),
             description: qsTr("Pixels dragged before the sidebar opens"),
             section: qsTr("Sidebar"),
@@ -3430,6 +3437,33 @@ QtObject {
         {
             label: qsTr("Wallpaper scaling"),
             description: qsTr("How the wallpaper image fits the screen"),
+            section: qsTr("Wallpaper Settings"),
+            pageIdx: 0,
+            subPage: "wallpaperSettings"
+        },
+        {
+            label: qsTr("Span across screens"),
+            description: qsTr("Draw one picture over the whole desktop instead of the same crop on every screen"),
+            section: qsTr("Wallpaper Settings"),
+            pageIdx: 0,
+            subPage: "wallpaperSettings"
+        },
+        {
+            label: qsTr("Enable per-screen wallpapers"),
+            description: qsTr("Give any monitor its own picture and scaling; the others keep the shared wallpaper"),
+            section: qsTr("Wallpaper Settings"),
+            pageIdx: 0,
+            subPage: "wallpaperSettings"
+        },
+        {
+            label: qsTr("Scaling"),
+            description: qsTr("How this monitor's picture fits its screen"),
+            section: qsTr("Wallpaper Settings"),
+            pageIdx: 0,
+            subPage: "wallpaperSettings"
+        },
+        {
+            label: qsTr("Reset per-screen wallpapers"),
             section: qsTr("Wallpaper Settings"),
             pageIdx: 0,
             subPage: "wallpaperSettings"
