@@ -7,13 +7,17 @@ import Caelestia.Components
 import Caelestia.Services
 import qs.components
 import qs.services
+import "MusicScene.js" as MusicScene
 
 Item {
     id: root
 
     required property ShellScreen screen
+    readonly property bool circularModeActive: Config.background.visualiser.immersiveMusic
+        && (Players.active?.isPlaying ?? false)
+        && MusicScene.hasMediaShape(DesktopLayout.widgets, DesktopLayout.positions, Screens.screens, root.screen?.name ?? "")
     readonly property bool windowHidesVisualiser: Kwin.windowHidesDesktopWidgets(root.screen ? root.screen.name : "", Config.background.visualiser.hideOnAllMonitors)
-    readonly property bool shouldBeActive: Config.background.visualiser.enabled && !Audio.muted && !(GameMode.enabled && GlobalConfig.utilities.gameMode.disableVisualizer) && (!Config.background.visualiser.autoHide || !windowHidesVisualiser)
+    readonly property bool shouldBeActive: Config.background.visualiser.enabled && !circularModeActive && !Audio.muted && !(GameMode.enabled && GlobalConfig.utilities.gameMode.disableVisualizer) && (!Config.background.visualiser.autoHide || !windowHidesVisualiser)
     property real offset: shouldBeActive ? 0 : screen.height * 0.2
     readonly property var barWrapper: {
         let name = root.screen ? root.screen.name : undefined;
@@ -51,7 +55,7 @@ Item {
                     anchors.topMargin: Config.bar.position === "top" ? root.barExclusiveZone : Config.border.thickness
                     anchors.bottomMargin: Config.bar.position === "bottom" ? root.barExclusiveZone : Config.border.thickness
                     values: Audio.cava?.values ?? []
-                    sideWidth: 0.4
+                    sideWidth: Math.max(0, Math.min(0.5, (1 - Config.background.visualiser.centerGap) / 2))
                     primaryColor: Qt.alpha(Colours.palette.m3primary, 0.7)
                     secondaryColor: Qt.alpha(Colours.palette.m3inversePrimary, 0.7)
                     rounding: Tokens.rounding.medium
