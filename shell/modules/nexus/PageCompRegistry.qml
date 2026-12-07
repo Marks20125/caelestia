@@ -133,6 +133,17 @@ QtObject {
             }
 
             Page {
+                key: "performance"
+                label: qsTr("Performance")
+                icon: "speed"
+                section: qsTr("Theme")
+                status: PerformancePresets.hasSnapshot ? qsTr("Preset active — restore available") : qsTr("Visual presets")
+                description: qsTr("Quality and performance presets for transparency, blur, animations and the compositor's effects")
+                keywords: ["performance", "preset", "graphics", "quality", "blur", "transparency", "animations", "fps"]
+                component: Component { PerformancePage {} }
+            }
+
+            Page {
                 key: "nexusSettings"
                 label: qsTr("Nexus settings")
                 icon: "tune"
@@ -488,6 +499,17 @@ QtObject {
                 description: qsTr("Nearby file sharing over Wi-Fi and Bluetooth to Android and Linux devices")
                 keywords: ["bluetooth", "nearby", "file sharing", "send file", "receive file", "android"]
                 component: Component { QuickSharePage {} }
+            }
+
+            Page {
+                key: "clipboard"
+                label: qsTr("Clipboard")
+                icon: "content_paste"
+                section: qsTr("Tools")
+                status: qsTr("History limit, clear confirmation, and default panel")
+                description: qsTr("Clipboard history panel, bar icon, and Meta+V target")
+                keywords: ["clipboard", "history", "paste", "cliphist", "bar", "launcher"]
+                component: Component { ClipboardPage {} }
             }
 
             Page {

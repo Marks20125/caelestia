@@ -37,8 +37,6 @@ PageBase {
             "updateIndicator": { icon: "update", name: qsTr("Updates"), category: "system" },
             "clock": { icon: "schedule", name: qsTr("Clock"), category: "system" },
             "statusIcons": { icon: "wifi", name: qsTr("Status icons"), category: "system" },
-            "kbLayoutIndicator": { icon: "keyboard", name: qsTr("Keyboard layout"), category: "system" },
-            "notificationsIndicator": { icon: "notifications", name: qsTr("Notifications"), category: "system" },
             "perfCpu": { icon: "memory", name: qsTr("CPU"), category: "sensors", available: Cpu.name.length > 0, unavailableText: qsTr("CPU sensor not detected") },
             "perfMemory": { icon: "memory_alt", name: qsTr("Memory"), category: "sensors" },
             "perfStorage": { icon: "hard_disk", name: qsTr("Storage"), category: "sensors" },
@@ -52,7 +50,8 @@ PageBase {
             "keepawake": { icon: "coffee", name: qsTr("Keep Awake"), category: "utilities" },
             "notes": { icon: "sticky_note_2", name: qsTr("Notes"), category: "utilities" },
             "performance": { icon: "speed", name: qsTr("Performance"), category: "utilities" },
-            "weather": { icon: "cloud", name: qsTr("Weather"), category: "utilities" }
+            "weather": { icon: "cloud", name: qsTr("Weather"), category: "utilities" },
+            "statusIcon:clipboard": { icon: "content_paste", name: qsTr("Clipboard"), category: "utilities" }
         };
 
         // Plugin widgets add themselves here; built-in ids win on collision.

@@ -1149,6 +1149,34 @@ QtObject {
             subPage: "calendar"
         },
         {
+            label: qsTr("Default clipboard"),
+            description: qsTr("Which clipboard panel Meta+V opens"),
+            section: qsTr("Clipboard"),
+            pageIdx: 5,
+            subPage: "clipboard"
+        },
+        {
+            label: qsTr("Bar status icon"),
+            description: qsTr("Show the clipboard icon in the bar status pill"),
+            section: qsTr("Clipboard"),
+            pageIdx: 5,
+            subPage: "clipboard"
+        },
+        {
+            label: qsTr("Max clipboard entries"),
+            description: qsTr("Number of copied items kept in history"),
+            section: qsTr("Clipboard"),
+            pageIdx: 5,
+            subPage: "clipboard"
+        },
+        {
+            label: qsTr("Confirm clear"),
+            description: qsTr("Ask before clearing the clipboard history"),
+            section: qsTr("Clipboard"),
+            pageIdx: 5,
+            subPage: "clipboard"
+        },
+        {
             label: qsTr("Enabled"),
             description: qsTr("Reveal when the cursor reaches the screen edge"),
             section: qsTr("Dashboard"),
@@ -1999,14 +2027,14 @@ QtObject {
         },
         {
             label: qsTr("Enabled"),
-            description: qsTr("Classic: the session buttons under the search field. Modern: your profile picture on top of the launcher, with the session menu in the top right corner"),
+            description: qsTr("Modern brings flair while Classic keeps minimalism."),
             section: qsTr("Launcher"),
             pageIdx: 2,
             subPage: "launcher"
         },
         {
             label: qsTr("Launcher style"),
-            description: qsTr("Classic: the session buttons under the search field. Modern: your profile picture on top of the launcher, with the session menu in the top right corner"),
+            description: qsTr("Modern brings flair while Classic keeps minimalism."),
             section: qsTr("Launcher"),
             pageIdx: 2,
             subPage: "launcher"
@@ -2065,28 +2093,35 @@ QtObject {
         },
         {
             label: qsTr("Browse apps when search is empty"),
-            description: qsTr("Show the categorized app grid in the launcher when the search field is empty"),
+            description: qsTr("Show the categorized app grid in the launcher when the search field is empty."),
+            section: qsTr("Launcher"),
+            pageIdx: 2,
+            subPage: "launcher"
+        },
+        {
+            label: qsTr("Search the system with KRunner"),
+            description: qsTr("See system-wide results without typing >search."),
             section: qsTr("Launcher"),
             pageIdx: 2,
             subPage: "launcher"
         },
         {
             label: qsTr("App browser layout"),
-            description: qsTr("Default: a sidebar of categories next to the apps. Simple: full-width app grid with favourites on top. Compact: vertical list of apps like search results"),
+            description: qsTr("Default gives categories, Simple gives all apps & Compact follows minimalism."),
             section: qsTr("Launcher"),
             pageIdx: 2,
             subPage: "launcher"
         },
         {
             label: qsTr("Truncated app names"),
-            description: qsTr("How to show app names that are too long for the tile: a hover tooltip, shrinking the icon to make room for a second line, or flipping the icon away to show the full name"),
+            description: qsTr("Chooste how to show app names that are too long for the tile."),
             section: qsTr("Launcher"),
             pageIdx: 2,
             subPage: "launcher"
         },
         {
             label: qsTr("Show power menu"),
-            description: qsTr("Show the quick session controls (shutdown, sleep, logout): under the search field in the classic style, in the top right menu in the modern one"),
+            description: qsTr("Shutdown, sleep, logout, restart right from the launcher."),
             section: qsTr("Launcher"),
             pageIdx: 2,
             subPage: "launcher"
@@ -2121,20 +2156,6 @@ QtObject {
         {
             label: qsTr("Drag threshold"),
             description: qsTr("Pixels dragged before the launcher opens"),
-            section: qsTr("Launcher"),
-            pageIdx: 2,
-            subPage: "launcher"
-        },
-        {
-            label: qsTr("Max clipboard entries"),
-            description: qsTr("Number of copied items kept in history"),
-            section: qsTr("Launcher"),
-            pageIdx: 2,
-            subPage: "launcher"
-        },
-        {
-            label: qsTr("Confirm clear"),
-            description: qsTr("Ask before clearing the clipboard history"),
             section: qsTr("Launcher"),
             pageIdx: 2,
             subPage: "launcher"
