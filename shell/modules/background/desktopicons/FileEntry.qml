@@ -4,11 +4,11 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import Caelestia.Config
+import Caelestia.Images
 import qs.components
 import qs.services
 import qs.utils
 
-// One file in ~/Desktop: its metadata, what to show for it and how to open it.
 Scope {
     id: root
 
@@ -19,16 +19,18 @@ Scope {
     required property var fileModified
     required property var fileSize
 
+    property string registeredName: ""
     readonly property string key: DesktopLayout.fileKey(fileName)
     readonly property string path: filePath.replace("file://", "")
     readonly property string url: "file://" + path.split("/").map(encodeURIComponent).join("/")
     readonly property bool isDesktopFile: fileName.toLowerCase().endsWith(".desktop")
     readonly property string kind: fileIsDir ? "dir" : "file"
-    // Rough type for "Sort by type": launchers together, then by extension.
-    readonly property string typeName: isDesktopFile ? " application" : fileIsDir ? "" : fileSuffix.toLowerCase()
+    readonly property string ext: fileIsDir ? "" : fileSuffix.toLowerCase().split(".").pop()
+    readonly property bool isImage: !fileIsDir && ["png", "jpg", "jpeg", "gif", "svg", "webp", "bmp"].includes(ext)
+    readonly property bool showPreviews: DesktopLayout.showPreviews
+    readonly property string typeName: isDesktopFile ? " application" : fileIsDir ? "" : ext
 
     property string desktopName: ""
-    // The Name key the label was read from, e.g. "Name[zh_CN]".
     property string desktopNameKey: "Name"
     property bool desktopNameFound: false
     property string desktopIcon: ""
@@ -58,10 +60,9 @@ Scope {
             return "folder";
         if (isDesktopFile)
             return desktopIcon || desktopEntry?.icon || "application-x-executable";
-        const ext = fileSuffix.toLowerCase();
         if (ext === "pdf")
             return "application-pdf";
-        if (["png", "jpg", "jpeg", "gif", "svg", "webp", "bmp"].includes(ext))
+        if (isImage)
             return "image-x-generic";
         if (["mp4", "mkv", "webm", "avi", "mov"].includes(ext))
             return "video-x-generic";
@@ -74,14 +75,13 @@ Scope {
         return "text-x-generic";
     }
 
-    // Launcher icon name or absolute path, empty for plain files.
     readonly property string appIcon: isDesktopFile ? (desktopEntry?.icon || desktopIcon) : ""
 
-    // Extra paths to hand to gio launch alongside the launcher, kept between the
-    // trust check and the launch that follows it.
     property var pendingLaunchPaths: []
 
     function iconSource(materialYou: bool): string {
+        if (isImage && showPreviews)
+            return IUtils.urlForPath(path, Image.PreserveAspectCrop);
         const setBase = Qt.resolvedUrl(Quickshell.shellDir + "/assets/icons/yet-another-monochrome-icon-set");
         if (appIcon !== "") {
             if (appIcon.startsWith("/"))
@@ -98,11 +98,8 @@ Scope {
         return "image://icon/" + iconName;
     }
 
-    // Only icons served by the bundled monochrome set are glyphs that can be
-    // recoloured. An absolute path is a full-colour image: running the Colouriser over
-    // it flattens it into a single-colour silhouette, so it is shown as it is.
     function iconIsTintable(materialYou: bool): bool {
-        if (!materialYou)
+        if (!materialYou || (isImage && showPreviews))
             return false;
         return !(appIcon !== "" && appIcon.startsWith("/"));
     }
@@ -125,7 +122,6 @@ Scope {
         trustCheck.running = true;
     }
 
-    // Opens files with this launcher, as when they are dropped onto it.
     function launchWith(paths: var): void {
         if (!isDesktopFile)
             return;

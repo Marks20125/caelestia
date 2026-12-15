@@ -6,30 +6,30 @@
     <message>
       <location filename="../modules/nexus/pages/AboutPage.qml" line="+20"/>
       <source>Save shell.json as YAML</source>
-      <translation type="unfinished"/>
+      <translation>shell.json dosyasını YAML olarak kaydet</translation>
     </message>
     <message>
-      <location line="+2"/>
+      <location line="+4"/>
       <source>About</source>
       <translation>Hakkında</translation>
     </message>
     <message>
       <location line="+21"/>
       <source>Saved to shell.yaml</source>
-      <translation type="unfinished"/>
+      <translation>shell.yaml dosyasına kaydedildi</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Export failed</source>
-      <translation type="unfinished"/>
+      <translation>İhracat başarısız oldu</translation>
     </message>
     <message>
-      <location line="+58"/>
+      <location line="+50"/>
       <source>System</source>
       <translation>Sistem</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Hostname</source>
       <translation>Makine adı</translation>
     </message>
@@ -49,52 +49,52 @@
       <translation>Çekirdek</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+5"/>
       <source>Firmware</source>
       <translation>Ürün yazılımı</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+6"/>
       <source>Software</source>
       <translation>Yazılım</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Shell</source>
       <translation>Kabuk</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>CLI</source>
-      <translation type="unfinished"/>
+      <translation>CLI</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Quickshell</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Qt</source>
-      <translation type="unfinished"/>
+      <translation>Quickshell</translation>
     </message>
     <message>
       <location line="+5"/>
+      <source>Qt</source>
+      <translation>Qt</translation>
+    </message>
+    <message>
+      <location line="+6"/>
       <source>Plugins</source>
       <translation>Eklentiler</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <source>Enabled plugins</source>
-      <translation type="unfinished"/>
+      <location line="+1"/>
+      <source>%1 installed</source>
+      <translation>%1 kuruldu</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Advanced</source>
       <translation>Gelişmiş</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Debug Mode</source>
       <translation>Hata Ayıklama Kipi</translation>
     </message>
@@ -104,167 +104,177 @@
       <translation>Sorun giderme için ayrıntılı hata ayıklama günlüklerini etkinleştirir. Görüntülemek için &apos;caelestia shell -l&apos; komutunu çalıştırın.</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Export configuration</source>
-      <translation type="unfinished"/>
+      <translation>İhracat yapılandırması</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Exporting...</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Uninstall</source>
-      <translation type="unfinished"/>
+      <translation>İhracat yapılıyor...</translation>
     </message>
     <message>
       <location line="+7"/>
+      <source>Uninstall</source>
+      <translation>Kaldır</translation>
+    </message>
+    <message>
+      <location line="+4"/>
       <source>Uninstall Caelestia</source>
-      <translation type="unfinished"/>
+      <translation>Caelestia&apos;yı kaldır</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Checking for the uninstaller…</source>
-      <translation type="unfinished"/>
+      <translation>Kaldırıcı aranıyor…</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Remove the shell, its configs and its services</source>
-      <translation type="unfinished"/>
+      <translation>Kabuk, yapılandırmaları ve hizmetlerini kaldır</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>This install belongs to a package. Remove it with: %1</source>
-      <translation type="unfinished"/>
+      <translation>Bu kurulum bir pakete ait. Şununla kaldırın: %1</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>No uninstaller was found. Remove the install with your package manager.</source>
-      <translation type="unfinished"/>
+      <translation>Kaldırıcı bulunamadı. Kurulumu paket yöneticinizle kaldırın.</translation>
     </message>
   </context>
   <context>
     <name>AccessibilityPage</name>
     <message>
-      <location filename="../modules/nexus/pages/services/AccessibilityPage.qml" line="+19"/>
+      <location filename="../modules/nexus/pages/services/AccessibilityPage.qml" line="+21"/>
       <source>Magnifier</source>
-      <translation type="unfinished"/>
+      <translation>Büyüteç</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Load KWin&apos;s zoom effect (Meta+= by default)</source>
-      <translation type="unfinished"/>
+      <source>Zoom into part of the screen with Meta+=</source>
+      <translation>Meta+= ile ekranın bir bölümünü yakınlaştır</translation>
     </message>
     <message>
       <location line="+4"/>
-      <source>Invert colours</source>
-      <translation type="unfinished"/>
+      <source>Invert colors</source>
+      <translation>Renkleri ters çevir</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Load KWin&apos;s colour inversion effect</source>
-      <translation type="unfinished"/>
+      <source>Flip every color on screen</source>
+      <translation>Ekrandaki her rengi ters çevir</translation>
     </message>
     <message>
       <location line="+4"/>
-      <source>Colour filters</source>
-      <translation type="unfinished"/>
+      <source>Color filters</source>
+      <translation>Renk filtreleri</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Load KWin&apos;s colour blindness correction effect</source>
-      <translation type="unfinished"/>
+      <source>Correct for color blindness</source>
+      <translation>Renksöğütlüğü düzelt</translation>
     </message>
     <message>
       <location line="+6"/>
-      <source>The shell keeps the scale set below, whatever KDE&apos;s text size is</source>
-      <translation type="unfinished"/>
+      <source>The shell uses its own scale</source>
+      <translation>Kabuğun kendi ölçeği var</translation>
     </message>
     <message>
       <location line="+2"/>
-      <source>KDE&apos;s text is %1 pt, so the shell follows at %2%</source>
-      <translation type="unfinished"/>
+      <source>Following KDE at %1 pt (%2%)</source>
+      <translation>%1 pt (%2%) KDE&apos;yi takip ediyor</translation>
     </message>
     <message>
       <location line="+2"/>
-      <source>KDE is using its default text size, so the shell stays at 100%</source>
-      <translation type="unfinished"/>
+      <source>Following KDE&apos;s default size</source>
+      <translation>KDE&apos;nin varsayılan boyutunu takip ediyor</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Accessibility</source>
-      <translation type="unfinished"/>
+      <translation>Erişilebilirlik</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+9"/>
       <source>Text</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Follow system text size</source>
-      <translation type="unfinished"/>
+      <translation>Metin</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Match the text size set in KDE&apos;s settings</source>
-      <translation type="unfinished"/>
+      <source>KDE sets the base text size. The shell scale adjusts it further.</source>
+      <translation>KDE temel metin boyutunu ayarlar. Kabuk ölçeği bunu daha da ayarlar.</translation>
     </message>
     <message>
-      <location line="+10"/>
-      <source>Font scale</source>
-      <translation type="unfinished"/>
+      <location line="+4"/>
+      <source>KDE text size</source>
+      <translation>KDE metin boyutu</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Shell font scale</source>
+      <translation>Kabuk yazı tipi ölçeği</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Multiplier applied to every piece of text the shell draws</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+22"/>
-      <source>Motion</source>
-      <translation type="unfinished"/>
+      <source>Only affects the shell</source>
+      <translation>Sadece kabuğu etkiler</translation>
     </message>
     <message>
       <location line="+6"/>
+      <source>Motion</source>
+      <translation>Hareket</translation>
+    </message>
+    <message>
+      <location line="+3"/>
       <source>Reduce motion</source>
-      <translation type="unfinished"/>
+      <translation>Hareketi azalt</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Land every animation immediately instead of animating it</source>
-      <translation type="unfinished"/>
+      <translation>Her animasyonu anında yerleştir, animasyon yapma</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>Screen</source>
-      <translation type="unfinished"/>
+      <translation>Ekran</translation>
     </message>
     <message>
-      <location line="+25"/>
-      <source>These are KWin effects, so the shortcuts and the filter itself (protanopia, deuteranopia, ...) are set in System Settings -&gt; Accessibility. Switching one on here loads it for the session.</source>
-      <translation type="unfinished"/>
+      <location line="+1"/>
+      <source>Shortcuts and filter settings live in System Settings.</source>
+      <translation>Kısayollar ve filtre ayarları Sistem Ayarları&apos;nda bulunur.</translation>
     </message>
     <message>
-      <location line="+4"/>
+      <location line="+17"/>
+      <source>KDE accessibility settings</source>
+      <translation>KDE erişilebilirlik ayarları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Zoom, filters, and their shortcuts</source>
+      <translation>Yakınlaştırma, filtreler ve kısayolları</translation>
+    </message>
+    <message>
+      <location line="+6"/>
       <source>Screen reader</source>
-      <translation type="unfinished"/>
+      <translation>Ekran okuyucu</translation>
     </message>
     <message>
-      <location line="+20"/>
+      <location line="+17"/>
       <source>Orca is installed</source>
-      <translation type="unfinished"/>
+      <translation>Orca yüklü</translation>
     </message>
     <message>
       <location line="+0"/>
-      <source>Orca is not installed — install the orca package to use it</source>
-      <translation type="unfinished"/>
+      <source>Orca is not installed. Install the orca package to use it</source>
+      <translation>Orca yüklü değil. Kullanmak için orca paketini yükleyin</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Start Orca</source>
-      <translation type="unfinished"/>
+      <translation>Orca&apos;yı başlat</translation>
     </message>
   </context>
   <context>
@@ -272,205 +282,205 @@
     <message>
       <location filename="../modules/launcher/services/Actions.qml" line="+15"/>
       <source>Calculator</source>
-      <translation type="unfinished"/>
+      <translation>Hesap Makinesi</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Scheme</source>
-      <translation type="unfinished"/>
+      <translation>Şema</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kâğıdı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Variant</source>
-      <translation type="unfinished"/>
+      <translation>Varyant</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Random</source>
-      <translation type="unfinished"/>
+      <translation>Rastgele</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Light</source>
-      <translation type="unfinished"/>
+      <translation>Açık</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Dark</source>
-      <translation type="unfinished"/>
+      <translation>Koyu</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Shutdown</source>
-      <translation type="unfinished"/>
+      <translation>Kapat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Reboot</source>
-      <translation type="unfinished"/>
+      <translation>Yeniden Başlat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Logout</source>
-      <translation type="unfinished"/>
+      <translation>Çıkış Yap</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Lock</source>
-      <translation type="unfinished"/>
+      <translation>Kilit</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Sleep</source>
-      <translation type="unfinished"/>
+      <translation>Uyku</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Settings</source>
-      <translation type="unfinished"/>
+      <translation>Ayarlar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>What&apos;s New</source>
-      <translation type="unfinished"/>
+      <translation>Yeni Neler Var</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Emoji</source>
-      <translation type="unfinished"/>
+      <translation>Emoji</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Clipboard</source>
-      <translation type="unfinished"/>
+      <translation>Panoya Kopyala</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Windows</source>
-      <translation type="unfinished"/>
+      <translation>Pencereler</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Search Everything</source>
-      <translation type="unfinished"/>
+      <translation>Her Şeyi Ara</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Keybinds</source>
-      <translation type="unfinished"/>
+      <translation>Kısayollar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Animations</source>
-      <translation type="unfinished"/>
+      <translation>Animasyonlar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Do simple math equations (powered by Qalc)</source>
-      <translation type="unfinished"/>
+      <translation>Basit matematik denklemleri yap (Qalc ile çalışır)</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Change the current color scheme</source>
-      <translation type="unfinished"/>
+      <translation>Geçerli renk şemasını değiştir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Change the current wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Geçerli duvar kağıdını değiştir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Change the current scheme variant</source>
-      <translation type="unfinished"/>
+      <translation>Geçerli şema varyantını değiştir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to a random wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Rastgele duvar kağıdına geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Change the scheme to light mode</source>
-      <translation type="unfinished"/>
+      <translation>Şemayı açık moda değiştir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Change the scheme to dark mode</source>
-      <translation type="unfinished"/>
+      <translation>Şemayı koyu moda değiştir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Shutdown the system</source>
-      <translation type="unfinished"/>
+      <translation>Sistemi kapat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Reboot the system</source>
-      <translation type="unfinished"/>
+      <translation>Sistemi yeniden başlat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Log out of the current session</source>
-      <translation type="unfinished"/>
+      <translation>Mevcut oturumu kapat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Lock the current session</source>
-      <translation type="unfinished"/>
+      <translation>Mevcut oturumu kilitle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Suspend then hibernate</source>
-      <translation type="unfinished"/>
+      <translation>Askıya al ve ardından uyku moduna geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Configure the shell</source>
-      <translation type="unfinished"/>
+      <translation>Kabuk yapılandır</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Read the Caelestia release notes</source>
-      <translation type="unfinished"/>
+      <translation>Caelestia sürüm notlarını oku</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Pick an emoji to copy</source>
-      <translation type="unfinished"/>
+      <translation>Kopyalanacak bir emoji seç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>View clipboard history</source>
-      <translation type="unfinished"/>
+      <translation>Panoya geçmişi görüntüle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to another window</source>
-      <translation type="unfinished"/>
+      <translation>Başka bir pencereye geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Search files, places, web shortcuts and settings with KRunner</source>
-      <translation type="unfinished"/>
+      <translation>KRunner ile dosyaları, yerleri, web kısayollarını ve ayarları ara</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>View all keybinds</source>
-      <translation type="unfinished"/>
+      <translation>Tüm kısayolları görüntüle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch your animation style</source>
-      <translation type="unfinished"/>
+      <translation>Animasyon stilini değiştir</translation>
     </message>
     <message>
-      <location line="+23"/>
+      <location line="+37"/>
       <source>Unnamed</source>
       <translation>Adsız</translation>
     </message>
@@ -495,7 +505,7 @@
     <message>
       <location line="+39"/>
       <source>Enter the password for &quot;%1&quot;.</source>
-      <translation type="unfinished"/>
+      <translation>\&quot;%1\&quot; için şifreyi gir.</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -528,20 +538,20 @@
       <translation>Adını yayınlamayan bir ağı etkin olarak arar</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+9"/>
       <source>Security</source>
       <translation>Güvenlik</translation>
     </message>
     <message>
       <location line="+1"/>
       <location line="+6"/>
-      <source>WPA/WPA2/WPA3 Personal</source>
-      <translation>WPA/WPA2/WPA3 Kişisel</translation>
+      <source>WPA/WPA2/WPA3 personal</source>
+      <translation>WPA/WPA2/WPA3 kişisel</translation>
     </message>
     <message>
       <location line="+6"/>
-      <source>None (open)</source>
-      <translation>Yok (açık)</translation>
+      <source>Open network</source>
+      <translation>Ağ aç</translation>
     </message>
     <message>
       <location line="+48"/>
@@ -555,7 +565,7 @@
     </message>
     <message>
       <location line="+1"/>
-      <source>Connection failed — check the password</source>
+      <source>Connection failed. Check the password</source>
       <translation>Bağlantı başarısız — parolayı denetleyin</translation>
     </message>
     <message>
@@ -575,11 +585,114 @@
     </message>
   </context>
   <context>
+    <name>AddSessionEntryButton</name>
+    <message>
+      <location filename="../modules/nexus/common/AddSessionEntryButton.qml" line="+37"/>
+      <location line="+30"/>
+      <location line="+297"/>
+      <source>Session media</source>
+      <translation>Oturum medyası</translation>
+    </message>
+    <message>
+      <location line="-322"/>
+      <source>Add entry</source>
+      <translation>Giriş ekle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Add session entry</source>
+      <translation>Oturum girişi ekle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Add</source>
+      <translation>Ekle</translation>
+    </message>
+    <message>
+      <location line="+38"/>
+      <source>Predefined</source>
+      <translation>Önceden tanımlı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Custom</source>
+      <translation>Özel</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+261"/>
+      <source>Media</source>
+      <translation>Ortam</translation>
+    </message>
+    <message>
+      <location line="-231"/>
+      <source>All predefined entries are already in the menu</source>
+      <translation>Tüm önceden tanımlı girişler zaten menüde</translation>
+    </message>
+    <message>
+      <location line="+102"/>
+      <source>Add a custom session button with your own label, icon, and shell command.</source>
+      <translation>Kendi etiketin, simgen ve kabuk komutunla özel bir oturum düğmesi ekle.</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Label</source>
+      <translation>Etiket</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Button label</source>
+      <translation>Düğme etiketi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>e.g. Suspend</source>
+      <translation>Örn. Askıya al</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Icon</source>
+      <translation>Simge</translation>
+    </message>
+    <message>
+      <location line="+14"/>
+      <location line="+1"/>
+      <source>Material icon name</source>
+      <translation>Material simge adı</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <location line="+8"/>
+      <source>Command</source>
+      <translation>Komut</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>e.g. systemctl suspend</source>
+      <translation>Örn. systemctl suspend</translation>
+    </message>
+    <message>
+      <location line="+20"/>
+      <source>Add an image, SVG, GIF, WebP, or video slot to the session menu.</source>
+      <translation>Oturum menüsüne bir resim, SVG, GIF, WebP veya video ekle.</translation>
+    </message>
+    <message>
+      <location line="+31"/>
+      <source>Default (%1)</source>
+      <translation>Varsayılan (%1)</translation>
+    </message>
+    <message>
+      <location line="+19"/>
+      <source>Multimedia files (Images, GIFs, Videos)</source>
+      <translation>Çoklu ortam dosyaları (Resimler, GIF&apos;ler, Videolar)</translation>
+    </message>
+  </context>
+  <context>
     <name>AddShortcutDialog</name>
     <message>
       <location filename="../modules/nexus/pages/desktop/AddShortcutDialog.qml" line="+59"/>
-      <source>Add Custom Shortcut</source>
-      <translation>Özel Kısayol Ekle</translation>
+      <source>Add custom shortcut</source>
+      <translation>Özel kısayol ekle</translation>
     </message>
     <message>
       <location line="+11"/>
@@ -621,8 +734,8 @@
     </message>
     <message>
       <location line="+22"/>
-      <source>Built-in names (wireguard, warp, tailscale, netbird) auto-fill their commands. For others, provide the connect/disconnect commands.</source>
-      <translation>Yerleşik adlar (wireguard, warp, tailscale, netbird) komutlarını kendiliğinden doldurur. Diğerleri için bağlanma/kesme komutlarını girin.</translation>
+      <source>Built-in names fill their own commands. For anything else, give the connect and disconnect commands.</source>
+      <translation>Dahili adlar kendi komutlarını doldurur. Diğer her şey için bağlanma ve bağlantıyı kesme komutlarını verin.</translation>
     </message>
     <message>
       <location line="+11"/>
@@ -661,11 +774,11 @@
     </message>
     <message>
       <location line="+7"/>
-      <source>Custom commands (optional)</source>
-      <translation>Özel komutlar (isteğe bağlı)</translation>
+      <source>Custom commands</source>
+      <translation>Özel komutlar</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Connect command</source>
       <translation>Bağlanma komutu</translation>
     </message>
@@ -731,17 +844,17 @@
     <message>
       <location line="+25"/>
       <source>Theme Automation</source>
-      <translation type="unfinished"/>
+      <translation>Tema Otomasyonu</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+5"/>
       <source>Smart color scheme</source>
       <translation>Akıllı renk şeması</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Automatically select color variants and theme mode</source>
-      <translation type="unfinished"/>
+      <translation>Renk varyantlarını ve tema kipini otomatik olarak seç</translation>
     </message>
     <message>
       <location line="+8"/>
@@ -779,7 +892,7 @@
       <translation>%1 saatinde değişir</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+11"/>
       <source>Dark mode hour</source>
       <translation>Koyu kip saati</translation>
     </message>
@@ -791,42 +904,42 @@
     <message>
       <location line="+10"/>
       <source>Theme mode</source>
-      <translation type="unfinished"/>
+      <translation>Tema kipi</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+4"/>
       <source>Mode</source>
-      <translation type="unfinished"/>
+      <translation>Kip</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch the color scheme between light and dark</source>
-      <translation type="unfinished"/>
+      <translation>Renk şemasını açık ve koyu arasında değiştir</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Managed by the automatic light and dark schedule</source>
-      <translation type="unfinished"/>
+      <translation>Otomatik açık ve koyu zaman çizelgesi tarafından yönetilir</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Palette</source>
-      <translation type="unfinished"/>
+      <translation>Palet</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+4"/>
       <source>Color intensity</source>
-      <translation type="unfinished"/>
+      <translation>Renk yoğunluğu</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Chroma of the wallpaper-derived palette, at 100% by default</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı türetilen paletin renk tonu, varsayılan olarak 100%</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>%1 keeps its own colors, so this does not apply</source>
-      <translation type="unfinished"/>
+      <translation>%1 kendi renklerini tutar, bu yüzden geçerli değildir</translation>
     </message>
   </context>
   <context>
@@ -834,48 +947,88 @@
     <message>
       <location filename="../modules/sidebar/AiAssistant.qml" line="+215"/>
       <source>Bypass</source>
-      <translation type="unfinished"/>
+      <translation>Atla</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Accept edits</source>
-      <translation type="unfinished"/>
+      <translation>Düzenlemeleri kabul et</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Auto</source>
-      <translation type="unfinished"/>
+      <translation>Otomatik</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Plan</source>
-      <translation type="unfinished"/>
+      <translation>Plan</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Default</source>
-      <translation type="unfinished"/>
+      <translation>Varsayılan</translation>
     </message>
     <message>
       <location line="+502"/>
-      <location line="+1012"/>
+      <location line="+1118"/>
       <source>Rate limited - retrying in %1s…</source>
       <translation>Hız sınırına takıldı — %1 sn içinde yeniden denenecek…</translation>
     </message>
     <message>
-      <location line="-662"/>
+      <location line="-768"/>
       <source>(stopped)</source>
-      <translation type="unfinished"/>
+      <translation>(durduruldu)</translation>
     </message>
     <message>
-      <location line="+869"/>
+      <location line="+126"/>
+      <source>Assistant permission</source>
+      <translation>Asistan izni</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Assistant</source>
+      <translation>Asistan</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Don&apos;t allow</source>
+      <translation>İzin verme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Allow</source>
+      <translation>İzin ver</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>The assistant wants to capture your screen and send it to the model.</source>
+      <translation>Asistan ekranınızı yakalamak ve modeli göndermek istiyor.</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>The assistant wants to fetch %1.</source>
+      <translation>Asistan %1&apos;i çekmek istiyor.</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>The assistant wants to launch %1.</source>
+      <translation>Asistan %1&apos;i başlatmak istiyor.</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>The assistant wants to use %1.</source>
+      <translation>Asistan %1&apos;i kullanmak istiyor.</translation>
+    </message>
+    <message>
+      <location line="+827"/>
       <source>Chat</source>
-      <translation type="unfinished"/>
+      <translation>Sohbet</translation>
     </message>
     <message>
       <location line="+36"/>
       <source>History</source>
-      <translation type="unfinished"/>
+      <translation>Geçmiş</translation>
     </message>
     <message>
       <location line="+38"/>
@@ -900,12 +1053,12 @@
     <message>
       <location line="+30"/>
       <source>Permissions</source>
-      <translation type="unfinished"/>
+      <translation>İzinler</translation>
     </message>
     <message>
       <location line="+59"/>
       <source>Claude Code working directory</source>
-      <translation type="unfinished"/>
+      <translation>Claude Code çalışma dizini</translation>
     </message>
     <message>
       <location line="+456"/>
@@ -915,7 +1068,7 @@
     <message>
       <location line="+138"/>
       <source>Attach a file</source>
-      <translation type="unfinished"/>
+      <translation>Dosya ekle</translation>
     </message>
     <message>
       <location line="+74"/>
@@ -937,45 +1090,45 @@
     </message>
     <message>
       <location line="+20"/>
-      <source>Stored in your session keyring, not in shell.json. The %1 environment variable overrides it.</source>
-      <translation>Oturum anahtarlığınızda saklanır, shell.json içinde değil. %1 ortam değişkeni bunu geçersiz kılar.</translation>
+      <source>Stored in your session keyring. The %1 environment variable overrides it.</source>
+      <translation>Oturum anahtarlığında saklanır. %1 ortam değişkeni onu geçersiz kılar.</translation>
     </message>
     <message>
       <location line="+79"/>
       <source>API key saved</source>
-      <translation type="unfinished"/>
+      <translation>API anahtarı kaydedildi</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>secret-tool exited with code %1</source>
-      <translation type="unfinished"/>
+      <translation>secret-tool %1 koduyla çıktı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Couldn&apos;t remove API key</source>
-      <translation type="unfinished"/>
+      <translation>API anahtarı kaldırılamadı</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Couldn&apos;t save API key</source>
-      <translation type="unfinished"/>
+      <translation>API anahtarı kaydedilemedi</translation>
     </message>
     <message>
       <location line="+27"/>
-      <location line="+545"/>
+      <location line="+540"/>
       <source>Checking…</source>
       <translation>Denetleniyor…</translation>
     </message>
     <message>
-      <location line="-543"/>
-      <location line="+522"/>
+      <location line="-538"/>
+      <location line="+518"/>
       <source>Not installed</source>
       <translation>Kurulu değil</translation>
     </message>
     <message>
-      <location line="-513"/>
-      <source>Daemon not running - start it with: sudo systemctl start ollama</source>
-      <translation type="unfinished"/>
+      <location line="-509"/>
+      <source>Daemon not running. Start it with sudo systemctl start ollama</source>
+      <translation>Daemon çalışmıyor. sudo systemctl start ollama ile başlatın</translation>
     </message>
     <message>
       <location line="+73"/>
@@ -994,80 +1147,89 @@
     </message>
     <message>
       <location line="+79"/>
-      <location line="+35"/>
+      <location line="+39"/>
       <source>Installed.</source>
       <translation>Kuruldu.</translation>
     </message>
     <message>
-      <location line="-35"/>
-      <location line="+39"/>
-      <source>Failed</source>
-      <translation>Başarısız</translation>
+      <location line="-39"/>
+      <source>Install failed (%1)</source>
+      <translation>Kurulum başarısız (%1)</translation>
     </message>
     <message>
-      <location line="-2"/>
-      <source>Cancelled.</source>
-      <translation type="unfinished"/>
+      <location line="+41"/>
+      <source>Canceled.</source>
+      <translation>İptal edildi</translation>
     </message>
     <message>
-      <location line="+49"/>
+      <location line="+2"/>
+      <source>Ollama install failed (%1)</source>
+      <translation>Ollama kurulum başarısız (%1)</translation>
+    </message>
+    <message>
+      <location line="+46"/>
       <source>Local provider</source>
       <translation>Yerel sağlayıcı</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Ollama</source>
-      <translation type="unfinished"/>
+      <translation>Ollama</translation>
     </message>
     <message>
       <location line="+9"/>
-      <location line="+166"/>
+      <location line="+161"/>
       <source>Status</source>
       <translation>Durum</translation>
     </message>
     <message>
-      <location line="-157"/>
+      <location line="-153"/>
       <source>Download Ollama</source>
-      <translation type="unfinished"/>
+      <translation>Ollama indir</translation>
     </message>
     <message>
       <location line="+1"/>
-      <location line="+5"/>
-      <location line="+173"/>
+      <location line="+12"/>
+      <location line="+161"/>
       <location line="+18"/>
       <source>Installing…</source>
       <translation>Kuruluyor…</translation>
     </message>
     <message>
-      <location line="-185"/>
+      <location line="-184"/>
+      <source>Reinstall Caelestia to restore the Ollama helper</source>
+      <translation>Ollama yardımcı programını geri yüklemek için Caelestia&apos;yı yeniden kurun</translation>
+    </message>
+    <message>
+      <location line="+12"/>
       <source>Claude</source>
-      <translation type="unfinished"/>
+      <translation>Claude</translation>
     </message>
     <message>
-      <location line="+5"/>
-      <location line="+134"/>
+      <location line="+3"/>
+      <location line="+125"/>
       <source>Claude Code</source>
-      <translation type="unfinished"/>
+      <translation>Claude Code</translation>
     </message>
     <message>
-      <location line="-133"/>
+      <location line="-124"/>
       <source>Uses the Claude CLI and your Claude login</source>
       <translation>Claude CLI&apos;yi ve Claude oturumunuzu kullanır</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Let the CLI run its own tools</source>
-      <translation type="unfinished"/>
+      <translation>CLI kendi araçlarını çalıştırsın</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Off by default; the assistant&apos;s own tools do not need it</source>
-      <translation type="unfinished"/>
+      <translation>Varsayılan olarak kapalı; asistanın kendi araçları buna gerek duymaz</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Claude API</source>
-      <translation type="unfinished"/>
+      <translation>Claude API</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -1075,14 +1237,14 @@
       <translation>Anthropic anahtarıyla belirteç başına ücretlendirilen API</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Other providers</source>
       <translation>Diğer sağlayıcılar</translation>
     </message>
     <message>
-      <location line="+5"/>
-      <source>OpenAI (ChatGPT)</source>
-      <translation type="unfinished"/>
+      <location line="+3"/>
+      <source>OpenAI</source>
+      <translation>OpenAI</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -1092,7 +1254,7 @@
     <message>
       <location line="+7"/>
       <source>Gemini</source>
-      <translation type="unfinished"/>
+      <translation>Gemini</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -1102,7 +1264,7 @@
     <message>
       <location line="+7"/>
       <source>OpenRouter</source>
-      <translation type="unfinished"/>
+      <translation>OpenRouter</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -1112,17 +1274,17 @@
     <message>
       <location line="+7"/>
       <source>opencode Zen</source>
-      <translation type="unfinished"/>
+      <translation>opencode Zen</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Curated coding models, pay as you go</source>
-      <translation>Seçilmiş kodlama modelleri, kullandıkça öde</translation>
+      <source>Pay per token; no subscription</source>
+      <translation>Token başına ödeme; abonelik yok</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>opencode Go</source>
-      <translation type="unfinished"/>
+      <translation>opencode Go</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -1130,22 +1292,22 @@
       <translation>Aylık abonelik; Zen&apos;in anahtarını paylaşır</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Cheaper Inference</source>
-      <translation type="unfinished"/>
+      <translation>Daha ucuz çıkarım</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>OpenAI-compatible gateway; one key for models from multiple vendors</source>
-      <translation type="unfinished"/>
+      <translation>OpenAI uyumlu geçit; birden fazla satıcıdan gelen modeller için tek anahtar</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+8"/>
       <source>API keys</source>
       <translation>API anahtarları</translation>
     </message>
     <message>
-      <location line="+68"/>
+      <location line="+66"/>
       <source>Download Claude Code</source>
       <translation>Claude Code&apos;u İndir</translation>
     </message>
@@ -1170,7 +1332,7 @@
       <translation>Claude hesapları</translation>
     </message>
     <message>
-      <location line="+49"/>
+      <location line="+50"/>
       <source>Active</source>
       <translation>Etkin</translation>
     </message>
@@ -1186,7 +1348,7 @@
     </message>
     <message>
       <location line="+1"/>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Install Claude Code first</source>
       <translation>Önce Claude Code&apos;u kurun</translation>
     </message>
@@ -1201,35 +1363,60 @@
       <translation>Farklı bir Claude hesabına giriş yap</translation>
     </message>
     <message>
+      <location line="+9"/>
+      <source>Sidebar integration</source>
+      <translation>Yan panel entegrasyonu</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Show News tab</source>
+      <translation>Haber sekmesini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the News tab in the sidebar</source>
+      <translation>Yan panelde Haber sekmesini göster</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Show Caelestia mode</source>
+      <translation>Caelestia modunu göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the Caelestia Mode toggle at the bottom of notifications</source>
+      <translation>Bildirimlerin altındaki Caelestia Modu geçişini göster</translation>
+    </message>
+    <message>
       <location line="+8"/>
       <source>History</source>
       <translation>Geçmiş</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Save chat history</source>
-      <translation type="unfinished"/>
+      <translation>Sohbet geçmişini kaydet</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Keep conversations between sessions; the sidebar&apos;s clear button removes what was already saved</source>
-      <translation type="unfinished"/>
+      <translation>Oturumlar arasında konuşmaları sakla; yan menüdeki temizle düğmesi zaten kaydedilenleri kaldırır</translation>
     </message>
   </context>
   <context>
     <name>AllApps</name>
     <message>
-      <location filename="../modules/nexus/pages/apps/AllApps.qml" line="+17"/>
-      <source>All apps</source>
-      <translation>Tüm uygulamalar</translation>
+      <location filename="../modules/nexus/pages/apps/AllApps.qml" line="+18"/>
+      <source>All Apps</source>
+      <translation>Tüm Uygulamalar</translation>
     </message>
   </context>
   <context>
     <name>AllNetworksPage</name>
     <message>
       <location filename="../modules/nexus/pages/network/AllNetworksPage.qml" line="+14"/>
-      <source>All networks</source>
-      <translation>Tüm ağlar</translation>
+      <source>All Networks</source>
+      <translation>Tüm Ağlar</translation>
     </message>
     <message>
       <location line="+36"/>
@@ -1249,7 +1436,7 @@
     <message>
       <location line="+10"/>
       <source>5 GHz</source>
-      <translation type="unfinished"/>
+      <translation>5 GHz</translation>
     </message>
     <message>
       <location line="+10"/>
@@ -1262,29 +1449,29 @@
     <message>
       <location filename="../modules/launcher/services/Animations.qml" line="+16"/>
       <location line="+18"/>
-      <location line="+70"/>
+      <location line="+89"/>
       <source>Default (Material-3 Expressive)</source>
-      <translation type="unfinished"/>
+      <translation>Varsayılan (Material-3 Expressive)</translation>
     </message>
     <message>
-      <location line="-68"/>
+      <location line="-87"/>
       <source>Reset animations</source>
-      <translation type="unfinished"/>
+      <translation>Animasyonları sıfırla</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Default shell animations restored</source>
-      <translation type="unfinished"/>
+      <translation>Varsayılan kabuk animasyonları geri yüklendi</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+14"/>
       <source>Applied animation</source>
-      <translation type="unfinished"/>
+      <translation>Uygulanan animasyon</translation>
     </message>
     <message>
-      <location line="+64"/>
+      <location line="+79"/>
       <source>Reset to built-in shell animation curves</source>
-      <translation type="unfinished"/>
+      <translation>Dahili kabuk animasyon eğrilerine sıfırla</translation>
     </message>
   </context>
   <context>
@@ -1303,9 +1490,9 @@
   <context>
     <name>AppBrowserGrid</name>
     <message>
-      <location filename="../modules/launcher/AppBrowserGrid.qml" line="+235"/>
+      <location filename="../modules/launcher/AppBrowserGrid.qml" line="+343"/>
       <source>No apps in this category</source>
-      <translation type="unfinished"/>
+      <translation>Bu kategoride uygulama yok</translation>
     </message>
   </context>
   <context>
@@ -1321,24 +1508,24 @@
       <translation>Rıhtıma sabitle</translation>
     </message>
     <message>
-      <location line="+18"/>
+      <location line="+12"/>
       <source>Remove from desktop</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstünden kaldır</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Add to desktop</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstüne ekle</translation>
     </message>
     <message>
       <location line="+25"/>
       <source>Show in launcher</source>
-      <translation type="unfinished"/>
+      <translation>Başlatıcıda göster</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Hide app</source>
-      <translation type="unfinished"/>
+      <translation>Uygulamayı gizle</translation>
     </message>
     <message>
       <location line="+18"/>
@@ -1349,59 +1536,55 @@
   <context>
     <name>AppInfo</name>
     <message>
-      <location filename="../modules/nexus/pages/apps/AppInfo.qml" line="+30"/>
+      <location filename="../modules/nexus/pages/apps/AppInfo.qml" line="+27"/>
       <source>App info</source>
       <translation>Uygulama bilgisi</translation>
     </message>
     <message>
-      <location line="+45"/>
+      <location line="+44"/>
       <source>Taskbar &amp; Dock</source>
-      <translation type="unfinished"/>
+      <translation>Görev çubuğu ve Dock</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
       <source>Pin to dock</source>
       <translation>Rıhtıma sabitle</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Matched by a regex in pinnedApps - edit the config file to change</source>
-      <translation type="unfinished"/>
+      <location line="+19"/>
+      <source>Pinned by a pattern instead of this switch</source>
+      <translation>Bu anahtar yerine bir desenle sabitlendi</translation>
     </message>
     <message>
-      <location line="+0"/>
+      <location line="-19"/>
       <source>Show on the dock even when not running</source>
-      <translation type="unfinished"/>
+      <translation>Çalışmıyorken bile dockta göster</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+15"/>
       <source>Launcher</source>
       <translation>Başlatıcı</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Favorite</source>
       <translation>Sık kullanılan</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Matched by a regex in favouriteApps - edit the config file to change</source>
-      <translation>favouriteApps içindeki bir düzenli ifadeyle eşleşti — değiştirmek için yapılandırma dosyasını düzenleyin</translation>
-    </message>
-    <message>
-      <location line="+0"/>
       <source>Pin to the top of the launcher</source>
       <translation>Başlatıcının en üstüne sabitle</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Hidden</source>
       <translation>Gizli</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Matched by a regex in hiddenApps - edit the config file to change</source>
-      <translation>hiddenApps içindeki bir düzenli ifadeyle eşleşti — değiştirmek için yapılandırma dosyasını düzenleyin</translation>
+      <source>Hidden by a pattern instead of this switch</source>
+      <translation>Bu anahtar yerine bir desenle gizlendi</translation>
     </message>
     <message>
       <location line="+0"/>
@@ -1409,17 +1592,17 @@
       <translation>Başlatıcıda gizle</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>Details</source>
       <translation>Ayrıntılar</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+3"/>
       <source>App ID</source>
       <translation>Uygulama kimliği</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+5"/>
       <source>Command</source>
       <translation>Komut</translation>
     </message>
@@ -1427,9 +1610,95 @@
   <context>
     <name>AppList</name>
     <message>
-      <location filename="../modules/launcher/AppList.qml" line="+64"/>
+      <location filename="../modules/launcher/AppList.qml" line="+83"/>
       <source>Search %1 for &quot;%2&quot;</source>
-      <translation type="unfinished"/>
+      <translation>%1 içinde \&quot;%2\&quot; ara</translation>
+    </message>
+  </context>
+  <context>
+    <name>AppMenu</name>
+    <message>
+      <location filename="../modules/bar/components/AppMenu.qml" line="+43"/>
+      <location filename="../modules/bar/popouts/AppMenu.qml" line="+43"/>
+      <source>Desktop</source>
+      <translation>Masaüstü</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <location filename="../modules/bar/popouts/AppMenu.qml" line="+7"/>
+      <source>App Menu</source>
+      <translation>Uygulama Menüsü</translation>
+    </message>
+    <message>
+      <location line="+26"/>
+      <source>App menu (Desktop)</source>
+      <translation>Uygulama menüsü (Masaüstü)</translation>
+    </message>
+    <message>
+      <location filename="../modules/bar/popouts/AppMenu.qml" line="+37"/>
+      <location line="+422"/>
+      <source>Workspace %1</source>
+      <translation>Çalışma alanı %1</translation>
+    </message>
+    <message>
+      <location line="-422"/>
+      <source>Workspace 1</source>
+      <translation>Çalışma alanı 1</translation>
+    </message>
+    <message>
+      <location line="+167"/>
+      <source>Active desktop workspace</source>
+      <translation>Aktif masaüstü çalışma alanı</translation>
+    </message>
+    <message>
+      <location line="+328"/>
+      <source>Open application menu</source>
+      <translation>Uygulama menüsünü aç</translation>
+    </message>
+    <message>
+      <location line="+50"/>
+      <source>Open new window</source>
+      <translation>Yeni pencere aç</translation>
+    </message>
+    <message>
+      <location line="+40"/>
+      <source>Show all windows</source>
+      <translation>Tüm pencereleri göster</translation>
+    </message>
+    <message>
+      <location line="+29"/>
+      <source>Windows (%1)</source>
+      <translation>Pencereler (%1)</translation>
+    </message>
+    <message>
+      <location line="+53"/>
+      <source>W%1</source>
+      <translation>W%1</translation>
+    </message>
+    <message>
+      <location line="+45"/>
+      <source>Recent files</source>
+      <translation>Son dosyalar</translation>
+    </message>
+    <message>
+      <location line="+71"/>
+      <source>Quick actions</source>
+      <translation>Hızlı eylemler</translation>
+    </message>
+    <message>
+      <location line="+37"/>
+      <source>Open applications launcher</source>
+      <translation>Uygulama başlatıcıyı aç</translation>
+    </message>
+    <message>
+      <location line="+39"/>
+      <source>System settings</source>
+      <translation>Sistem ayarları</translation>
+    </message>
+    <message>
+      <location line="+39"/>
+      <source>Change wallpaper</source>
+      <translation>Duvar kağıdını değiştir</translation>
     </message>
   </context>
   <context>
@@ -1437,18 +1706,18 @@
     <message>
       <location filename="../modules/nexus/common/AppPickerRow.qml" line="+59"/>
       <source>Search applications</source>
-      <translation type="unfinished"/>
+      <translation>Uygulamaları ara</translation>
     </message>
     <message>
       <location line="+68"/>
       <source>Allow &quot;%1&quot;</source>
-      <translation type="unfinished"/>
+      <translation>\&quot;%1\&quot; izin ver</translation>
     </message>
   </context>
   <context>
     <name>AppStreamRow</name>
     <message>
-      <location filename="../components/controls/AppStreamRow.qml" line="+19"/>
+      <location filename="../components/controls/AppStreamRow.qml" line="+20"/>
       <source>Muted</source>
       <translation>Sessiz</translation>
     </message>
@@ -1456,22 +1725,22 @@
   <context>
     <name>AppTile</name>
     <message>
-      <location filename="../modules/launcher/items/AppTile.qml" line="+233"/>
-      <source>Matched by a regex in favouriteApps - edit the config file to change</source>
-      <translation>favouriteApps içindeki bir düzenli ifadeyle eşleşti - değiştirmek için yapılandırma dosyasını düzenleyin</translation>
+      <location filename="../modules/launcher/items/AppTile.qml" line="+270"/>
+      <source>Pinned by a pattern in your favorites</source>
+      <translation>Favorilerinizdeki bir desenle sabitlendi</translation>
     </message>
   </context>
   <context>
     <name>AppVolumes</name>
     <message>
       <location filename="../modules/nexus/pages/audio/AppVolumes.qml" line="+17"/>
-      <source>App volumes</source>
-      <translation>Uygulama sesleri</translation>
+      <source>App Volumes</source>
+      <translation>Uygulama ses seviyeleri</translation>
     </message>
     <message>
       <location line="+13"/>
-      <source>Adjust the volume of individual apps currently playing audio.</source>
-      <translation>Şu anda ses çalan uygulamaların sesini ayrı ayrı ayarlayın.</translation>
+      <source>Adjust the volume of individual apps currently playing audio</source>
+      <translation>Şu anda ses çalan tek tek uygulamaların ses seviyesini ayarla</translation>
     </message>
     <message>
       <location line="+13"/>
@@ -1482,86 +1751,42 @@
   <context>
     <name>AppearancePage</name>
     <message>
-      <location filename="../modules/nexus/pages/wallandstyle/AppearancePage.qml" line="+30"/>
-      <location line="+6"/>
-      <location line="+21"/>
-      <source>Follow system</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="-6"/>
-      <source>Choose system font…</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+21"/>
+      <location filename="../modules/nexus/pages/wallandstyle/AppearancePage.qml" line="+29"/>
       <source>Theme &amp; Effects</source>
       <translation>Tema ve Efektler</translation>
     </message>
     <message>
       <location line="+4"/>
-      <source>Restart Shell</source>
-      <translation>Kabuğu Yeniden Başlat</translation>
+      <source>Restart shell</source>
+      <translation>Kabuk yeniden başlat</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+10"/>
       <source>Sure?</source>
-      <translation type="unfinished"/>
+      <translation>Emin misiniz?</translation>
     </message>
     <message>
       <location line="+0"/>
-      <source>Reset settings</source>
-      <translation type="unfinished"/>
+      <source>Reset theme</source>
+      <translation>Temayı sıfırla</translation>
     </message>
     <message>
-      <location line="+33"/>
-      <location line="+19"/>
-      <source>Font</source>
-      <translation>Yazı tipi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Used by every text style in the shell</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+19"/>
-      <location line="+20"/>
-      <source>Monospace font</source>
-      <translation>Eş aralıklı yazı tipi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Used by code, terminal previews and fixed width labels</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+20"/>
+      <location line="+36"/>
       <source>Theme</source>
-      <translation type="unfinished"/>
+      <translation>Tema</translation>
     </message>
     <message>
-      <location line="+13"/>
-      <source>Bezel mode (Pitch black)</source>
-      <translation>Çerçeve kipi (Zifiri siyah)</translation>
+      <location line="+20"/>
+      <source>Bezel blend</source>
+      <translation>Kenar karışımı</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Make the shell pitch black to blend with display bezels</source>
-      <translation>Ekran çerçeveleriyle bütünleşmesi için kabuğu zifiri siyah yapar</translation>
+      <source>Paint the shell pure black so it disappears into the display bezel</source>
+      <translation>Kabuk tamamen siyah boyayarak görüntü kenarına kaybolmasını sağla</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Islands</source>
-      <translation>Adacıklar</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Everything appears as its own floating widget (Very Experimental)</source>
-      <translation>Her şey kendi başına yüzen bir bileşen olarak görünür (Çok Deneysel)</translation>
-    </message>
-    <message>
-      <location line="+8"/>
       <source>Transparency</source>
       <translation>Şeffaflık</translation>
     </message>
@@ -1571,147 +1796,124 @@
       <translation>Kabuk genelinde şeffaflığı etkinleştir</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+14"/>
+      <source>Blur &amp; opacity</source>
+      <translation>Bulanıklık ve opaklık</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Turn on Transparency above to change these.</source>
+      <translation>Şu ayarları değiştirmek için Şeffaflığı açın</translation>
+    </message>
+    <message>
+      <location line="+4"/>
       <source>Base opacity</source>
       <translation>Taban saydamlığı</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Layers opacity</source>
       <translation>Katman saydamlığı</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Requires shell restart</source>
-      <translation>Kabuğun yeniden başlatılmasını gerektirir</translation>
+      <location line="+56"/>
+      <source>Restart</source>
+      <translation>Yeniden Başlat</translation>
     </message>
     <message>
-      <location line="+25"/>
-      <source>Background Blur</source>
-      <translation>Arka Plan Bulanıklığı</translation>
+      <location line="-46"/>
+      <source>Background blur</source>
+      <translation>Arka plan bulanıklığı</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Disabling has no effect if Better Blur dx is enabled</source>
-      <translation>Better Blur dx etkinse devre dışı bırakmanın etkisi olmaz</translation>
+      <location line="+2"/>
+      <source>Has no effect while Better Blur dx is on</source>
+      <translation>Better Blur dx açıkken etkisi yok</translation>
     </message>
     <message>
       <location line="+0"/>
-      <source>Enable a frosted glass effect by blurring the background</source>
-      <translation>Arka planı bulanıklaştırarak buzlu cam efekti uygular</translation>
+      <source>Frost the background behind the shell&apos;s surfaces</source>
+      <translation>Kabuk yüzeylerinin arkasındaki arka planı soğuklaştır</translation>
     </message>
     <message>
-      <location line="+23"/>
-      <source>High Quality Blur Masks</source>
-      <translation>Yüksek Kaliteli Bulanıklık Maskeleri</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Disable this to use high performance Wayland/KWin blur</source>
-      <translation>Yüksek başarımlı Wayland/KWin bulanıklığını kullanmak için bunu kapatın</translation>
-    </message>
-    <message>
-      <location line="+21"/>
-      <source>Blur Corner Quality</source>
-      <translation>Bulanıklık Köşe Kalitesi</translation>
+      <location line="+22"/>
+      <source>High quality blur masks</source>
+      <translation>Yüksek kaliteli bulanıklık maskeleri</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Increasing this can cause lags! Requires shell restart</source>
-      <translation>Bunu artırmak takılmalara yol açabilir! Kabuğun yeniden başlatılmasını gerektirir</translation>
+      <source>Off uses KWin&apos;s faster blur</source>
+      <translation>Kapat, KWin&apos;in daha hızlı bulanıklığını kullanır</translation>
     </message>
     <message>
-      <location line="+13"/>
-      <source>Scaling</source>
-      <translation>Ölçekleme</translation>
+      <location line="+20"/>
+      <source>Blur corner quality</source>
+      <translation>Köşe bulanıklığı kalitesi</translation>
     </message>
     <message>
-      <location line="+10"/>
-      <source>Follow system text size</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Match the text size set in KDE&apos;s settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+12"/>
-      <source>Font scale</source>
-      <translation>Yazı tipi ölçeği</translation>
-    </message>
-    <message>
-      <location line="+15"/>
-      <source>Spacing scale</source>
-      <translation>Boşluk ölçeği</translation>
-    </message>
-    <message>
-      <location line="+12"/>
-      <source>Padding scale</source>
-      <translation>İç boşluk ölçeği</translation>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Animations</source>
-      <translation type="unfinished"/>
+      <location line="+2"/>
+      <source>Higher values cost frames</source>
+      <translation>Daha yüksek değerler kare maliyeti artırır</translation>
     </message>
     <message>
       <location line="+11"/>
-      <source>Enable animations</source>
-      <translation type="unfinished"/>
+      <location line="+4"/>
+      <source>Animations</source>
+      <translation>Animasyonlar</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Toggle fluid animations across the shell</source>
-      <translation type="unfinished"/>
+      <source>Animate the shell&apos;s surfaces as they open, move and close</source>
+      <translation>Kabuk yüzeylerini açarken, hareket ettirirken ve kapatırken animasyonla</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Animation preset</source>
-      <translation type="unfinished"/>
+      <translation>Animasyon ön ayarı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Motion curves and timing profile</source>
-      <translation type="unfinished"/>
+      <translation>Hareket eğrileri ve zamanlama profili</translation>
     </message>
     <message>
-      <location line="+24"/>
-      <source>Animation speed scale</source>
-      <translation>Animasyon hızı ölçeği</translation>
+      <location line="+22"/>
+      <source>Animation speed</source>
+      <translation>Animasyon hızı</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Speed multiplier applied to all animation durations</source>
-      <translation type="unfinished"/>
+      <source>Multiplier applied to every animation duration</source>
+      <translation>Her animasyon süresine uygulanan çarpan</translation>
     </message>
     <message>
       <location line="+10"/>
-      <source>Corners &amp; effects</source>
-      <translation>Köşeler ve efektler</translation>
+      <source>Corners &amp; borders</source>
+      <translation>Köşeler &amp; kenarlar</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+4"/>
       <source>Border thickness</source>
       <translation>Kenarlık kalınlığı</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Thickness of the shell border in pixels. Set to 0 for a borderless look</source>
-      <translation>Kabuk kenarlığının piksel cinsinden kalınlığı. Kenarlıksız görünüm için 0 yapın</translation>
+      <source>Pixels. Set to 0 for a borderless look</source>
+      <translation>Piksel. Kenarsız görünüm için 0&apos;a ayarlayın</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Border rounding</source>
       <translation>Kenarlık yuvarlatması</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Border smoothing</source>
       <translation>Kenarlık yumuşatması</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Corner radius scale</source>
       <translation>Köşe yarıçapı ölçeği</translation>
     </message>
@@ -1721,29 +1923,9 @@
       <translation>Kabuğun köşe yuvarlatmasını çarpar</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+10"/>
       <source>Blur deform</source>
       <translation>Bulanıklık deformasyonu</translation>
-    </message>
-    <message>
-      <location line="+18"/>
-      <source>Choose a system font</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Monospace fonts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>System fonts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Apply</source>
-      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -1754,14 +1936,14 @@
       <translation>Uygulamalar</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+9"/>
       <source>Default applications</source>
       <translation>Varsayılan uygulamalar</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <source>Force System Defaults (xdg-open)</source>
-      <translation>Sistem Varsayılanlarını Zorla (xdg-open)</translation>
+      <location line="+5"/>
+      <source>Force system defaults</source>
+      <translation>Sistem varsayılanlarını zorla</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -1786,25 +1968,25 @@
     <message>
       <location line="+8"/>
       <source>Browser</source>
-      <translation type="unfinished"/>
+      <translation>Tarayıcı</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Editor</source>
-      <translation type="unfinished"/>
+      <translation>Düzenleyici</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>File manager</source>
       <translation>Dosya yöneticisi</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+7"/>
       <source>Library</source>
       <translation>Kitaplık</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+4"/>
       <source>All apps</source>
       <translation>Tüm uygulamalar</translation>
     </message>
@@ -1814,29 +1996,29 @@
       <translation>Kurulu uygulamalara göz atın, sık kullanılanları ve gizlileri belirleyin</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+6"/>
       <source>Search</source>
-      <translation type="unfinished"/>
+      <translation>Arama</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+4"/>
       <source>Web search engine</source>
-      <translation type="unfinished"/>
+      <translation>Web arama motoru</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Engine behind the launcher&apos;s web search row</source>
-      <translation type="unfinished"/>
+      <translation>Başlatıcının web arama satırının arkasındaki motor</translation>
     </message>
     <message>
-      <location line="+78"/>
+      <location line="+79"/>
       <source>System Default</source>
       <translation>Sistem Varsayılanı</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Uses xdg-open (KDE Default)</source>
-      <translation>xdg-open kullanır (KDE Varsayılanı)</translation>
+      <source>Uses xdg-open</source>
+      <translation>xdg-open kullanır</translation>
     </message>
   </context>
   <context>
@@ -1847,12 +2029,12 @@
       <translation>Discord Zengin Durumu</translation>
     </message>
     <message>
-      <location line="+40"/>
+      <location line="+39"/>
       <source>Broadcast settings</source>
       <translation>Yayın ayarları</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Enable rich presence</source>
       <translation>Zengin durumu etkinleştir</translation>
     </message>
@@ -1862,7 +2044,7 @@
       <translation>Vesktop&apos;a özel durum bilgisi yayınla</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Auto-detect Steam games</source>
       <translation>Steam oyunlarını otomatik algıla</translation>
     </message>
@@ -1872,7 +2054,7 @@
       <translation>Çalışan Steam oyunlarını otomatik olarak yayınlar</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Broadcast Caelestia info</source>
       <translation>Caelestia bilgilerini yayınla</translation>
     </message>
@@ -1882,7 +2064,7 @@
       <translation>Kabuk çalışma süresini ve sistem bilgilerini yayınlar</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+8"/>
       <source>Clear when idle</source>
       <translation>Boştayken temizle</translation>
     </message>
@@ -1897,22 +2079,22 @@
       <translation>Durumu asla gizleme (dakika)</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>SteamGridDB integration</source>
       <translation>SteamGridDB tümleşimi</translation>
     </message>
     <message>
-      <location line="+30"/>
-      <source>SteamGridDB API Key</source>
-      <translation>SteamGridDB API Anahtarı</translation>
+      <location line="+3"/>
+      <source>SteamGridDB API key</source>
+      <translation>SteamGridDB API anahtarı</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+1"/>
       <source>Used to fetch game icons for Steam games</source>
       <translation>Steam oyunlarının simgelerini almak için kullanılır</translation>
     </message>
     <message>
-      <location line="+20"/>
+      <location line="+15"/>
       <source>API Key...</source>
       <translation>API Anahtarı...</translation>
     </message>
@@ -1922,7 +2104,7 @@
       <translation>Hedef pencere seçici</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+5"/>
       <source>Pick from running windows</source>
       <translation>Çalışan pencerelerden seç</translation>
     </message>
@@ -1933,16 +2115,16 @@
     </message>
     <message>
       <location line="+107"/>
-      <source>Custom label (optional) - use {class}, {title}</source>
-      <translation>Özel etiket (isteğe bağlı) — {class}, {title} kullanabilirsiniz</translation>
+      <source>Custom label, e.g. Playing {title}</source>
+      <translation>Özel etiket, örn. Playing {title}</translation>
     </message>
     <message>
-      <location line="+39"/>
-      <source>Hidden Steam Games</source>
-      <translation>Gizlenen Steam Oyunları</translation>
+      <location line="+40"/>
+      <source>Hidden Steam games</source>
+      <translation>Gizli Steam oyunları</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+5"/>
       <source>Hide a running Steam game</source>
       <translation>Çalışan bir Steam oyununu gizle</translation>
     </message>
@@ -1953,16 +2135,16 @@
     </message>
     <message>
       <location line="+61"/>
-      <source>Steam App ID: %1</source>
-      <translation type="unfinished"/>
+      <source>Steam app ID: %1</source>
+      <translation>Steam uygulama kimliği: %1</translation>
     </message>
     <message>
-      <location line="+33"/>
+      <location line="+34"/>
       <source>Manual custom presence</source>
       <translation>Elle özel durum</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
       <source>Enable manual override</source>
       <translation>Elle geçersiz kılmayı etkinleştir</translation>
     </message>
@@ -1974,27 +2156,27 @@
     <message>
       <location line="+23"/>
       <source>App/game name</source>
-      <translation type="unfinished"/>
+      <translation>Uygulama/oyun adı</translation>
     </message>
     <message>
       <location line="+16"/>
       <source>Details</source>
-      <translation type="unfinished"/>
+      <translation>Ayrıntılar</translation>
     </message>
     <message>
       <location line="+16"/>
       <source>State</source>
-      <translation type="unfinished"/>
+      <translation>Durum</translation>
     </message>
     <message>
       <location line="+16"/>
       <source>Large image key/URL</source>
-      <translation type="unfinished"/>
+      <translation>Büyük resim anahtarı/URL</translation>
     </message>
     <message>
       <location line="+16"/>
       <source>Small image key/URL</source>
-      <translation type="unfinished"/>
+      <translation>Küçük resim anahtarı/URL</translation>
     </message>
     <message>
       <location line="+19"/>
@@ -2021,12 +2203,12 @@
     </message>
     <message>
       <location line="+160"/>
-      <location line="+43"/>
+      <location line="+44"/>
       <source>Muted</source>
       <translation>Sessiz</translation>
     </message>
     <message>
-      <location line="-27"/>
+      <location line="-28"/>
       <source>Input</source>
       <translation>Giriş</translation>
     </message>
@@ -2036,7 +2218,7 @@
       <translation>Giriş aygıtı yok</translation>
     </message>
     <message>
-      <location line="+21"/>
+      <location line="+22"/>
       <source>Input volume</source>
       <translation>Giriş ses düzeyi</translation>
     </message>
@@ -2052,7 +2234,7 @@
     </message>
     <message>
       <location line="+57"/>
-      <location filename="../services/Audio.qml" line="+122"/>
+      <location filename="../services/Audio.qml" line="+125"/>
       <source>Unknown</source>
       <translation>Bilinmiyor</translation>
     </message>
@@ -2067,7 +2249,7 @@
       <translation>Bilinmeyen Uygulama</translation>
     </message>
     <message>
-      <location line="+174"/>
+      <location line="+187"/>
       <source>Audio output changed</source>
       <translation>Ses çıkışı değişti</translation>
     </message>
@@ -2099,21 +2281,21 @@
       <translation>Ses</translation>
     </message>
     <message>
-      <location line="+10"/>
-      <location line="+6"/>
+      <location line="+9"/>
+      <location line="+4"/>
       <source>Output</source>
       <translation>Çıkış</translation>
     </message>
     <message>
       <location line="+9"/>
-      <location line="+36"/>
+      <location line="+35"/>
       <source>Muted</source>
       <translation>Sessiz</translation>
     </message>
     <message>
-      <location line="-30"/>
-      <source>Show Inactive Devices</source>
-      <translation>Etkin Olmayan Aygıtları Göster</translation>
+      <location line="-29"/>
+      <source>Show inactive devices</source>
+      <translation>Pasif cihazları göster</translation>
     </message>
     <message>
       <location line="+10"/>
@@ -2121,8 +2303,8 @@
       <translation>Çıkış aygıtı yok</translation>
     </message>
     <message>
-      <location line="+5"/>
       <location line="+6"/>
+      <location line="+4"/>
       <source>Input</source>
       <translation>Giriş</translation>
     </message>
@@ -2132,22 +2314,22 @@
       <translation>Giriş aygıtı yok</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+6"/>
       <source>Device Profiles</source>
       <translation>Aygıt Profilleri</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+12"/>
       <source>Unknown Device</source>
       <translation>Bilinmeyen Aygıt</translation>
     </message>
     <message>
-      <location line="+20"/>
+      <location line="+21"/>
       <source>Apps</source>
       <translation>Uygulamalar</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+4"/>
       <source>App volumes</source>
       <translation>Uygulama sesleri</translation>
     </message>
@@ -2167,29 +2349,29 @@
       <translation>%1 uygulama ses çalıyor</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+6"/>
       <source>Customization</source>
       <translation>Özelleştirme</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Sound effects</source>
-      <translation>Ses efektleri</translation>
+      <location line="+4"/>
+      <source>Sounds</source>
+      <translation>Sesler</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Feedback sounds and volume</source>
-      <translation>Geri bildirim sesleri ve ses düzeyi</translation>
+      <source>Notification and feedback sounds</source>
+      <translation>Bildirim ve geri bildirim sesleri</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Muted notification apps</source>
       <translation>Sessize alınan bildirim uygulamaları</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Applications that send nothing, or send without a sound</source>
-      <translation type="unfinished"/>
+      <translation>Hiçbir şey göndermeyen veya ses göndermeden gönderen uygulamalar</translation>
     </message>
   </context>
   <context>
@@ -2229,56 +2411,113 @@
   <context>
     <name>AuthHandler</name>
     <message>
-      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/AuthHandler.qml" line="+26"/>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/AuthHandler.qml" line="+39"/>
       <source>%1 min left</source>
-      <translation type="unfinished"/>
+      <translation>%1 dk kaldı</translation>
     </message>
   </context>
   <context>
-    <name>AutostartAppPicker</name>
+    <name>BarAppMenu</name>
     <message>
-      <location filename="../modules/nexus/pages/startup/AutostartAppPicker.qml" line="+17"/>
-      <source>Add to startup</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>AutostartPage</name>
-    <message>
-      <location filename="../modules/nexus/pages/startup/AutostartPage.qml" line="+18"/>
-      <source>Startup</source>
-      <translation type="unfinished"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarAppMenu.qml" line="+12"/>
+      <source>App menu</source>
+      <translation>Uygulama menüsü</translation>
     </message>
     <message>
       <location line="+10"/>
-      <source>At log-in</source>
-      <translation type="unfinished"/>
+      <source>General Settings</source>
+      <translation>Genel Ayarlar</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Nothing is set to start at log-in.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+48"/>
-      <source>%1 - from the system, switched here</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+29"/>
-      <source>Add an application</source>
-      <translation type="unfinished"/>
+      <location line="+3"/>
+      <source>Enable component</source>
+      <translation>Bileşeni etkinleştir</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Pick it from the applications installed here</source>
-      <translation type="unfinished"/>
+      <source>Display the focused application&apos;s menu in the bar</source>
+      <translation>Odaklanmış uygulamanın menüsünü çubukta göster</translation>
+    </message>
+    <message>
+      <location line="+17"/>
+      <source>Show application icon</source>
+      <translation>Uygulama simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Display the active app&apos;s icon in the bar component</source>
+      <translation>Aktif uygulamanın simgesini çubuk bileşeninde göster</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Show application name</source>
+      <translation>Uygulama adını göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Display the name of the currently focused application</source>
+      <translation>Şu anda odaklanmış uygulamanın adını göster</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Show dropdown indicator</source>
+      <translation>Açılır menü göstergesi göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show an arrow chevron indicating a menu dropdown</source>
+      <translation>Menü açılırını gösteren ok şeridi göster</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Compact mode</source>
+      <translation>Sıkışık mod</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show only the app icon for a minimal footprint</source>
+      <translation>Minimal izlenim için yalnızca uygulama simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Auto-hide</source>
+      <translation>Otomatik gizle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hide the widget when no application window is active</source>
+      <translation>Uygulama penceresi etkin olmadığında widget&apos;ı gizle</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Enable popout</source>
+      <translation>Çıkartmayı etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the application menu panel on click</source>
+      <translation>Tıklama ile uygulama menü panelini göster</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Display</source>
+      <translation>Görünüm</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Max title length</source>
+      <translation>Maksimum başlık uzunluğu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Maximum characters to display for the application name</source>
+      <translation>Uygulama adı için görüntülenecek maksimum karakter sayısı</translation>
     </message>
   </context>
   <context>
     <name>BarClock</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarClock.qml" line="+10"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarClock.qml" line="+11"/>
       <source>Clock</source>
       <translation>Saat</translation>
     </message>
@@ -2300,30 +2539,30 @@
     <message>
       <location line="+7"/>
       <source>Show seconds</source>
-      <translation type="unfinished"/>
+      <translation>Saniyeleri göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Add a seconds line to the clock</source>
-      <translation type="unfinished"/>
+      <translation>Saatin altına saniye satırı ekle</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Calendar popout</source>
-      <translation type="unfinished"/>
+      <translation>Takvim çıkartması</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show a mini calendar when hovering the clock</source>
-      <translation type="unfinished"/>
+      <translation>Saati üzerine gelince mini takvim göster</translation>
     </message>
   </context>
   <context>
     <name>BarComponents</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarComponents.qml" line="+22"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarComponents.qml" line="+23"/>
       <source>Logo</source>
-      <translation type="unfinished"/>
+      <translation>Logo</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -2331,29 +2570,39 @@
       <translation>Çalışma alanları</translation>
     </message>
     <message>
-      <location line="+3"/>
-      <source>GitHub</source>
-      <translation type="unfinished"/>
+      <location line="+1"/>
+      <source>App menu</source>
+      <translation>Uygulama menüsü</translation>
     </message>
     <message>
-      <location line="+2"/>
+      <location line="+3"/>
+      <source>GitHub</source>
+      <translation>GitHub</translation>
+    </message>
+    <message>
+      <location line="+3"/>
       <source>GitHub token not detected</source>
       <translation>GitHub belirteci algılanmadı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Now playing</source>
-      <translation type="unfinished"/>
+      <translation>Şimdi çalıyor</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Greeter</source>
-      <translation type="unfinished"/>
+      <translation>Karşılama</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>System tray</source>
       <translation>Sistem tepsisi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pinned tray icons</source>
+      <translation>Sabitlenmiş tepsi simgeleri</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -2372,16 +2621,6 @@
     </message>
     <message>
       <location line="+1"/>
-      <source>Keyboard layout</source>
-      <translation>Klavye düzeni</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Notifications</source>
-      <translation>Bildirimler</translation>
-    </message>
-    <message>
-      <location line="+1"/>
       <source>CPU</source>
       <translation>İşlemci</translation>
     </message>
@@ -2396,19 +2635,9 @@
       <translation>Bellek</translation>
     </message>
     <message>
-      <location line="+0"/>
-      <source>Memory sensor not detected</source>
-      <translation>Bellek algılayıcısı bulunamadı</translation>
-    </message>
-    <message>
       <location line="+1"/>
       <source>Storage</source>
       <translation>Depolama</translation>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Storage disks not detected</source>
-      <translation>Depolama diski bulunamadı</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -2442,66 +2671,76 @@
     </message>
     <message>
       <location line="+1"/>
-      <source>Show Desktop</source>
-      <translation>Masaüstünü Göster</translation>
-    </message>
-    <message>
-      <location line="+1"/>
       <source>Power menu</source>
       <translation>Güç menüsü</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Shortcuts</source>
-      <translation type="unfinished"/>
+      <translation>Kısayollar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Screen Capture</source>
-      <translation type="unfinished"/>
+      <translation>Ekran Yakalama</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Keep Awake</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Notes</source>
-      <translation type="unfinished"/>
+      <translation>Uyanık Tut</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Performance</source>
-      <translation type="unfinished"/>
+      <translation>Başarım</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Weather</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu</translation>
     </message>
     <message>
-      <location line="+229"/>
-      <source>Not detected</source>
-      <translation>Algılanmadı</translation>
+      <location line="+1"/>
+      <source>Clipboard</source>
+      <translation>Panoya Kopyala</translation>
     </message>
     <message>
-      <location line="+12"/>
-      <source>Add to right zone</source>
-      <translation type="unfinished"/>
+      <location line="+44"/>
+      <source>All</source>
+      <translation>Tümü</translation>
     </message>
     <message>
-      <location line="+9"/>
-      <source>Disable component</source>
-      <translation type="unfinished"/>
+      <location line="+2"/>
+      <source>Navigation</source>
+      <translation>Navigasyon</translation>
     </message>
     <message>
-      <location line="+143"/>
+      <location line="+2"/>
+      <source>System</source>
+      <translation>Sistem</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Sensors</source>
+      <translation>Sensörler</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Utilities</source>
+      <translation>Araçlar</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Plugins</source>
+      <translation>Eklentiler</translation>
+    </message>
+    <message>
+      <location line="+297"/>
       <source>Toggle &amp; rearrange</source>
       <translation>Aç/kapat ve yeniden sırala</translation>
     </message>
     <message>
-      <location line="+23"/>
+      <location line="+59"/>
       <source>Active components</source>
       <translation>Etkin bileşenler</translation>
     </message>
@@ -2526,50 +2765,50 @@
       <translation>Sağ Bölge</translation>
     </message>
     <message>
-      <location line="+61"/>
-      <source>Library</source>
-      <translation>Kitaplık</translation>
+      <location line="+225"/>
+      <source>Non supported item</source>
+      <translation>Desteklenmeyen öğe</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Disabled components</source>
-      <translation>Devre dışı bileşenler</translation>
+      <location line="+77"/>
+      <source>Not detected</source>
+      <translation>Algılanmadı</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Collapse items</source>
+      <translation>Öğeleri daralt</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Expand items</source>
+      <translation>Öğeleri genişlet</translation>
+    </message>
+    <message>
+      <location line="+14"/>
+      <source>Add to right zone</source>
+      <translation>Sağa bölge ekle</translation>
     </message>
     <message>
       <location line="+9"/>
-      <source>RESET</source>
-      <translation>SIFIRLA</translation>
+      <source>Disable component</source>
+      <translation>Bileşeni devre dışı bırak</translation>
     </message>
     <message>
-      <location line="+2"/>
-      <source>Restore the default taskbar component layout</source>
-      <translation>Varsayılan görev çubuğu bileşen düzenini geri yükler</translation>
+      <location line="+43"/>
+      <source>Drop here for System tray</source>
+      <translation>Sistem tepsisine bırakın</translation>
     </message>
     <message>
-      <location line="+15"/>
-      <source>Empty</source>
-      <translation>Boş</translation>
+      <location line="+0"/>
+      <source>Drop here for Status icons</source>
+      <translation>Durum simgeleri için buraya bırakın</translation>
     </message>
   </context>
   <context>
     <name>BarDock</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarDock.qml" line="+17"/>
-      <source>Group all windows</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Pinned icon holds first window</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>No grouping</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarDock.qml" line="+12"/>
       <source>Dock</source>
       <translation>Rıhtım</translation>
     </message>
@@ -2579,64 +2818,14 @@
       <translation>Bileşeni etkinleştir</translation>
     </message>
     <message>
-      <location line="+13"/>
-      <source>Icon size</source>
-      <translation>Simge boyutu</translation>
+      <location line="+16"/>
+      <source>Dock settings</source>
+      <translation>Dock ayarları</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Size of app icons in the dock</source>
-      <translation>Rıhtımdaki uygulama simgelerinin boyutu</translation>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Recolor icons</source>
-      <translation>Simgeleri yeniden renklendir</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Recolor application icons using the system theme</source>
-      <translation>Uygulama simgelerini sistem temasına göre yeniden renklendirir</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Show app badges</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Show the count, progress and urgency an app publishes for its dock icon</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Filter by current desktop</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Only show applications and windows belonging to the active virtual desktop</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Window grouping</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>How windows of one app share a dock icon: grouped, pinned icon holds the first window only, or every window on its own icon</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+9"/>
-      <source>Preview window on desktop</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Highlight and show the window itself on the workspace while hovering over dock previews</source>
-      <translation type="unfinished"/>
+      <source>Configure dock panel, bar dock, and shared options</source>
+      <translation>Dock panelini, bar dock&apos;u ve paylaşılan seçenekleri yapılandırın</translation>
     </message>
   </context>
   <context>
@@ -2644,22 +2833,22 @@
     <message>
       <location filename="../modules/nexus/pages/panels/taskbar/BarGithub.qml" line="+17"/>
       <source>GitHub</source>
-      <translation type="unfinished"/>
+      <translation>GitHub</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>No token set</source>
-      <translation type="unfinished"/>
+      <translation>Token ayarlı değil</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Last fetch failed</source>
-      <translation type="unfinished"/>
+      <translation>Son çekme başarısız oldu</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Connected as %1</source>
-      <translation type="unfinished"/>
+      <translation>%1 olarak bağlandı</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -2669,20 +2858,20 @@
     <message>
       <location line="+2"/>
       <source>Not fetched yet</source>
-      <translation type="unfinished"/>
+      <translation>Henüz çekilmedi</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Paste a token below and save it to enable the widget</source>
-      <translation type="unfinished"/>
+      <translation>Aşağıya bir token yapıştırın ve widget&apos;ı etkinleştirmek için kaydedin</translation>
     </message>
     <message>
-      <location line="+50"/>
+      <location line="+49"/>
       <source>Configuration</source>
       <translation>Yapılandırma</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+11"/>
       <source>Component background</source>
       <translation>Bileşen arka planı</translation>
     </message>
@@ -2692,14 +2881,14 @@
       <translation>GitHub etkinlik bileşeninin arkasına düz bir arka plan çizer</translation>
     </message>
     <message>
-      <location line="+32"/>
-      <source>Personal Access Token</source>
-      <translation>Kişisel Erişim Belirteci</translation>
+      <location line="+7"/>
+      <source>Personal access token</source>
+      <translation>Kişisel erişim tokenı</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Used to fetch your contribution graph (read:user)</source>
-      <translation>Katkı grafiğinizi almak için kullanılır (read:user)</translation>
+      <location line="+1"/>
+      <source>Needs the read:user scope</source>
+      <translation>read:user kapsamına ihtiyaç duyuyor</translation>
     </message>
   </context>
   <context>
@@ -2707,40 +2896,40 @@
     <message>
       <location filename="../modules/nexus/pages/panels/taskbar/BarGreeter.qml" line="+20"/>
       <source>Time of day</source>
-      <translation type="unfinished"/>
+      <translation>Günün saati</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Slideshow</source>
-      <translation type="unfinished"/>
+      <translation>Slayt gösterisi</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>PM</source>
-      <translation type="unfinished"/>
+      <translation>PM</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>AM</source>
-      <translation type="unfinished"/>
+      <translation>AM</translation>
     </message>
     <message>
       <location line="+15"/>
       <source>Greeter</source>
-      <translation type="unfinished"/>
+      <translation>Karşılama</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Reset Defaults</source>
-      <translation type="unfinished"/>
+      <translation>Varsayılanları sıfırla</translation>
     </message>
     <message>
-      <location line="+15"/>
+      <location line="+14"/>
       <source>General Settings</source>
-      <translation type="unfinished"/>
+      <translation>Genel Ayarlar</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Enable component</source>
       <translation>Bileşeni etkinleştir</translation>
     </message>
@@ -2750,49 +2939,49 @@
       <translation>Ters çevrilmiş</translation>
     </message>
     <message>
-      <location line="+10"/>
-      <source>Show on hover</source>
-      <translation>Üzerine gelince göster</translation>
+      <location line="+11"/>
+      <source>Enable popout</source>
+      <translation>Çıkartmayı etkinleştir</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Only show the greeter while hovering</source>
-      <translation type="unfinished"/>
+      <source>Show a popout panel for the greeter</source>
+      <translation>Karşılama için açılır panel göster</translation>
     </message>
     <message>
       <location line="+11"/>
-      <source>Popout on hover</source>
-      <translation>Üzerine gelince açılır pencere</translation>
+      <source>Open on hover</source>
+      <translation>Üzerine gelince aç</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Show a greeter popout when hovering</source>
-      <translation type="unfinished"/>
+      <source>Open popout on hover instead of on click</source>
+      <translation>Tıklama yerine üzerine gelince açılır panel aç</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>Animation Mechanism</source>
-      <translation type="unfinished"/>
+      <translation>Animasyon Mekanizması</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
       <source>Mode</source>
-      <translation type="unfinished"/>
+      <translation>Kip</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch media according to time of day or cycle through a slideshow</source>
-      <translation type="unfinished"/>
+      <translation>Günün saatine göre medya değiştir veya slayt gösterisi döngüsü</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Time of Day Periods &amp; Media</source>
-      <translation type="unfinished"/>
+      <translation>Günün Saatleri ve Medya</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Morning Media</source>
-      <translation type="unfinished"/>
+      <translation>Sabah Medya</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -2800,328 +2989,381 @@
       <location line="+46"/>
       <location line="+46"/>
       <source>Not set</source>
-      <translation type="unfinished"/>
+      <translation>Ayarlı değil</translation>
     </message>
     <message>
       <location line="-132"/>
-      <source>Select Morning Media</source>
-      <translation type="unfinished"/>
+      <source>Morning media</source>
+      <translation>Sabah medya</translation>
     </message>
     <message>
       <location line="+1"/>
       <location line="+46"/>
       <location line="+46"/>
       <location line="+46"/>
-      <location line="+191"/>
+      <location line="+185"/>
       <source>Multimedia files (Images, GIFs, Videos)</source>
-      <translation type="unfinished"/>
+      <translation>Çoklu ortam dosyaları (Resimler, GIF&apos;ler, Videolar)</translation>
     </message>
     <message>
-      <location line="-318"/>
+      <location line="-312"/>
       <source>Morning start time</source>
-      <translation type="unfinished"/>
+      <translation>Sabah başlangıç saati</translation>
     </message>
     <message>
       <location line="+15"/>
-      <source>Morning Greeting Text</source>
-      <translation type="unfinished"/>
+      <source>Morning greeting</source>
+      <translation>Sabah selamı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Good Morning</source>
-      <translation type="unfinished"/>
+      <translation>Günaydın</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Afternoon Media</source>
-      <translation type="unfinished"/>
+      <translation>Öğleden sonra Medya</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Select Afternoon Media</source>
-      <translation type="unfinished"/>
+      <source>Afternoon media</source>
+      <translation>Öğleden sonra medya</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Afternoon start time</source>
-      <translation type="unfinished"/>
+      <translation>Öğleden sonra başlangıç zamanı</translation>
     </message>
     <message>
       <location line="+15"/>
-      <source>Afternoon Greeting Text</source>
-      <translation type="unfinished"/>
+      <source>Afternoon greeting</source>
+      <translation>Öğleden sonra selamı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Good Afternoon</source>
-      <translation type="unfinished"/>
+      <translation>İyi Öğleden Sonra</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Evening Media</source>
-      <translation type="unfinished"/>
+      <translation>Akşam Medyası</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Select Evening Media</source>
-      <translation type="unfinished"/>
+      <source>Evening media</source>
+      <translation>Akşam medyası</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Evening start time</source>
-      <translation type="unfinished"/>
+      <translation>Akşam başlangıç zamanı</translation>
     </message>
     <message>
       <location line="+15"/>
-      <source>Evening Greeting Text</source>
-      <translation type="unfinished"/>
+      <source>Evening greeting</source>
+      <translation>Akşam selamı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Good Evening</source>
-      <translation type="unfinished"/>
+      <translation>İyi Akşam</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Night Media</source>
-      <translation type="unfinished"/>
+      <translation>Gece Medyası</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Select Night Media</source>
-      <translation type="unfinished"/>
+      <source>Night media</source>
+      <translation>Gece medyası</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Night start time</source>
-      <translation type="unfinished"/>
+      <translation>Gece başlangıç zamanı</translation>
     </message>
     <message>
-      <location line="+16"/>
-      <source>Night Greeting Text</source>
-      <translation type="unfinished"/>
+      <location line="+15"/>
+      <source>Night greeting</source>
+      <translation>Gece selamı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Good Night</source>
-      <translation type="unfinished"/>
+      <translation>İyi Gece</translation>
     </message>
     <message>
       <location line="+10"/>
-      <source>Slideshow Timing &amp; Order</source>
-      <translation type="unfinished"/>
+      <source>Slideshow timing &amp; order</source>
+      <translation>Slayt gösterisi zamanlaması ve sırası</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+5"/>
       <source>Slide interval</source>
-      <translation type="unfinished"/>
+      <translation>Slayt aralığı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 seconds</source>
-      <translation type="unfinished"/>
+      <translation>%1 saniye</translation>
     </message>
     <message>
       <location line="+14"/>
       <source>Random shuffle</source>
-      <translation type="unfinished"/>
+      <translation>Rastgele karıştırma</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Pick random media instead of cycling sequentially</source>
-      <translation type="unfinished"/>
+      <translation>Sıralı döngü yerine rastgele medya seç</translation>
     </message>
     <message>
       <location line="+11"/>
-      <source>Slideshow Greeting Text</source>
-      <translation type="unfinished"/>
+      <source>Slideshow greeting</source>
+      <translation>Slayt gösterisi selamı</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Optional custom text on bar, supports {user}</source>
-      <translation type="unfinished"/>
+      <source>Custom text in the bar; supports {user}</source>
+      <translation>Çubukta özel metin; {user} desteklenir</translation>
     </message>
     <message>
       <location line="+1"/>
-      <location line="+13"/>
+      <location line="+12"/>
       <source>Blank for defaults</source>
-      <translation type="unfinished"/>
+      <translation>Varsayılanlar için boş bırak</translation>
     </message>
     <message>
       <location line="-2"/>
-      <source>Slideshow Greeting Icon</source>
-      <translation type="unfinished"/>
+      <source>Slideshow greeting icon</source>
+      <translation>Slayt gösterisi selamı simgesi</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Material icon name for the bar widget</source>
-      <translation type="unfinished"/>
+      <translation>Çubuk bileşeni için Material simge adı</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Slideshow Folders</source>
-      <translation type="unfinished"/>
+      <translation>Slayt gösterisi klasörleri</translation>
     </message>
     <message>
-      <location line="+8"/>
-      <source>Add Media Folder</source>
-      <translation type="unfinished"/>
+      <location line="+7"/>
+      <source>Add media folder</source>
+      <translation>Medya klasörü ekle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Select a folder containing images, GIFs, or videos</source>
-      <translation type="unfinished"/>
+      <translation>Görüntü, GIF veya video içeren bir klasör seçin</translation>
     </message>
     <message>
       <location line="+6"/>
-      <source>Select Media Folder</source>
-      <translation type="unfinished"/>
+      <source>Media folder</source>
+      <translation>Medya klasörü</translation>
     </message>
     <message>
-      <location line="+64"/>
-      <source>Individual Slideshow Media</source>
-      <translation type="unfinished"/>
+      <location line="+63"/>
+      <source>Slideshow media</source>
+      <translation>Slayt gösterisi medyası</translation>
     </message>
     <message>
-      <location line="+8"/>
-      <source>Add Media File</source>
-      <translation type="unfinished"/>
+      <location line="+7"/>
+      <source>Add media file</source>
+      <translation>Medya dosyası ekle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Select specific image, GIF, or video file to include</source>
-      <translation type="unfinished"/>
+      <translation>Dahil etmek için belirli bir resim, GIF veya video dosyası seçin</translation>
     </message>
     <message>
       <location line="+6"/>
-      <source>Select a Media File</source>
-      <translation type="unfinished"/>
+      <source>Media file</source>
+      <translation>Medya dosyası</translation>
+    </message>
+  </context>
+  <context>
+    <name>BarIconMeta</name>
+    <message>
+      <location filename="../services/BarIconMeta.qml" line="+12"/>
+      <source>Lock keys</source>
+      <translation>Kilit tuşları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Privacy</source>
+      <translation>Gizlilik</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keyboard layout</source>
+      <translation>Klavye düzeni</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Speakers</source>
+      <translation>Hoparlörler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Microphone</source>
+      <translation>Mikrofon</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Network</source>
+      <translation>Ağ</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Ethernet</source>
+      <translation>Ethernet</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Bluetooth</source>
+      <translation>Bluetooth</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Battery</source>
+      <translation>Pil</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Device battery</source>
+      <translation>Cihaz bataryası</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Night light</source>
+      <translation>Gece ışığı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Notifications</source>
+      <translation>Bildirimler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Clipboard</source>
+      <translation>Panoya Kopyala</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Keep awake</source>
+      <translation>Uyanık tut</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Updates</source>
+      <translation>Güncellemeler</translation>
     </message>
   </context>
   <context>
     <name>BarKeepAwake</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarKeepAwake.qml" line="+10"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarKeepAwake.qml" line="+11"/>
       <source>Keep Awake</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Configuration</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Show active indicator</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Show a chip with the activation time when Keep Awake is on</source>
-      <translation type="unfinished"/>
+      <translation>Uyanık Tut</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Widget</source>
-      <translation type="unfinished"/>
+      <translation>Widget</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
       <source>Auto-hide when inactive</source>
-      <translation type="unfinished"/>
+      <translation>Etkin değilken otomatik gizle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hide the widget when Keep Awake is off</source>
-      <translation type="unfinished"/>
+      <translation>Uyanık tut kapalıysa widget&apos;ı gizle</translation>
     </message>
   </context>
   <context>
     <name>BarMedia</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarMedia.qml" line="+10"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarMedia.qml" line="+11"/>
       <source>Media</source>
-      <translation type="unfinished"/>
+      <translation>Ortam</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Configuration</source>
-      <translation type="unfinished"/>
+      <translation>Yapılandırma</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Background</source>
-      <translation type="unfinished"/>
+      <translation>Arka plan</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Render a solid background behind the widget</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Show visualiser</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Display animated frequency bars next to the title</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Inverted text direction</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Rotate the title the opposite way when the bar is vertical</source>
-      <translation type="unfinished"/>
+      <translation>Widget&apos;ın arkasında katı bir arka plan render et</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Auto-hide</source>
-      <translation type="unfinished"/>
+      <translation>Otomatik gizle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hide the widget when no media source is available</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Show title</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Show the track title in the bar, otherwise show an icon</source>
-      <translation type="unfinished"/>
+      <translation>Medya kaynağı yoksa widget&apos;ı gizle</translation>
     </message>
     <message>
       <location line="+10"/>
-      <source>Widget</source>
-      <translation type="unfinished"/>
+      <source>Show title</source>
+      <translation>Başlığı göster</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+1"/>
+      <source>Show the track title and source in the horizontal bar</source>
+      <translation>Yatay çubukta parça başlığını ve kaynağını göster</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Show controls</source>
+      <translation>Kontrolleri göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show previous, play/pause, and next buttons in the bar</source>
+      <translation>Çubukta önceki, oynat/duraklat ve sonraki düğmelerini göster</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Widget</source>
+      <translation>Widget</translation>
+    </message>
+    <message>
+      <location line="+3"/>
       <source>Max title length</source>
-      <translation type="unfinished"/>
+      <translation>Maksimum başlık uzunluğu</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Character count before the track title is cut off</source>
-      <translation type="unfinished"/>
+      <translation>Parça başlığı kesilmeden önceki karakter sayısı</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+13"/>
       <source>Ignored players</source>
-      <translation type="unfinished"/>
+      <translation>Yoksayılan oynatıcılar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Player names to skip, comma-separated; empty follows everything</source>
-      <translation type="unfinished"/>
+      <translation>Atlanacak oynatıcı adları, virgülle ayrılmış; boş ise her şey takip eder</translation>
     </message>
   </context>
   <context>
@@ -3129,121 +3371,121 @@
     <message>
       <location filename="../modules/nexus/pages/panels/taskbar/BarPerformance.qml" line="+13"/>
       <source>CPU</source>
-      <translation type="unfinished"/>
+      <translation>İşlemci</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>GPU</source>
-      <translation type="unfinished"/>
+      <translation>Ekran kartı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Memory</source>
-      <translation type="unfinished"/>
+      <translation>Bellek</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Storage</source>
-      <translation type="unfinished"/>
+      <translation>Depolama</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Network</source>
-      <translation type="unfinished"/>
+      <translation>Ağ</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Battery</source>
-      <translation type="unfinished"/>
+      <translation>Pil</translation>
     </message>
     <message>
       <location line="+6"/>
       <location line="+10"/>
       <source>Pill</source>
-      <translation type="unfinished"/>
+      <translation>Hap</translation>
     </message>
     <message>
       <location line="-8"/>
       <location line="+10"/>
       <source>Rectangle</source>
-      <translation type="unfinished"/>
+      <translation>Dikdörtgen</translation>
     </message>
     <message>
       <location line="-4"/>
       <source>Icon</source>
-      <translation type="unfinished"/>
+      <translation>Simge</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Performance</source>
-      <translation type="unfinished"/>
+      <translation>Başarım</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Specific widgets</source>
-      <translation type="unfinished"/>
+      <translation>Belirli widget&apos;lar</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Pill style</source>
-      <translation type="unfinished"/>
+      <translation>Şişe stili</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Choose the shape of the specific pills</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <location line="+41"/>
-      <source>Show values</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="-40"/>
-      <source>Show the value next to the icon in each pill</source>
-      <translation type="unfinished"/>
+      <translation>Belirli şişelerin şeklini seçin</translation>
     </message>
     <message>
       <location line="+10"/>
-      <source>Panel widget</source>
-      <translation type="unfinished"/>
+      <location line="+39"/>
+      <source>Show values</source>
+      <translation>Değerleri göster</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="-38"/>
+      <source>Show the value next to the icon in each pill</source>
+      <translation>Her pilin simgesinin yanına değeri göster</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Panel widget</source>
+      <translation>Panel widget&apos;i</translation>
+    </message>
+    <message>
+      <location line="+3"/>
       <source>Style</source>
-      <translation type="unfinished"/>
+      <translation>Stil</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Speed icon or a stat pill in the panel</source>
-      <translation type="unfinished"/>
+      <translation>Panelde hız simgesi veya istatistik pil&apos;i</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Metric</source>
-      <translation type="unfinished"/>
+      <translation>Metri</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Stat shown in the bar, the full data is in the popout</source>
-      <translation type="unfinished"/>
+      <translation>Çubukta gösterilen istatistik, tam veri açılır pencerede</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+13"/>
       <source>Show the value next to the icon in the panel widget</source>
-      <translation type="unfinished"/>
+      <translation>Panel widget&apos;inde simgenin yanına değeri göster</translation>
     </message>
   </context>
   <context>
     <name>BarPreviewScales</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarPreviewScales.qml" line="+15"/>
-      <source>Per Element Scaling Offset</source>
-      <translation>Öge Başına Ölçek Kaydırması</translation>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarPreviewScales.qml" line="+16"/>
+      <source>Per-element scaling offset</source>
+      <translation>Her eleman için ölçek kaydırma</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+13"/>
       <source>Enable per-element offsets</source>
       <translation>Öge başına kaydırmaları etkinleştir</translation>
     </message>
@@ -3253,7 +3495,12 @@
       <translation>Her açılır pencere türü için önizleme ölçeğini ve yazı tipini özelleştirin</translation>
     </message>
     <message>
-      <location line="+32"/>
+      <location line="+23"/>
+      <source>Turn this on to set a preview scale and a font scale for each popout type.</source>
+      <translation>Her açılır pencere türü için önizleme ölçeği ve yazı tipi ölçeği ayarlamak için açın</translation>
+    </message>
+    <message>
+      <location line="+21"/>
       <source>RESET ALL</source>
       <translation>TÜMÜNÜ SIFIRLA</translation>
     </message>
@@ -3275,7 +3522,12 @@
     <message>
       <location line="+22"/>
       <source>Greeter</source>
-      <translation type="unfinished"/>
+      <translation>Karşılama</translation>
+    </message>
+    <message>
+      <location line="+14"/>
+      <source>App menu</source>
+      <translation>Uygulama menüsü</translation>
     </message>
     <message>
       <location line="+14"/>
@@ -3290,7 +3542,7 @@
     <message>
       <location line="+14"/>
       <source>Bluetooth</source>
-      <translation type="unfinished"/>
+      <translation>Bluetooth</translation>
     </message>
     <message>
       <location line="+14"/>
@@ -3305,7 +3557,7 @@
     <message>
       <location line="+14"/>
       <source>GitHub</source>
-      <translation type="unfinished"/>
+      <translation>GitHub</translation>
     </message>
     <message>
       <location line="+14"/>
@@ -3340,171 +3592,116 @@
     <message>
       <location line="+14"/>
       <source>Now playing</source>
-      <translation type="unfinished"/>
+      <translation>Şimdi çalıyor</translation>
     </message>
   </context>
   <context>
     <name>BarScreenCapture</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarScreenCapture.qml" line="+10"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarScreenCapture.qml" line="+11"/>
       <source>Screen Capture</source>
-      <translation type="unfinished"/>
+      <translation>Ekran Yakalama</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Configuration</source>
-      <translation type="unfinished"/>
+      <translation>Yapılandırma</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Show screenshot buttons</source>
-      <translation type="unfinished"/>
+      <translation>Ekran görüntüsü düğmelerini göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show region/window/screen capture buttons</source>
-      <translation type="unfinished"/>
+      <translation>Bölge/pencere/ekran yakalama düğmelerini göster</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Show recording buttons</source>
-      <translation type="unfinished"/>
+      <translation>Kayıt düğmelerini göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show region/screen recording buttons</source>
-      <translation type="unfinished"/>
+      <translation>Bölge/ekran kaydı düğmelerini göster</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Show folder shortcuts</source>
-      <translation type="unfinished"/>
+      <translation>Klasör kısayollarını göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show buttons to open screenshots/recordings folders</source>
-      <translation type="unfinished"/>
+      <translation>Ekran görüntüleri/kayıt klasörlerini açmak için düğmeleri göster</translation>
     </message>
   </context>
   <context>
     <name>BarStatusIcons</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarStatusIcons.qml" line="+12"/>
-      <source>Lock keys</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Privacy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Keyboard layout</source>
-      <translation>Klavye düzeni</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Speakers</source>
-      <translation>Hoparlörler</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Microphone</source>
-      <translation>Mikrofon</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Network</source>
-      <translation>Ağ</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Ethernet</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Bluetooth</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Battery</source>
-      <translation>Pil</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Peripheral battery</source>
-      <translation>Çevre birimi pili</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Night light</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Notifications</source>
-      <translation>Bildirimler</translation>
-    </message>
-    <message>
-      <location line="+7"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarStatusIcons.qml" line="+11"/>
       <source>Status icons</source>
       <translation>Durum simgeleri</translation>
     </message>
     <message>
-      <location line="+11"/>
-      <source>Visible icons</source>
-      <translation>Görünür simgeler</translation>
+      <location line="+10"/>
+      <source>Layout</source>
+      <translation>Düzen</translation>
     </message>
     <message>
-      <location line="+26"/>
-      <source>Add entry</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Add new entry</source>
-      <translation type="unfinished"/>
+      <location line="+4"/>
+      <source>Toggle &amp; rearrange</source>
+      <translation>Aç/kapat ve yeniden sırala</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Add</source>
-      <translation>Ekle</translation>
+      <source>Rearranging moved to Toggle &amp; rearrange</source>
+      <translation>Yeniden düzenleme, Değiştir &amp; yeniden düzenle&apos;ye taşındı</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+6"/>
+      <source>Network</source>
+      <translation>Ağ</translation>
+    </message>
+    <message>
+      <location line="+4"/>
       <source>Wi-Fi</source>
-      <translation type="unfinished"/>
+      <translation>Kablosuz ağ</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show the Wi-Fi icon alongside the network icon</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Behavior</source>
-      <translation>Davranış</translation>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Popout on hover</source>
-      <translation>Üzerine gelince açılır pencere</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Show a details popout when hovering the status icons</source>
-      <translation>Durum simgelerinin üzerine gelindiğinde ayrıntılar açılır penceresini gösterir</translation>
+      <translation>Ağ simgesinin yanına kablosuz ağ simgesini göster</translation>
     </message>
   </context>
   <context>
     <name>BarTray</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarTray.qml" line="+15"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarTray.qml" line="+16"/>
       <source>Tray</source>
       <translation>Tepsi</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Tray style</source>
+      <translation>Tepsi stili</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Choose between the overflow box and expanding inline on the bar</source>
+      <translation>Taşınabilir kutu ile çubukta satır satır genişletme arasında seçim yap</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Modern</source>
+      <translation>Modern</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Expand on bar</source>
+      <translation>Çubukta genişlet</translation>
     </message>
     <message>
       <location line="+11"/>
@@ -3522,7 +3719,7 @@
       <translation>Sıkışık</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Popout on hover</source>
       <translation>Üzerine gelince açılır pencere</translation>
     </message>
@@ -3532,47 +3729,52 @@
       <translation>Üzerine gelindiğinde tepsi menüsü açılır penceresini gösterir</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Icons</source>
-      <translation type="unfinished"/>
+      <translation>Simgeler</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <source>Every icon stays on the bar while Compact is off, so Collapse applies once it is on.</source>
-      <translation type="unfinished"/>
+      <location line="+6"/>
+      <source>While Compact is off, every icon stays on the bar. Collapse only applies once Compact is on.</source>
+      <translation>Küçük mod kapalıyken her simge çubukta kalır. Küçük mod açık olduğunda yalnızca çökür</translation>
     </message>
     <message>
       <location line="+14"/>
       <source>Not running</source>
-      <translation type="unfinished"/>
+      <translation>Çalışmıyor</translation>
     </message>
     <message>
-      <location line="+49"/>
+      <location line="+48"/>
       <source>Forget</source>
-      <translation type="unfinished"/>
+      <translation>Unut</translation>
     </message>
     <message>
       <location line="+20"/>
       <source>No tray icons have been seen yet.</source>
-      <translation type="unfinished"/>
+      <translation>Henüz tepsi simgesi görülmedi</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Drag a row to change the order</source>
-      <translation type="unfinished"/>
+      <translation>Sıralamayı değiştirmek için bir satırı sürükleyin</translation>
     </message>
   </context>
   <context>
     <name>BarUpdates</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/BarUpdates.qml" line="+13"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/BarUpdates.qml" line="+20"/>
       <source>Updates</source>
       <translation>Güncellemeler</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+12"/>
       <source>Show update indicator</source>
       <translation>Güncelleme göstergesini göster</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Nothing to report while update checking is off</source>
+      <translation>Güncelleme kontrolü kapalıyken raporlanacak bir şey yok</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -3581,13 +3783,13 @@
     </message>
     <message>
       <location line="+13"/>
-      <source>Enable update checking</source>
-      <translation>Güncelleme denetimini etkinleştir</translation>
+      <source>Turn on update checking</source>
+      <translation>Güncelleme kontrolünü aç</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Enables the update indicator and periodic checks (every 30 minutes)</source>
-      <translation>Güncelleme göstergesini ve düzenli denetimleri etkinleştirir (30 dakikada bir)</translation>
+      <source>Periodic checks and the indicator are off</source>
+      <translation>Periyodik kontroller ve gösterge kapalı</translation>
     </message>
   </context>
   <context>
@@ -3595,47 +3797,47 @@
     <message>
       <location filename="../modules/nexus/pages/panels/taskbar/BarWeather.qml" line="+15"/>
       <source>Auto</source>
-      <translation type="unfinished"/>
+      <translation>Otomatik</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>°C</source>
-      <translation type="unfinished"/>
+      <translation>°C</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>°F</source>
-      <translation type="unfinished"/>
+      <translation>°F</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Weather</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Units</source>
-      <translation type="unfinished"/>
+      <translation>Birimler</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Temperature</source>
-      <translation type="unfinished"/>
+      <translation>Sıcaklık</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Units for weather temperatures</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu sıcaklıklarının birimi</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Location</source>
-      <translation type="unfinished"/>
+      <translation>Konum</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Set the weather location</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu konumunu ayarla</translation>
     </message>
   </context>
   <context>
@@ -3643,12 +3845,12 @@
     <message>
       <location filename="../modules/nexus/pages/panels/taskbar/BarWorkspaces.qml" line="+18"/>
       <source>Shape</source>
-      <translation type="unfinished"/>
+      <translation>Şekil</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Text</source>
-      <translation type="unfinished"/>
+      <translation>Metin</translation>
     </message>
     <message>
       <location line="+4"/>
@@ -3683,12 +3885,12 @@
     <message>
       <location line="+8"/>
       <source>Indicator style</source>
-      <translation type="unfinished"/>
+      <translation>Gösterge stili</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Draw each workspace as a material shape or as its number</source>
-      <translation type="unfinished"/>
+      <translation>Her çalışma alanını bir malzeme şekli veya numarası olarak çiz</translation>
     </message>
     <message>
       <location line="+8"/>
@@ -3703,12 +3905,12 @@
     <message>
       <location line="+8"/>
       <source>Show unoccupied</source>
-      <translation type="unfinished"/>
+      <translation>Boş olanları göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show workspaces that are inactive and empty</source>
-      <translation type="unfinished"/>
+      <translation>İnaktif ve boş çalışma alanlarını göster</translation>
     </message>
     <message>
       <location line="+7"/>
@@ -3721,74 +3923,98 @@
       <translation>En fazla pencere simgesi</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Per monitor</source>
-      <translation type="unfinished"/>
+      <translation>Monitöre göre</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hide workspaces not on the current monitor</source>
-      <translation type="unfinished"/>
+      <translation>Geçerli monitörde olmayan çalışma alanlarını gizle</translation>
     </message>
   </context>
   <context>
     <name>Battery</name>
     <message>
-      <location filename="../modules/bar/popouts/Battery.qml" line="+23"/>
+      <location filename="../modules/bar/popouts/Battery.qml" line="+51"/>
+      <source>Full</source>
+      <translation>Dolu</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Holding at %1</source>
+      <translation>Şu anda %1 tutuluyor</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>until %1</source>
+      <translation>%1&apos;e kadar</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>full at %1</source>
+      <translation>%1&apos;de dolu</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>%1h %2m</source>
+      <translation>%1h %2m</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1h</source>
+      <translation>%1h</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1m</source>
+      <translation>%1m</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1 left</source>
+      <translation>%1 kaldı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1 to full</source>
+      <translation>%1 dolu olana kadar</translation>
+    </message>
+    <message>
+      <location line="+13"/>
       <source>The device is too hot</source>
-      <translation type="unfinished"/>
+      <translation>Cihaz çok sıcak</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>The device is on a lap</source>
-      <translation type="unfinished"/>
+      <translation>Cihaz dizinizde</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Unknown reason</source>
-      <translation type="unfinished"/>
+      <translation>Bilinmeyen sebep</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+200"/>
+      <source>Performance degraded</source>
+      <translation>Performans düşüşü</translation>
+    </message>
+    <message>
+      <location line="+187"/>
       <source>Battery</source>
       <translation>Pil</translation>
     </message>
     <message>
-      <location line="+146"/>
-      <source>%1%</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
       <location line="+0"/>
-      <source>N/A</source>
-      <translation>Yok</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>No battery detected</source>
-      <translation>Pil algılanmadı</translation>
-    </message>
-    <message>
-      <location line="+3"/>
-      <location line="+5"/>
-      <source>~ %1</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="-2"/>
-      <source>Fully charged!</source>
-      <translation>Tamamen doldu!</translation>
-    </message>
-    <message>
-      <location line="+40"/>
-      <source>Performance degraded: %1</source>
-      <translation type="unfinished"/>
+      <source>Power</source>
+      <translation>Güç</translation>
     </message>
   </context>
   <context>
     <name>BatteryMonitor</name>
     <message>
-      <location filename="../modules/BatteryMonitor.qml" line="+29"/>
+      <location filename="../modules/BatteryMonitor.qml" line="+30"/>
       <source>Charger unplugged</source>
       <translation>Şarj aleti çıkarıldı</translation>
     </message>
@@ -3821,9 +4047,19 @@
   <context>
     <name>BatteryTank</name>
     <message>
-      <location filename="../modules/dashboard/performance/BatteryTank.qml" line="+79"/>
+      <location filename="../modules/dashboard/performance/BatteryTank.qml" line="+87"/>
       <source>Battery</source>
       <translation>Pil</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>%1 W</source>
+      <translation>%1 W</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>%1 health</source>
+      <translation>%1 sağlığı</translation>
     </message>
     <message>
       <location line="+13"/>
@@ -3831,9 +4067,17 @@
       <translation>Dolu</translation>
     </message>
     <message>
-      <location line="+3"/>
+      <location line="+4"/>
       <source>Charging</source>
       <translation>Şarj oluyor</translation>
+    </message>
+  </context>
+  <context>
+    <name>BlobPopup</name>
+    <message>
+      <location filename="../modules/nexus/common/BlobPopup.qml" line="+117"/>
+      <source>Open picker</source>
+      <translation>Seçiciyi aç</translation>
     </message>
   </context>
   <context>
@@ -3841,7 +4085,7 @@
     <message>
       <location filename="../modules/bar/popouts/Bluetooth.qml" line="+28"/>
       <source>Bluetooth</source>
-      <translation type="unfinished"/>
+      <translation>Bluetooth</translation>
     </message>
     <message>
       <location line="+24"/>
@@ -3866,7 +4110,7 @@
     <message>
       <location line="+61"/>
       <source>%1%</source>
-      <translation type="unfinished"/>
+      <translation>%1%</translation>
     </message>
     <message>
       <location line="+59"/>
@@ -3878,21 +4122,17 @@
     <name>BluetoothPage</name>
     <message>
       <location filename="../modules/nexus/pages/BluetoothPage.qml" line="+20"/>
-      <source>Connected devices</source>
-      <translation>Bağlı aygıtlar</translation>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Connected Devices</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
+      <location line="+12"/>
       <source>Bluetooth</source>
-      <translation type="unfinished"/>
+      <translation>Bluetooth</translation>
     </message>
     <message>
-      <location line="+15"/>
+      <location line="-3"/>
+      <source>Connected Devices</source>
+      <translation>Bağlı Cihazlar</translation>
+    </message>
+    <message>
+      <location line="+18"/>
       <source>No saved devices</source>
       <translation>Kayıtlı aygıt yok</translation>
     </message>
@@ -3917,12 +4157,12 @@
       <translation>Kayıtlı</translation>
     </message>
     <message>
-      <location line="+77"/>
+      <location line="+76"/>
       <source>Pair new device</source>
       <translation>Yeni aygıt eşleştir</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Discoverable</source>
       <translation>Keşfedilebilir</translation>
     </message>
@@ -3932,7 +4172,7 @@
       <translation>Yakındaki aygıtların bunu bulmasına izin ver</translation>
     </message>
     <message>
-      <location line="+16"/>
+      <location line="+15"/>
       <source>Pairable</source>
       <translation>Eşleştirilebilir</translation>
     </message>
@@ -3975,12 +4215,12 @@
     <message>
       <location filename="../services/Brightness.qml" line="+134"/>
       <source>Increase brightness</source>
-      <translation type="unfinished"/>
+      <translation>Parlaklığı artır</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Decrease brightness</source>
-      <translation type="unfinished"/>
+      <translation>Parlaklığı azalt</translation>
     </message>
   </context>
   <context>
@@ -4110,6 +4350,19 @@
     </message>
   </context>
   <context>
+    <name>CaelestiafetchCard</name>
+    <message>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/CaelestiafetchCard.qml" line="+38"/>
+      <source>%1 hours, %2 mins</source>
+      <translation>%1 saat, %2 dk</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1 mins</source>
+      <translation>%1 dk</translation>
+    </message>
+  </context>
+  <context>
     <name>CalcItem</name>
     <message>
       <location filename="../modules/launcher/items/CalcItem.qml" line="+60"/>
@@ -4130,186 +4383,213 @@
   <context>
     <name>CalendarPage</name>
     <message>
-      <location filename="../modules/nexus/pages/services/CalendarPage.qml" line="+18"/>
-      <source>7 days</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>14 days</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>30 days</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <location line="+27"/>
-      <location line="+113"/>
-      <source>Calendar</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="-124"/>
-      <source>Reading calendars…</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+2"/>
-      <source>%1: %2</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+2"/>
-      <source>No calendar added yet</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+2"/>
-      <source>Not read yet</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+2"/>
-      <source>Updated %1 · %2 events ahead</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+14"/>
-      <source>Calendars</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+15"/>
-      <source>Add the calendar&apos;s iCal address. In Google Calendar that is Settings -&gt; your calendar -&gt; &quot;Secret address in iCal format&quot;; Nextcloud and Fastmail call it an export or subscription link, and a local .ics file works too. The address is read only and re-read every few minutes, so changes made in Google appear here without doing anything.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Name</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Work</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>iCal address</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+21"/>
-      <source>Paste the address, then add it</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Add</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+66"/>
-      <source>Agenda</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Look ahead</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>How far the agenda and the calendar popout look for events</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+2"/>
-      <source>%1 days</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+35"/>
-      <source>Refresh</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>CalendarPopout</name>
-    <message>
-      <location filename="../modules/bar/popouts/CalendarPopout.qml" line="+29"/>
+      <location filename="../modules/bar/popouts/clock/CalendarPage.qml" line="+81"/>
       <source>Today</source>
-      <translation type="unfinished"/>
+      <translation>Bugün</translation>
     </message>
     <message>
-      <location line="+24"/>
+      <location line="+100"/>
       <source>All day</source>
-      <translation type="unfinished"/>
+      <translation>Tüm gün</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>No calendars yet - click to add one</source>
-      <translation type="unfinished"/>
+      <translation>Henüz takvim yok - eklemek için tıklayın</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Could not read %1 - click to check the address</source>
-      <translation type="unfinished"/>
+      <translation>%1 okunamadı - adresi kontrol etmek için tıklayın</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>No events</source>
-      <translation type="unfinished"/>
+      <translation>Etkinlik yok</translation>
+    </message>
+    <message>
+      <location line="+658"/>
+      <source>What&apos;s on %1?</source>
+      <translation>%1 ne var?</translation>
+    </message>
+    <message>
+      <location line="+37"/>
+      <source>Tip: click a day to see its events</source>
+      <translation>İpucu: bir günü tıklayın, etkinliklerini görün</translation>
+    </message>
+    <message>
+      <location line="+93"/>
+      <source>%1 · Public holiday</source>
+      <translation>%1 · Halk tatili</translation>
+    </message>
+    <message>
+      <location line="+74"/>
+      <source>years</source>
+      <translation>yıl</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>day</source>
+      <translation>gün</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>days</source>
+      <translation>gün</translation>
+    </message>
+    <message>
+      <location filename="../modules/nexus/pages/services/CalendarPage.qml" line="+18"/>
+      <source>7 days</source>
+      <translation>7 gün</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>14 days</source>
+      <translation>14 gün</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>30 days</source>
+      <translation>30 gün</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <location line="+27"/>
+      <location line="+110"/>
+      <source>Calendar</source>
+      <translation>Takvim</translation>
+    </message>
+    <message>
+      <location line="-121"/>
+      <source>Reading calendars…</source>
+      <translation>Takvimler okunuyor…</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>%1: %2</source>
+      <translation>%1: %2</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>No calendar added yet</source>
+      <translation>Henüz takvim eklenmedi</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Not read yet</source>
+      <translation>Henüz okunmadı</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Updated %1 · %2 events ahead</source>
+      <translation>Güncellendi %1 · %2 etkinlik ileride</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Calendars</source>
+      <translation>Takvimler</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Add the calendar&apos;s iCal address. In Google Calendar it is under Settings, then your calendar, then Secret address in iCal format. Nextcloud and Fastmail call it an export or subscription link, and a local .ics file works too. The address is read only and refreshed every few minutes, so changes in Google show up here on their own.</source>
+      <translation>Takvimin iCal adresini ekleyin. Google Takvim&apos;de Ayarlar altında, takviminiz altında, iCal formatında Gizli adres bulunur. Nextcloud ve Fastmail bunu ihracat veya abonelik bağlantısı olarak adlandırır, yerel .ics dosyası da çalışır. Adres salt okunur ve birkaç dakikada bir yenilenir, bu yüzden Google&apos;daki değişiklikler burada otomatik olarak görünür.</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Name</source>
+      <translation>Ad</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Work</source>
+      <translation>Çalışma</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>iCal address</source>
+      <translation>iCal adresi</translation>
+    </message>
+    <message>
+      <location line="+21"/>
+      <source>Paste the address, then add it</source>
+      <translation>Adresi yapıştırın, ardından ekleyin</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Add</source>
+      <translation>Ekle</translation>
+    </message>
+    <message>
+      <location line="+67"/>
+      <source>Agenda</source>
+      <translation>Ajanda</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Look ahead</source>
+      <translation>Önce bak</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How far the agenda and the calendar popout look for events</source>
+      <translation>Ajanda ve takvim açılırının etkinlikleri ne kadar ileriye bakacağını belirler</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>%1 days</source>
+      <translation>%1 gün</translation>
+    </message>
+    <message>
+      <location line="+33"/>
+      <source>Refresh</source>
+      <translation>Yenile</translation>
     </message>
   </context>
   <context>
     <name>CalendarWidget</name>
     <message>
-      <location filename="../modules/background/desktopicons/widgets/CalendarWidget.qml" line="+30"/>
+      <location filename="../modules/background/desktopicons/widgets/CalendarWidget.qml" line="+33"/>
       <source>No calendars yet</source>
-      <translation type="unfinished"/>
+      <translation>Henüz takvim yok</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Could not read %1</source>
-      <translation type="unfinished"/>
+      <translation>%1 okunamadı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>No events</source>
-      <translation type="unfinished"/>
+      <translation>Etkinlik yok</translation>
     </message>
     <message>
       <location line="+16"/>
       <source>All day</source>
-      <translation type="unfinished"/>
+      <translation>Tüm gün</translation>
     </message>
   </context>
   <context>
     <name>CaptureCard</name>
     <message>
-      <location filename="../modules/utilities/cards/CaptureCard.qml" line="+94"/>
+      <location filename="../modules/utilities/cards/CaptureCard.qml" line="+105"/>
       <source>Screen Capture</source>
-      <translation type="unfinished"/>
+      <translation>Ekran Yakalama</translation>
     </message>
     <message>
       <location line="+25"/>
       <source>Paused</source>
-      <translation type="unfinished"/>
+      <translation>Duraklatıldı</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Running...</source>
-      <translation type="unfinished"/>
+      <translation>Çalışıyor...</translation>
     </message>
     <message>
       <location line="+21"/>
       <location line="+187"/>
       <source>Record</source>
-      <translation type="unfinished"/>
+      <translation>Kayıt</translation>
     </message>
     <message>
       <location line="-186"/>
@@ -4318,95 +4598,95 @@
       <location line="+9"/>
       <location line="+10"/>
       <source>Start</source>
-      <translation type="unfinished"/>
+      <translation>Başlat</translation>
     </message>
     <message>
       <location line="-29"/>
       <source>Record with Sound</source>
-      <translation type="unfinished"/>
+      <translation>Sesli kayıt</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Record with Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofonlu kayıt</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Both Sound &amp; Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Hem Ses hem Mikrofon</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Record GIF</source>
-      <translation type="unfinished"/>
+      <translation>GIF kaydet</translation>
     </message>
     <message>
       <location line="+9"/>
       <location line="+84"/>
       <source>Use Spectacle</source>
-      <translation type="unfinished"/>
+      <translation>Spectacle kullan</translation>
     </message>
     <message>
       <location line="-83"/>
       <location line="+84"/>
       <source>Spectacle</source>
-      <translation type="unfinished"/>
+      <translation>Spectacle</translation>
     </message>
     <message>
       <location line="-62"/>
       <source>Capture region</source>
-      <translation type="unfinished"/>
+      <translation>Bölge yakala</translation>
     </message>
     <message>
       <location line="+1"/>
       <location line="+109"/>
       <source>Capture</source>
-      <translation type="unfinished"/>
+      <translation>Yakala</translation>
     </message>
     <message>
       <location line="-99"/>
       <source>Capture fullscreen</source>
-      <translation type="unfinished"/>
+      <translation>Tam ekran yakala</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Fullscreen</source>
-      <translation type="unfinished"/>
+      <translation>Tam ekran</translation>
     </message>
     <message>
       <location line="+13"/>
       <source>Capture active window</source>
-      <translation type="unfinished"/>
+      <translation>Etkin pencereyi yakala</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Window</source>
-      <translation type="unfinished"/>
+      <translation>Pencere</translation>
     </message>
     <message>
       <location line="+13"/>
       <source>Recognize text</source>
-      <translation type="unfinished"/>
+      <translation>Metni tanı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Recognize</source>
-      <translation type="unfinished"/>
+      <translation>Tanı</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Search image</source>
-      <translation type="unfinished"/>
+      <translation>Görüntüyü ara</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Search</source>
-      <translation type="unfinished"/>
+      <translation>Arama</translation>
     </message>
     <message>
       <location line="+198"/>
       <source>Recording %1</source>
-      <translation type="unfinished"/>
+      <translation>%1 kaydediliyor</translation>
     </message>
   </context>
   <context>
@@ -4414,12 +4694,12 @@
     <message>
       <location filename="../modules/osd/floating/CardOsd.qml" line="+72"/>
       <source>Muted</source>
-      <translation type="unfinished"/>
+      <translation>Sessiz</translation>
     </message>
     <message>
       <location line="+98"/>
       <source>0%</source>
-      <translation type="unfinished"/>
+      <translation>0%</translation>
     </message>
   </context>
   <context>
@@ -4447,7 +4727,7 @@
     <message>
       <location line="+1"/>
       <source>Video</source>
-      <translation type="unfinished"/>
+      <translation>Video</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -4510,7 +4790,111 @@
     <message>
       <location filename="../modules/sidebar/ai/ChatMessage.qml" line="+156"/>
       <source>Thought Process</source>
-      <translation type="unfinished"/>
+      <translation>Düşünce Süreci</translation>
+    </message>
+  </context>
+  <context>
+    <name>Chrono</name>
+    <message>
+      <location filename="../services/Chrono.qml" line="+156"/>
+      <source>Short break</source>
+      <translation>Kısa ara</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Long break</source>
+      <translation>Uzun ara</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <location line="+162"/>
+      <source>Focus</source>
+      <translation>Odaklan</translation>
+    </message>
+    <message>
+      <location line="-3"/>
+      <source>Cycle complete · %1 break</source>
+      <translation>Döngü tamamlandı · %1 ara</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Back to focus · %1</source>
+      <translation>Odaklanmaya geri dön · %1</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Focus done · %1 break</source>
+      <translation>Odaklanma tamamlandı · %1 ara</translation>
+    </message>
+    <message>
+      <location line="+88"/>
+      <source>Your %1 timer has finished</source>
+      <translation>%1 zamanlayıcınız tamamlandı</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Timers</source>
+      <translation>Zamanlayıcılar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Time&apos;s up</source>
+      <translation>Zaman doldu</translation>
+    </message>
+    <message>
+      <location line="+55"/>
+      <source>%1 h</source>
+      <translation>%1 h</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>%1 min</source>
+      <translation>%1 dk</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>%1 s</source>
+      <translation>%1 s</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>0 s</source>
+      <translation>0 s</translation>
+    </message>
+    <message>
+      <location line="+89"/>
+      <source>Open the clock popout on the calendar</source>
+      <translation>Takvimde saat açılır penceresini aç</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Open the clock popout on the timer</source>
+      <translation>Zamanlayıcıda saat açılır penceresini aç</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Open the clock popout on Focus (Pomodoro)</source>
+      <translation>Odak (Pomodoro)da saat açılır penceresini aç</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Open the clock popout on the stopwatch</source>
+      <translation>Kronometrede saat açılır penceresini aç</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Open the clock popout on world clocks</source>
+      <translation>Dünya saatlerinde saat açılır penceresini aç</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Start a focus session, or pause/resume the current one</source>
+      <translation>Bir odak oturumu başlat veya mevcut olanı duraklat/başlat</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Pause or resume the running timer, focus session or stopwatch</source>
+      <translation>Çalışan zamanlayıcı, odak oturumu veya kronometreyi duraklat veya devam ettir</translation>
     </message>
   </context>
   <context>
@@ -4519,6 +4903,112 @@
       <location filename="../modules/launcher/items/ClipItem.qml" line="+31"/>
       <source>Copied to clipboard</source>
       <translation>Panoya kopyalandı</translation>
+    </message>
+  </context>
+  <context>
+    <name>ClipboardPage</name>
+    <message>
+      <location filename="../modules/nexus/pages/services/ClipboardPage.qml" line="+18"/>
+      <source>Bar popout</source>
+      <translation>Çubuk açılır penceresi</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Launcher</source>
+      <translation>Başlatıcı</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Clipboard</source>
+      <translation>Panoya Kopyala</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Behavior</source>
+      <translation>Davranış</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Default clipboard</source>
+      <translation>Varsayılan panoya</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Which clipboard panel Meta+V opens</source>
+      <translation>Meta+V&apos;nin açtığı panoya paneli</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Bar status icon</source>
+      <translation>Çubuk durum simgesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the clipboard icon in the bar status pill</source>
+      <translation>Çubuk durum pillinde panoya simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Max clipboard entries</source>
+      <translation>Maksimum panoya girişleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Number of copied items kept in history</source>
+      <translation>Tarihçede saklanan kopyalanan öğe sayısı</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Confirm clear</source>
+      <translation>Temizlemeyi onayla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Ask before clearing the clipboard history</source>
+      <translation>Panoya geçmişini temizlemeden önce sor</translation>
+    </message>
+  </context>
+  <context>
+    <name>ClockPopout</name>
+    <message>
+      <location filename="../modules/bar/popouts/clock/ClockPopout.qml" line="+43"/>
+      <source>Calendar</source>
+      <translation>Takvim</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Timer</source>
+      <translation>Zamanlayıcı</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Stopwatch</source>
+      <translation>Kronometre</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>World</source>
+      <translation>Dünya</translation>
+    </message>
+    <message>
+      <location line="+432"/>
+      <source>Week %1</source>
+      <translation>Hafta %1</translation>
+    </message>
+    <message>
+      <location line="+58"/>
+      <source>Today</source>
+      <translation>Bugün</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>1 day</source>
+      <translation>1 gün</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1d</source>
+      <translation>%1d</translation>
     </message>
   </context>
   <context>
@@ -4559,109 +5049,129 @@
     <message>
       <location filename="../modules/osd/floating/CompactOsd.qml" line="+129"/>
       <source>MUTED</source>
-      <translation type="unfinished"/>
+      <translation>SUSTURULDU</translation>
     </message>
     <message>
       <location line="+16"/>
       <source>0%</source>
-      <translation type="unfinished"/>
+      <translation>0%</translation>
     </message>
   </context>
   <context>
     <name>Connectivity</name>
     <message>
-      <location filename="../services/Connectivity.qml" line="+98"/>
+      <location filename="../services/Connectivity.qml" line="+101"/>
       <source>No sign-in page answered.</source>
-      <translation type="unfinished"/>
+      <translation>Hiç giriş sayfası yanıtlanmadı.</translation>
     </message>
   </context>
   <context>
     <name>Content</name>
     <message>
-      <location filename="../modules/bar/popouts/Content.qml" line="+80"/>
+      <location filename="../modules/bar/popouts/Content.qml" line="+95"/>
       <source>Greeter settings</source>
-      <translation type="unfinished"/>
+      <translation>Karşılama ayarları</translation>
     </message>
     <message>
       <location line="+2"/>
-      <location line="+66"/>
+      <location line="+64"/>
+      <location line="+19"/>
       <location line="+12"/>
       <location line="+12"/>
-      <location line="+151"/>
-      <location line="+12"/>
-      <location line="+12"/>
+      <location line="+154"/>
+      <location line="+31"/>
       <location line="+12"/>
       <location line="+12"/>
       <location line="+11"/>
       <location line="+11"/>
-      <location line="+11"/>
+      <location line="+28"/>
       <location line="+12"/>
       <location line="+10"/>
       <source>Elements &amp; Modules</source>
-      <translation type="unfinished"/>
+      <translation>Ögeler ve Modüller</translation>
     </message>
     <message>
-      <location line="-280"/>
+      <location line="-326"/>
       <source>Clock settings</source>
-      <translation type="unfinished"/>
+      <translation>Saat ayarları</translation>
+    </message>
+    <message>
+      <location line="+19"/>
+      <source>App menu settings</source>
+      <translation>Uygulama menüsü ayarları</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Launcher settings</source>
-      <translation type="unfinished"/>
+      <translation>Başlatıcı ayarları</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Status icons settings</source>
-      <translation type="unfinished"/>
+      <translation>Durum simgeleri ayarları</translation>
     </message>
     <message>
-      <location line="+151"/>
+      <location line="+154"/>
       <source>Workspaces settings</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanları ayarları</translation>
     </message>
     <message>
-      <location line="+12"/>
-      <source>Tray settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+12"/>
+      <location line="+31"/>
       <source>GitHub settings</source>
-      <translation type="unfinished"/>
+      <translation>GitHub ayarları</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Media settings</source>
-      <translation type="unfinished"/>
+      <translation>Medya ayarları</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Performance settings</source>
-      <translation type="unfinished"/>
+      <translation>Performans ayarları</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Weather settings</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu ayarları</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Screen Capture settings</source>
-      <translation type="unfinished"/>
+      <translation>Ekran yakalama ayarları</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+28"/>
       <source>Keep Awake settings</source>
-      <translation type="unfinished"/>
+      <translation>Uyanık tut ayarları</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Dock settings</source>
-      <translation type="unfinished"/>
+      <translation>Dock ayarları</translation>
     </message>
     <message>
-      <location filename="../modules/dashboard/Content.qml" line="+25"/>
+      <location filename="../modules/clipboard/Content.qml" line="+137"/>
+      <source>Search clipboard history</source>
+      <translation>Panoya geçmişi ara</translation>
+    </message>
+    <message>
+      <location line="+99"/>
+      <source>Clipboard history needs cliphist. Install it to keep a history of what you copy.</source>
+      <translation>Panoya geçmişi cliphist gerektirir. Kopyaladıklarınızın geçmişini tutmak için kurun.</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Nothing matches that search</source>
+      <translation>Bu arama ile eşleşen hiçbir şey yok</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>The clipboard is empty</source>
+      <translation>Panoya boş</translation>
+    </message>
+    <message>
+      <location filename="../modules/dashboard/Content.qml" line="+26"/>
       <source>Dashboard</source>
       <translation>Panel</translation>
     </message>
@@ -4676,14 +5186,14 @@
       <translation>Başarım</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+7"/>
       <source>Weather</source>
       <translation>Hava durumu</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Notes</source>
-      <translation type="unfinished"/>
+      <translation>Notlar</translation>
     </message>
     <message>
       <location line="+6"/>
@@ -4691,7 +5201,12 @@
       <translation>Uçbirim</translation>
     </message>
     <message>
-      <location filename="../modules/launcher/Content.qml" line="+49"/>
+      <location filename="../modules/launcher/Content.qml" line="+34"/>
+      <source>there</source>
+      <translation>orada</translation>
+    </message>
+    <message>
+      <location line="+42"/>
       <source>Clipboard history cleared</source>
       <translation>Pano geçmişi temizlendi</translation>
     </message>
@@ -4701,33 +5216,53 @@
       <translation>Pano geçmişi temizlenemedi</translation>
     </message>
     <message>
-      <location line="+70"/>
+      <location line="+141"/>
+      <location line="+129"/>
       <source>Log Out</source>
       <translation>Oturumu Kapat</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="-121"/>
+      <location line="+130"/>
+      <location filename="../modules/session/Content.qml" line="+24"/>
       <source>Sleep</source>
       <translation>Uyku</translation>
     </message>
     <message>
-      <location line="+8"/>
-      <location filename="../modules/session/Content.qml" line="+129"/>
+      <location line="-122"/>
+      <location line="+131"/>
+      <location filename="../modules/session/Content.qml" line="+2"/>
       <source>Restart</source>
       <translation>Yeniden Başlat</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="-121"/>
+      <location line="+130"/>
       <source>Shut Down</source>
       <translation>Bilgisayarı Kapat</translation>
     </message>
     <message>
-      <location line="+45"/>
+      <location line="-112"/>
+      <source>Hello, %1</source>
+      <translation>Merhaba, %1</translation>
+    </message>
+    <message>
+      <location line="+51"/>
+      <source>Most used</source>
+      <translation>En çok kullanılan</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>A-Z</source>
+      <translation>A-Z</translation>
+    </message>
+    <message>
+      <location line="+130"/>
       <source>Type &quot;%1&quot; for commands</source>
       <translation>Komutlar için &quot;%1&quot; yazın</translation>
     </message>
     <message>
-      <location line="+320"/>
+      <location line="+343"/>
       <source>Clear clipboard history?</source>
       <translation>Pano geçmişi temizlensin mi?</translation>
     </message>
@@ -4747,19 +5282,29 @@
       <translation>Temizle</translation>
     </message>
     <message>
-      <location filename="../modules/session/Content.qml" line="-103"/>
+      <location filename="../modules/session/Content.qml" line="-4"/>
       <source>Log out</source>
-      <translation type="unfinished"/>
+      <translation>Çıkış yap</translation>
     </message>
     <message>
-      <location line="+21"/>
+      <location line="+1"/>
       <source>Shut down</source>
-      <translation type="unfinished"/>
+      <translation>Kapat</translation>
     </message>
     <message>
-      <location line="+71"/>
+      <location line="+2"/>
       <source>Hibernate</source>
-      <translation type="unfinished"/>
+      <translation>Hazırda beklet</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Lock</source>
+      <translation>Kilit</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Switch user</source>
+      <translation>Kullanıcı değiştir</translation>
     </message>
     <message>
       <location filename="../modules/sidebar/Content.qml" line="+114"/>
@@ -4780,7 +5325,7 @@
   <context>
     <name>ContentList</name>
     <message>
-      <location filename="../modules/launcher/ContentList.qml" line="+217"/>
+      <location filename="../modules/launcher/ContentList.qml" line="+266"/>
       <source>Images</source>
       <translation>Görseller</translation>
     </message>
@@ -4795,7 +5340,7 @@
       <translation>Videolar</translation>
     </message>
     <message>
-      <location line="+239"/>
+      <location line="+258"/>
       <source>cliphist not found</source>
       <translation>cliphist bulunamadı</translation>
     </message>
@@ -4858,27 +5403,27 @@
     <message>
       <location line="+20"/>
       <source>Paste</source>
-      <translation type="unfinished"/>
+      <translation>Yapıştır</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Create New</source>
+      <translation>Yeni Oluştur</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Add Widget</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen ekle</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Arrange Icons</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Desktop Icons</source>
-      <translation>Masaüstü Simgeleri</translation>
+      <source>Icons</source>
+      <translation>Simgeler</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Enter edit mode</source>
-      <translation type="unfinished"/>
+      <translation>Düzenleme moduna gir</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -4908,8 +5453,8 @@
     </message>
     <message>
       <location line="-183"/>
-      <source>Right Click Menu</source>
-      <translation>Sağ Tık Menüsü</translation>
+      <source>Right-click menu</source>
+      <translation>Sağ tık menüsü</translation>
     </message>
     <message>
       <location line="+87"/>
@@ -4952,22 +5497,17 @@
     <message>
       <location filename="../services/ContextMenuStore.qml" line="+28"/>
       <source>Paste</source>
-      <translation type="unfinished"/>
+      <translation>Yapıştır</translation>
     </message>
     <message>
-      <location line="+2"/>
-      <source>Arrange Icons</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Desktop Icons</source>
-      <translation>Masaüstü Simgeleri</translation>
+      <location line="+3"/>
+      <source>Icons</source>
+      <translation>Simgeler</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Edit Plasma Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Plasma Bileşenlerini Düzenle</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -4997,28 +5537,38 @@
     <message>
       <location line="+6"/>
       <source>Edit Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenleri Düzenle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Add Widget</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen ekle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Lock Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenleri Kilitle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Widget Outlines</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen Çerçeveleri</translation>
     </message>
     <message>
       <location line="+5"/>
-      <location line="+66"/>
+      <source>Create New</source>
+      <translation>Yeni Oluştur</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <location line="+80"/>
       <source>Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenler</translation>
+    </message>
+    <message>
+      <location line="-52"/>
+      <source>Icon</source>
+      <translation>Simge</translation>
     </message>
   </context>
   <context>
@@ -5026,7 +5576,7 @@
     <message>
       <location filename="../components/filedialog/CurrentItem.qml" line="+85"/>
       <source>&quot;%1&quot; selected</source>
-      <translation type="unfinished"/>
+      <translation>\&quot;%1\&quot; seçildi</translation>
     </message>
   </context>
   <context>
@@ -5055,7 +5605,7 @@
   <context>
     <name>DashboardPanel</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/DashboardPanel.qml" line="+21"/>
+      <location filename="../modules/nexus/pages/panels/DashboardPanel.qml" line="+22"/>
       <source>Circle</source>
       <translation>Daire</translation>
     </message>
@@ -5066,12 +5616,12 @@
     </message>
     <message>
       <location line="+5"/>
-      <location line="+85"/>
+      <location line="+185"/>
       <source>Pill</source>
       <translation>Hap</translation>
     </message>
     <message>
-      <location line="-80"/>
+      <location line="-180"/>
       <source>Diamond</source>
       <translation>Elmas</translation>
     </message>
@@ -5116,18 +5666,38 @@
       <translation>12 Kenarlı Kurabiye</translation>
     </message>
     <message>
+      <location line="+8"/>
+      <source>None</source>
+      <translation>Yok</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <location line="+153"/>
+      <source>Custom media</source>
+      <translation>Özel medya</translation>
+    </message>
+    <message>
+      <location line="-148"/>
+      <source>Shapes</source>
+      <translation>Şekiller</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Vinyl</source>
+      <translation>Vinil</translation>
+    </message>
+    <message>
       <location line="+4"/>
-      <location line="+64"/>
       <source>Dashboard</source>
       <translation>Panel</translation>
     </message>
     <message>
-      <location line="-53"/>
+      <location line="+10"/>
       <source>General</source>
       <translation>Genel</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Enabled</source>
       <translation>Etkin</translation>
     </message>
@@ -5142,147 +5712,7 @@
       <translation>İmleç ekran kenarına ulaşınca göster</translation>
     </message>
     <message>
-      <location line="+8"/>
-      <source>Dashboard profile picture shape</source>
-      <translation>Panel profil resmi biçimi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Choose the shape of the profile picture on the dashboard</source>
-      <translation>Paneldeki profil resminin biçimini seçin</translation>
-    </message>
-    <message>
-      <location line="+18"/>
-      <source>Show clock seconds</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Display seconds below the clock in the dashboard</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Tabs</source>
-      <translation>Sekmeler</translation>
-    </message>
-    <message>
-      <location line="+12"/>
-      <source>Media</source>
-      <translation>Ortam</translation>
-    </message>
-    <message>
       <location line="+7"/>
-      <source>Performance</source>
-      <translation>Başarım</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Weather</source>
-      <translation>Hava durumu</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Notes</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Terminal</source>
-      <translation>Uçbirim</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Recolor media GIF</source>
-      <translation>Ortam GIF&apos;ini yeniden renklendir</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Apply system theme colors to the media GIF</source>
-      <translation>Ortam GIF&apos;ine sistem tema renklerini uygular</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Use material shapes</source>
-      <translation>Materyal biçimlerini kullan</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Replace the media GIF with audio-reactive material shapes</source>
-      <translation>Ortam GIF&apos;ini sese tepki veren materyal biçimleriyle değiştirir</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Ambient color mode</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Ambient glow is unavailable in light mode</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Ambient light glow in media tab</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+9"/>
-      <source>Ambient glow opacity</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+14"/>
-      <source>Welcome splash</source>
-      <translation>Karşılama ekranı</translation>
-    </message>
-    <message>
-      <location line="+2"/>
-      <source>Show a welcome message on the dashboard</source>
-      <translation>Panelde bir karşılama iletisi gösterir</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Performance widgets</source>
-      <translation>Başarım bileşenleri</translation>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Battery</source>
-      <translation>Pil</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>GPU</source>
-      <translation>Ekran kartı</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>CPU</source>
-      <translation>İşlemci</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Memory</source>
-      <translation>Bellek</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Storage</source>
-      <translation>Depolama</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Network</source>
-      <translation>Ağ</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Behavior</source>
-      <translation>Davranış</translation>
-    </message>
-    <message>
-      <location line="+5"/>
       <source>Hover trigger depth</source>
       <translation>Üzerine gelme tetikleyici derinliği</translation>
     </message>
@@ -5302,7 +5732,7 @@
       <translation>Üst kenarın ne kadarının paneli açacağı, genişliğinin yüzdesi olarak</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Drag threshold</source>
       <translation>Sürükleme eşiği</translation>
     </message>
@@ -5310,6 +5740,160 @@
       <location line="+1"/>
       <source>Pixels dragged before the dashboard opens</source>
       <translation>Panel açılmadan önce sürüklenecek piksel miktarı</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Tabs</source>
+      <translation>Sekmeler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Tab settings</source>
+      <translation>Sekme ayarları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Visibility and options for configurable dashboard tabs</source>
+      <translation>Özelleştirilebilir pano sekmeleri için görünürlük ve seçenekler</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Dash</source>
+      <translation>Gösterge</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Media</source>
+      <translation>Ortam</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Performance</source>
+      <translation>Başarım</translation>
+    </message>
+    <message>
+      <location line="+28"/>
+      <location line="+98"/>
+      <location line="+46"/>
+      <source>Enable Tab</source>
+      <translation>Sekmeyi etkinleştir</translation>
+    </message>
+    <message>
+      <location line="-136"/>
+      <source>Profile picture shape</source>
+      <translation>Profil fotoğrafı şekli</translation>
+    </message>
+    <message>
+      <location line="+18"/>
+      <source>Show clock seconds</source>
+      <translation>Saat saniyelerini göster</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Media player flair</source>
+      <translation>Medya oynatıcı şıklığı</translation>
+    </message>
+    <message>
+      <location line="+20"/>
+      <source>Recolor custom media</source>
+      <translation>Özel medyayı yeniden boyutlandır</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <location line="+8"/>
+      <source>Media file</source>
+      <translation>Medya dosyası</translation>
+    </message>
+    <message>
+      <location line="-7"/>
+      <source>Select a media file...</source>
+      <translation>Bir medya dosyası seçin...</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Media files (Images, GIFs, Videos)</source>
+      <translation>Medya dosyaları (Görseller, GIF&apos;ler, Videolar)</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Welcome message</source>
+      <translation>Karşılama mesajı</translation>
+    </message>
+    <message>
+      <location line="+22"/>
+      <source>Ambient color glow</source>
+      <translation>Ortam renk ışıltısı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Ambient color glow unavailable in light mode</source>
+      <translation>Işık modunda ortam renk ışıltısı kullanılamaz</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Glow opacity</source>
+      <translation>Işıltı opaklığı</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <location line="+73"/>
+      <source>Update interval</source>
+      <translation>Güncelleme aralığı</translation>
+    </message>
+    <message>
+      <location line="-72"/>
+      <source>Milliseconds</source>
+      <translation>Milisaniye</translation>
+    </message>
+    <message>
+      <location line="+25"/>
+      <source>Battery</source>
+      <translation>Pil</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>GPU</source>
+      <translation>Ekran kartı</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>CPU</source>
+      <translation>İşlemci</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Memory</source>
+      <translation>Bellek</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Storage</source>
+      <translation>Depolama</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Network</source>
+      <translation>Ağ</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Seconds</source>
+      <translation>Saniye</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Weather</source>
+      <translation>Hava durumu</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Notes</source>
+      <translation>Notlar</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Terminal</source>
+      <translation>Uçbirim</translation>
     </message>
   </context>
   <context>
@@ -5331,52 +5915,82 @@
     </message>
     <message>
       <location line="+8"/>
-      <source>Double Reversed (default)</source>
-      <translation type="unfinished"/>
+      <source>Classic orb and bottom bars</source>
+      <translation>Klasik küre ve alt çubuklar</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Orb with circular bars</source>
+      <translation>Çember çubuklarla küre</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Vinyl record with circular bars</source>
+      <translation>Çember çubuklarla vinil plak</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Double reversed</source>
+      <translation>Çift ters</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>User defined</source>
-      <translation type="unfinished"/>
+      <translation>Kullanıcı tanımlı</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Single</source>
-      <translation type="unfinished"/>
+      <translation>Tek</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Circle</source>
-      <translation type="unfinished"/>
+      <translation>Daire</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
+      <source>Auto</source>
+      <translation>Otomatik</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Quickshell</source>
+      <translation>Quickshell</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Plasma</source>
+      <translation>Plasma</translation>
+    </message>
+    <message>
+      <location line="+9"/>
       <source>Desktop Addons</source>
       <translation>Masaüstü Eklentileri</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+9"/>
       <source>Desktop clock</source>
       <translation>Masaüstü saati</translation>
     </message>
     <message>
-      <location line="+11"/>
-      <location line="+32"/>
+      <location line="+6"/>
+      <location line="+26"/>
       <source>Invert colors</source>
       <translation>Renkleri ters çevir</translation>
     </message>
     <message>
-      <location line="-24"/>
+      <location line="-18"/>
       <source>Desktop lyrics</source>
       <translation>Masaüstü şarkı sözleri</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+4"/>
       <source>Alignment</source>
       <translation>Hizalama</translation>
     </message>
     <message>
-      <location line="+23"/>
+      <location line="+22"/>
       <source>Auto-hide lyrics</source>
       <translation>Şarkı sözlerini otomatik gizle</translation>
     </message>
@@ -5387,56 +6001,91 @@
     </message>
     <message>
       <location line="+8"/>
-      <source>Visualiser</source>
+      <source>Visualizer</source>
       <translation>Görselleştirici</translation>
     </message>
     <message>
-      <location line="+12"/>
-      <source>Visualizer not available</source>
-      <translation type="unfinished"/>
+      <location line="+3"/>
+      <source>Troubleshooting</source>
+      <translation>Sorun giderme</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Click to open troubleshooting guide</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Enable Visualizer</source>
-      <translation type="unfinished"/>
+      <translation>Görselleştiriciyi etkinleştir</translation>
     </message>
     <message>
       <location line="+2"/>
-      <source>Visualizer is not visible when internal wallpaper is enabled</source>
-      <translation type="unfinished"/>
+      <source>Show audio bars over the built-in wallpaper</source>
+      <translation>Dahili duvar kağıdının üzerine ses çubuklarını göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show audio visualizer on desktop</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstünde ses görselleştiricisini göster</translation>
     </message>
     <message>
       <location line="+13"/>
+      <source>Music visualizer style</source>
+      <translation>Müzik görselleştirici stili</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Choose a style for the desktop visualizer</source>
+      <translation>Masaüstü görselleştirici için bir stil seç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Add a Media Shapes widget to use circular styles</source>
+      <translation>Çemberli stilleri kullanmak için Media Shapes bileşeni ekle</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Center gap</source>
+      <translation>Merkez boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Space left between the two halves of the visualizer</source>
+      <translation>Görselleştiricinin iki yarısı arasındaki boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1%</source>
+      <translation>%1%</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Engine</source>
+      <translation>Motor</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Choose which visualizer renderer to use</source>
+      <translation>Hangi görselleştirici rendercisinin kullanılacağını seç</translation>
+    </message>
+    <message>
+      <location line="+17"/>
       <source>Profile</source>
-      <translation type="unfinished"/>
+      <translation>Profil</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Visualizer layout and style preset</source>
-      <translation type="unfinished"/>
+      <translation>Görselleştirici düzeni ve stil önayar</translation>
     </message>
     <message>
-      <location line="+19"/>
+      <location line="+18"/>
       <source>Auto-hide visualizer</source>
-      <translation type="unfinished"/>
+      <translation>Görselleştiriciyi otomatik gizle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hide visualizer when a window is maximized on active workspace</source>
-      <translation type="unfinished"/>
+      <translation>Aktif çalışma alanında bir pencere büyütüldüğünde görselleştiriciyi gizle</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Hide on all monitors</source>
       <translation>Tüm ekranlarda gizle</translation>
     </message>
@@ -5446,29 +6095,44 @@
       <translation>Bir pencere tarafından kapatıldığında diğer tüm ekranlarda da gizler</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+13"/>
       <source>Configure Visualizer</source>
-      <translation type="unfinished"/>
+      <translation>Görselleştiriciyi yapılandır</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Right click on desktop -&gt; Edit Plasma Widgets -&gt; Right click visualizer -&gt; Configure</source>
-      <translation type="unfinished"/>
+      <source>Right-click the desktop, choose Edit Plasma Widgets, then right-click the visualizer and choose Configure</source>
+      <translation>Masaüstüne sağ tıklayın, Edit Plasma Widgets&apos;i seçin, ardından görselleştiriciyi sağ tıklayın ve Configure seçeneğini seçin</translation>
     </message>
     <message>
       <location line="+5"/>
-      <source>Media shapes</source>
-      <translation type="unfinished"/>
+      <source>Music snowfall</source>
+      <translation>Müzik kar taneleri</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+8"/>
+      <source>Enable music snowfall</source>
+      <translation>Müzik kar tanelerini etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show falling particles on the desktop while music is playing</source>
+      <translation>Müzik çalarken masaüstünde düşen parçacıkları göster</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Media shapes</source>
+      <translation>Medya şekilleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
       <source>Auto-hide media shapes</source>
-      <translation type="unfinished"/>
+      <translation>Medya şekillerini otomatik gizle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hide media shapes when a window is open</source>
-      <translation type="unfinished"/>
+      <translation>Bir pencere açıkken medya şekillerini gizle</translation>
     </message>
   </context>
   <context>
@@ -5476,260 +6140,197 @@
     <message>
       <location filename="../modules/background/DesktopContextMenu.qml" line="+113"/>
       <source>Done Editing Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenleri Düzenlemeyi Bitir</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Edit Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenleri Düzenle</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Lock All Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Tüm Bileşenleri Kilitle</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Unlock All Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Tüm Bileşenleri Kilidini Aç</translation>
     </message>
     <message>
-      <location line="+52"/>
+      <location line="+77"/>
       <source>Widgets</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+16"/>
-      <source>Hide Desktop Icons</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Show Desktop Icons</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenler</translation>
     </message>
   </context>
   <context>
     <name>DesktopIconContextMenu</name>
     <message>
-      <location filename="../modules/background/DesktopIconContextMenu.qml" line="+71"/>
+      <location filename="../modules/background/DesktopIconContextMenu.qml" line="+65"/>
       <source>Open %1 Items</source>
-      <translation type="unfinished"/>
+      <translation>%1 Öğeleri Aç</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Open Group</source>
-      <translation type="unfinished"/>
+      <translation>Grup Aç</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Open</source>
-      <translation type="unfinished"/>
+      <translation>Açık</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Show in File Manager</source>
-      <translation type="unfinished"/>
+      <translation>Dosya Yöneticisinde Göster</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Unpin from dock</source>
-      <translation type="unfinished"/>
+      <translation>Rıhtımdan kaldır</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Pin to dock</source>
-      <translation type="unfinished"/>
+      <translation>Rıhtıma sabitle</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Rename</source>
-      <translation type="unfinished"/>
+      <translation>Yeniden Adlandır</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Show as Icon</source>
-      <translation type="unfinished"/>
+      <translation>Simge Olarak Göster</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Show as Large Folder</source>
-      <translation type="unfinished"/>
+      <translation>Büyük Klasör Olarak Göster</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Widget Settings...</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen Ayarları...</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Change Folder...</source>
-      <translation type="unfinished"/>
+      <translation>Klasörü Değiştir...</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Open in File Manager</source>
-      <translation type="unfinished"/>
+      <translation>Dosya Yöneticisinde Aç</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Group Items</source>
-      <translation type="unfinished"/>
+      <translation>Öğeleri Grupla</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Ungroup</source>
-      <translation type="unfinished"/>
+      <translation>Grupten Çıkar</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Remove from Group</source>
-      <translation type="unfinished"/>
+      <translation>Gruptan Kaldır</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Copy</source>
-      <translation type="unfinished"/>
+      <translation>Kopyala</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Cut</source>
-      <translation type="unfinished"/>
+      <translation>Kes</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Move Contents to Trash</source>
-      <translation type="unfinished"/>
+      <translation>İçeriği Çöp Kutusuna Taşı</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Move to Trash</source>
-      <translation type="unfinished"/>
+      <translation>Çöp Kutusuna Taşı</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Unlock Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenleri Kilidi Aç</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Unlock Widget</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen Kilidini Aç</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Lock Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenleri Kilitle</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Lock Widget</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen Kilidi Kapat</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Remove Widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenleri Kaldır</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Remove Widget</source>
-      <translation type="unfinished"/>
+      <translation>Widget&apos;i Kaldır</translation>
     </message>
   </context>
   <context>
     <name>DesktopIcons</name>
     <message>
-      <location filename="../modules/background/DesktopIcons.qml" line="+711"/>
+      <location filename="../modules/background/DesktopIcons.qml" line="+734"/>
       <location line="+3"/>
       <source>Group</source>
-      <translation type="unfinished"/>
+      <translation>Grup</translation>
     </message>
     <message>
       <location line="+459"/>
       <location line="+10"/>
       <source>Rename failed</source>
-      <translation type="unfinished"/>
+      <translation>Yeniden adlandırma başarısız</translation>
     </message>
     <message>
       <location line="-10"/>
       <source>Could not save desktop entry</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü girdisi kaydedilemedi</translation>
     </message>
     <message>
       <location line="+34"/>
       <location line="+26"/>
       <location line="+4"/>
       <source>File operation failed</source>
-      <translation type="unfinished"/>
+      <translation>Dosya işlemi başarısız</translation>
     </message>
     <message>
-      <location line="+587"/>
+      <location line="+35"/>
+      <source>Could not create the folder</source>
+      <translation>Klasör oluşturulamadı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Could not create the file</source>
+      <translation>Dosya oluşturulamadı</translation>
+    </message>
+    <message>
+      <location line="+647"/>
       <source>%1 could not complete the request</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>DesktopPage</name>
-    <message>
-      <location filename="../modules/nexus/pages/DesktopPage.qml" line="+12"/>
-      <source>Desktop &amp; Tiling</source>
-      <translation>Masaüstü ve Döşeme</translation>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Desktop</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Disabled (Plasma)</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Icons enabled</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Icons disabled</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Desktop Addons</source>
-      <translation>Masaüstü Eklentileri</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Visualiser, auto-hide, styling</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Right Click Menu</source>
-      <translation>Sağ Tık Menüsü</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Configure desktop right click menu</source>
-      <translation>Masaüstü sağ tık menüsünü yapılandırın</translation>
-    </message>
-    <message>
-      <location line="+9"/>
-      <source>Window Tiling</source>
-      <translation>Pencere Döşeme</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Enabled (Krohnkite)</source>
-      <translation>Etkin (Krohnkite)</translation>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Disabled</source>
-      <translation>Devre dışı</translation>
+      <translation>%1 isteği tamamlayamadı</translation>
     </message>
   </context>
   <context>
@@ -5737,102 +6338,102 @@
     <message>
       <location filename="../modules/nexus/pages/desktop/DesktopSettingsPage.qml" line="+16"/>
       <source>Small</source>
-      <translation type="unfinished"/>
+      <translation>Küçük</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Medium</source>
-      <translation type="unfinished"/>
+      <translation>Orta</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Large</source>
-      <translation type="unfinished"/>
+      <translation>Büyük</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Huge</source>
-      <translation type="unfinished"/>
+      <translation>Devasa</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Desktop</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Desktop Settings</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü Ayarları</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Disable Quickshell Desktop</source>
-      <translation type="unfinished"/>
+      <location line="+4"/>
+      <source>Disable Quickshell desktop</source>
+      <translation>Quickshell masaüstünü devre dışı bırak</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Completely disable quickshell desktop features and use plasma desktop.</source>
-      <translation type="unfinished"/>
+      <source>Turn off desktop icons, widgets and the wallpaper so Plasma&apos;s own desktop takes over</source>
+      <translation>Masaüstü simgelerini, widget&apos;ları ve duvar kağıdını kapat, böylece Plasma&apos;nın kendi masaüstü devralır</translation>
     </message>
     <message>
       <location line="+16"/>
-      <source>Show Desktop Icons</source>
-      <translation type="unfinished"/>
+      <source>Show desktop icons</source>
+      <translation>Masaüstü simgelerini göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Enable icons for Caelestia desktop</source>
-      <translation type="unfinished"/>
+      <translation>Caelestia masaüstü için simgeleri etkinleştir</translation>
     </message>
     <message>
       <location line="+20"/>
-      <source>Material You Icons</source>
-      <translation type="unfinished"/>
+      <source>Material You icons</source>
+      <translation>Material You simgeleri</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Override the KDE icon theme for desktop icons only</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü simgeleri için KDE simge temasını geçersiz kıl</translation>
     </message>
     <message>
       <location line="+20"/>
       <source>Vibrant Icons</source>
-      <translation type="unfinished"/>
+      <translation>Canlı Simgeler</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Boost saturation of Material You icons for extra vibrancy</source>
-      <translation type="unfinished"/>
+      <source>Sets icon saturation to the Icon Vibrancy slider below</source>
+      <translation>Simgelerin doygunluğunu aşağıdaki Simge Canlılığı kaydırıcısına ayarlar</translation>
     </message>
     <message>
       <location line="+19"/>
       <source>Icon Vibrancy</source>
-      <translation type="unfinished"/>
+      <translation>Simge Canlılığı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Saturation level of vibrant Material You icons</source>
-      <translation type="unfinished"/>
+      <translation>Canlı Material You simgelerinin doygunluk seviyesi</translation>
     </message>
     <message>
       <location line="+23"/>
-      <source>Desktop Icon Size</source>
-      <translation type="unfinished"/>
+      <source>Desktop icon size</source>
+      <translation>Masaüstü simgesi boyutu</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Ctrl+scroll on the desktop also changes it</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstünde Ctrl+kaydırma da değiştirir</translation>
     </message>
     <message>
-      <location line="+10"/>
-      <source>Arrange Icons Automatically</source>
-      <translation type="unfinished"/>
+      <location line="+9"/>
+      <source>Arrange icons automatically</source>
+      <translation>Simgeleri otomatik olarak düzenle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Keep desktop icons packed; dragging one reorders the rest</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü simgelerini sıkıştırılmış tut; birini sürüklemek diğerlerini yeniden sıralar</translation>
     </message>
   </context>
   <context>
@@ -5899,12 +6500,12 @@
     <message>
       <location line="+18"/>
       <source>Folders</source>
-      <translation type="unfinished"/>
+      <translation>Klasörler</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Select Folder</source>
-      <translation type="unfinished"/>
+      <translation>Klasör Seç</translation>
     </message>
     <message>
       <location line="+0"/>
@@ -5920,7 +6521,7 @@
   <context>
     <name>DialogRowButton</name>
     <message>
-      <location filename="../modules/nexus/common/DialogRowButton.qml" line="+224"/>
+      <location filename="../modules/nexus/common/DialogRowButton.qml" line="+226"/>
       <source>Cancel</source>
       <translation>İptal</translation>
     </message>
@@ -5928,47 +6529,73 @@
   <context>
     <name>DinoGame</name>
     <message>
-      <location filename="../modules/sidebar/DinoGame.qml" line="+244"/>
-      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/DinoGame.qml" line="+162"/>
+      <location filename="../modules/sidebar/DinoGame.qml" line="+268"/>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/DinoGame.qml" line="+177"/>
       <source>All up to date!</source>
       <translation>Her şey güncel!</translation>
     </message>
     <message>
-      <location line="+85"/>
+      <location line="+8"/>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/DinoGame.qml" line="+8"/>
+      <source>Click to play</source>
+      <translation>Oynatmak için tıkla</translation>
+    </message>
+    <message>
+      <location line="+99"/>
       <source>G A M E   O V E R
 Click to restart</source>
-      <translation type="unfinished"/>
+      <translation>G A M E   O V E R
+Tıklayarak yeniden başlat</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+12"/>
       <source>Y O U   W I N !
 Now go touch grass</source>
-      <translation type="unfinished"/>
+      <translation>Y O U   W I N !
+Şimdi çimlere dokun</translation>
     </message>
     <message>
-      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/DinoGame.qml" line="+8"/>
-      <source>Click or press Space to play</source>
-      <translation type="unfinished"/>
+      <location line="+12"/>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/DinoGame.qml" line="+100"/>
+      <source>New high score: %1</source>
+      <translation>Yeni yüksek skor: %1</translation>
     </message>
     <message>
-      <location line="+86"/>
+      <location line="+14"/>
+      <source>P A U S E D
+Click to continue</source>
+      <translation>P A U S E D
+Tıklayarak devam et</translation>
+    </message>
+    <message>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/DinoGame.qml" line="-14"/>
       <source>G A M E   O V E R</source>
-      <translation type="unfinished"/>
+      <translation>G A M E   O V E R</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Click to restart</source>
-      <translation type="unfinished"/>
+      <translation>Yeniden başlatmak için tıkla</translation>
     </message>
     <message>
-      <location line="+15"/>
+      <location line="+23"/>
       <source>Y O U   W I N !</source>
-      <translation type="unfinished"/>
+      <translation>Y O U   W I N !</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Now go touch grass</source>
-      <translation type="unfinished"/>
+      <translation>Şimdi çimlere dokun</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>P A U S E D</source>
+      <translation>P A U S E D</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Click to continue</source>
+      <translation>Devam etmek için tıkla</translation>
     </message>
   </context>
   <context>
@@ -5978,27 +6605,27 @@ Now go touch grass</source>
       <location line="+74"/>
       <location line="+51"/>
       <source>Playing via Steam</source>
-      <translation type="unfinished"/>
+      <translation>Steam üzerinden oynanıyor</translation>
     </message>
     <message>
       <location line="-85"/>
       <source>Light Mode</source>
-      <translation type="unfinished"/>
+      <translation>Açık Mod</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Dark Mode</source>
-      <translation type="unfinished"/>
+      <translation>Karanlık Mod</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Website</source>
-      <translation type="unfinished"/>
+      <translation>Web Sitesi</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>GitHub</source>
-      <translation type="unfinished"/>
+      <translation>GitHub</translation>
     </message>
   </context>
   <context>
@@ -6006,12 +6633,12 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/nexus/pages/display/DisplayModesPage.qml" line="+22"/>
       <source>Resolution &amp; refresh rate</source>
-      <translation type="unfinished"/>
+      <translation>Çözünürlük ve yenileme hızı</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>No screen reports any mode to choose from.</source>
-      <translation type="unfinished"/>
+      <translation>Seçilecek bir mod rapor eden ekran yok.</translation>
     </message>
   </context>
   <context>
@@ -6019,123 +6646,146 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/nexus/pages/DisplayPage.qml" line="+57"/>
       <source>Normal</source>
-      <translation type="unfinished"/>
+      <translation>Normal</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Left</source>
-      <translation type="unfinished"/>
+      <translation>Sol</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Upside down</source>
-      <translation type="unfinished"/>
+      <translation>Ters çevir</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Right</source>
-      <translation type="unfinished"/>
+      <translation>Sağ</translation>
     </message>
     <message>
-      <location line="+18"/>
+      <location line="+30"/>
       <source>Unknown mode</source>
-      <translation type="unfinished"/>
+      <translation>Bilinmeyen mod</translation>
     </message>
     <message>
-      <location line="+3"/>
+      <location line="+25"/>
       <source>Displays</source>
-      <translation type="unfinished"/>
+      <translation>Ekranlar</translation>
     </message>
     <message>
       <location line="+15"/>
-      <source>This machine has no kscreen-doctor, so the shell can neither read nor change the screen setup. Install Plasma&apos;s kscreen package to manage displays here.</source>
-      <translation type="unfinished"/>
+      <source>Screen settings need Plasma&apos;s kscreen package. Install it to manage displays here.</source>
+      <translation>Ekran ayarları için Plasma&apos;nın kscreen paketine ihtiyaç var. Buradan ekranları yönetmek için kurun.</translation>
     </message>
     <message>
-      <location line="+22"/>
+      <location line="+19"/>
       <source>%1 (off)</source>
-      <translation type="unfinished"/>
+      <translation>%1 (kapalı)</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Enabled</source>
-      <translation type="unfinished"/>
+      <translation>Etkin</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Drives a picture for this screen</source>
-      <translation type="unfinished"/>
+      <translation>Bu ekran için bir resim gösterir</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>The last enabled screen has to stay on</source>
-      <translation type="unfinished"/>
+      <translation>Son etkinleştirilen ekran açık kalmalı</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Resolution &amp; refresh rate</source>
-      <translation type="unfinished"/>
+      <translation>Çözünürlük ve yenileme hızı</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Scale</source>
-      <translation type="unfinished"/>
+      <translation>Ölçek</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>How large everything is drawn</source>
-      <translation type="unfinished"/>
+      <translation>Her şeyin boyutu nasıl çiziliyor</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+9"/>
       <source>Rotation</source>
-      <translation type="unfinished"/>
+      <translation>Döndürme</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Turn the picture to match how the screen stands</source>
-      <translation type="unfinished"/>
+      <translation>Ekranın duruşuna uymak için resmi döndür</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>HDR</source>
-      <translation type="unfinished"/>
+      <translation>HDR</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>High dynamic range, and the wide colour gamut that goes with it</source>
-      <translation type="unfinished"/>
+      <source>High dynamic range, and the wide color gamut that goes with it</source>
+      <translation>Yüksek dinamik aralık ve buna eşlik eden geniş renk gamı</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Input</source>
-      <translation type="unfinished"/>
+      <translation>Giriş</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Mouse &amp; touchpad</source>
-      <translation type="unfinished"/>
+      <translation>Fare &amp; dokunmatik panel</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Speed, tap to click, natural scrolling</source>
-      <translation type="unfinished"/>
+      <translation>Hız, tıklamak için dokun, doğal kaydırma</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Keyboard</source>
-      <translation type="unfinished"/>
+      <translation>Klavye</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Repeat rate, layouts, advanced settings</source>
-      <translation type="unfinished"/>
+      <translation>Tekrar hızı, düzenler, gelişmiş ayarlar</translation>
+    </message>
+  </context>
+  <context>
+    <name>DisplayRevertDialog</name>
+    <message>
+      <location filename="../modules/nexus/common/DisplayRevertDialog.qml" line="+13"/>
+      <source>Keep this display setup?</source>
+      <translation>Bu ekran kurulumunu sakla?</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Reverts to the previous setup in %1 seconds unless you keep this one.</source>
+      <translation>Bu birini saklamazsan %1 saniye içinde önceki kurulum geri döner.</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep</source>
+      <translation>Sakla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Revert</source>
+      <translation>Geri al</translation>
     </message>
   </context>
   <context>
     <name>DockContext</name>
     <message>
-      <location filename="../modules/bar/popouts/DockContext.qml" line="+80"/>
+      <location filename="../modules/bar/popouts/DockContext.qml" line="+106"/>
       <source>Unpin from dock</source>
       <translation>Rıhtımdan kaldır</translation>
     </message>
@@ -6145,9 +6795,9 @@ Now go touch grass</source>
       <translation>Rıhtıma sabitle</translation>
     </message>
     <message>
-      <location line="+27"/>
+      <location line="+21"/>
       <source>Show all windows</source>
-      <translation type="unfinished"/>
+      <translation>Tüm pencereleri göster</translation>
     </message>
     <message>
       <location line="+11"/>
@@ -6157,7 +6807,7 @@ Now go touch grass</source>
     <message>
       <location line="+36"/>
       <source>Recent files</source>
-      <translation type="unfinished"/>
+      <translation>Son dosyalar</translation>
     </message>
     <message>
       <location line="+46"/>
@@ -6166,11 +6816,522 @@ Now go touch grass</source>
     </message>
   </context>
   <context>
+    <name>DockPanel</name>
+    <message>
+      <location filename="../modules/nexus/pages/panels/DockPanel.qml" line="+22"/>
+      <source>Panel</source>
+      <translation>Panel</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Bar</source>
+      <translation>Çubuk</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Dock</source>
+      <translation>Rıhtım</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>Dock Panel</source>
+      <translation>Dock Panel</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Independent floating dock panel</source>
+      <translation>Bağımsız kayan dock panel</translation>
+    </message>
+    <message>
+      <location line="+14"/>
+      <source>Dock panel settings</source>
+      <translation>Dock panel ayarları</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Bar Dock</source>
+      <translation>Bar Dock</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Embedded dock inside the taskbar</source>
+      <translation>Görev çubuğu içinde gömülü dock</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>Bar dock background</source>
+      <translation>Bar dock arka planı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Shared Settings</source>
+      <translation>Paylaşılan Ayarlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Window Management</source>
+      <translation>Pencere Yönetimi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Grouping, workspace filtering, and hover previews</source>
+      <translation>Gruplama, çalışma alanı filtreleme ve fare üzerine geldiğinde önizleme</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <location line="+65"/>
+      <location line="+43"/>
+      <location line="+92"/>
+      <source>Reset Panel and Bar settings</source>
+      <translation>Panel ve Bar ayarlarını sıfırla</translation>
+    </message>
+    <message>
+      <location line="-200"/>
+      <location line="+65"/>
+      <location line="+43"/>
+      <location line="+92"/>
+      <source>Reset %1 settings</source>
+      <translation>%1 ayarlarını sıfırla</translation>
+    </message>
+    <message>
+      <location line="-183"/>
+      <source>Window grouping</source>
+      <translation>Pencere gruplaması</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Filter by current desktop</source>
+      <translation>Mevcut masaüstüne göre filtrele</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Show apps from all monitors</source>
+      <translation>Tüm monitörlerden uygulamaları göster</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Preview on hover</source>
+      <translation>Fare üzerine geldiğinde önizleme</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Preview window on desktop</source>
+      <translation>Masaüstünde pencere önizlemesi</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Icons &amp; Launcher</source>
+      <translation>Simgeler &amp; Başlatıcı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Icon sizing and launcher button</source>
+      <translation>Simge boyutlandırma ve başlatıcı düğmesi</translation>
+    </message>
+    <message>
+      <location line="+20"/>
+      <source>Icon size</source>
+      <translation>Simge boyutu</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Show app launcher icon</source>
+      <translation>Uygulama başlatıcı simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Appearance &amp; Magnification</source>
+      <translation>Görünüm &amp; Büyütme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Magnification, indicators, badges, and theme coloring</source>
+      <translation>Büyütme, göstergeler, rozetler ve tema renklendirme</translation>
+    </message>
+    <message>
+      <location line="+21"/>
+      <source>Icon magnification on hover</source>
+      <translation>Fare üzerine geldiğinde simge büyütme</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Maximum magnification</source>
+      <translation>Maksimum büyütme</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Launch animation style</source>
+      <translation>Başlatma animasyonu stili</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Running indicator style</source>
+      <translation>Çalışan gösterge stili</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Show unread badges</source>
+      <translation>Okunmamış rozetleri göster</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Recolor icons</source>
+      <translation>Simgeleri yeniden renklendir</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Labels</source>
+      <translation>Etiketler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Display text label next to each dock application icon</source>
+      <translation>Her dock uygulama simgesinin yanına metin etiketi göster</translation>
+    </message>
+    <message>
+      <location line="+20"/>
+      <source>Show labels</source>
+      <translation>Etiketleri göster</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>Label size</source>
+      <translation>Etiket boyutu</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Fixed label width</source>
+      <translation>Sabit etiket genişliği</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Label width</source>
+      <translation>Etiket genişliği</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Maximum label width</source>
+      <translation>Maksimum etiket genişliği</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Sync pinned apps</source>
+      <translation>Sabitlenmiş uygulamaları senkronize et</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Share the same pinned applications list between Dock Panel and Bar Dock</source>
+      <translation>Dock Panel ve Bar Dock arasında aynı sabitlenmiş uygulama listesini paylaş</translation>
+    </message>
+    <message>
+      <location line="+29"/>
+      <source>Unlink Panel and Bar settings</source>
+      <translation>Panel ve Bar ayarlarını bağlantısını kaldır</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Link Panel and Bar settings</source>
+      <translation>Panel ve Bar ayarlarını bağla</translation>
+    </message>
+  </context>
+  <context>
+    <name>DockPanelSettings</name>
+    <message>
+      <location filename="../modules/nexus/pages/panels/DockPanelSettings.qml" line="+17"/>
+      <source>Bottom</source>
+      <translation>Alt</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Top</source>
+      <translation>Üst</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Left</source>
+      <translation>Sol</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Right</source>
+      <translation>Sağ</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Center</source>
+      <translation>Orta</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Start</source>
+      <translation>Başlat</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>End</source>
+      <translation>Son</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Dock panel settings</source>
+      <translation>Dock panel ayarları</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Position &amp; Alignment</source>
+      <translation>Konum ve Hizalama</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Screen edge</source>
+      <translation>Ekran kenarı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Position of the floating dock on the screen</source>
+      <translation>Ekranda kayan dock&apos;un konumu</translation>
+    </message>
+    <message>
+      <location line="+14"/>
+      <source>Alignment</source>
+      <translation>Hizalama</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Placement along the chosen screen edge</source>
+      <translation>Seçilen ekran kenarı boyunca yerleşim</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Behavior &amp; Visibility</source>
+      <translation>Davranış ve Görünürlük</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Always visible</source>
+      <translation>Her zaman görünür</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep the dock visible on screen at all times instead of auto-hiding</source>
+      <translation>Dock&apos;u otomatik gizleme yerine her zaman ekran üzerinde görünür tut</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Intelligent auto-hide</source>
+      <translation>Akıllı otomatik gizleme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Only hide the dock when an open window overlaps its area</source>
+      <translation>Sadece bir açık pencere alanını kapladığında dock&apos;u gizle</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Dodge focused window only</source>
+      <translation>Yalnızca odaklı pencereden kaç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Only hide when the focused window overlaps the dock</source>
+      <translation>Odaklanmış pencere dock&apos;u kapladığında gizle</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Reveal on mouse hover</source>
+      <translation>Fareyle üzerine gelince göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the auto-hidden dock when hovering over the screen edge</source>
+      <translation>Ekran kenarının üzerine gelindiğinde otomatik gizlenmiş dock&apos;u göster</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Hover reveal delay</source>
+      <translation>Fareyle üzerine gelince gösterme gecikmesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Milliseconds to wait before revealing the hidden dock on mouse hover</source>
+      <translation>Fareyle üzerine gelince gizli dock&apos;u göstermek için bekleme milisaniye</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Drag threshold</source>
+      <translation>Sürükleme eşiği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pixels dragged across the edge before the dock reveals or hides</source>
+      <translation>Dock&apos;un gösterilmesi veya gizlenmesi öncesinde kenardan sürüklenen piksel sayısı</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Reserve screen space</source>
+      <translation>Ekran alanı ayır</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep maximized windows out of the dock&apos;s area</source>
+      <translation>Maksimize edilmiş pencereleri dock alanının dışında tut</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Dimensions &amp; Sizing</source>
+      <translation>Boyutlar ve Ölçme</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Island mode</source>
+      <translation>Ada modu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Detach the dock from screen edges into a floating island pill</source>
+      <translation>Dock&apos;u ekran kenarlarından ayrıştırarak kayan ada tabletine dönüştür</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Fixed length</source>
+      <translation>Sabit uzunluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Set a fixed panel length instead of sizing automatically to content</source>
+      <translation>Panel uzunluğunu otomatik olarak değil, sabit bir uzunlukta ayarla</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Length percentage</source>
+      <translation>Uzunluk yüzdesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Length of the dock as a percentage of the screen edge</source>
+      <translation>Dock uzunluğu, ekran kenarının yüzdesi olarak</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Dock size</source>
+      <translation>Dock boyutu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Thickness of the dock</source>
+      <translation>Dock kalınlığı</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Floating distance</source>
+      <translation>Yüzen mesafe</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Gap between the dock pill and the screen edge</source>
+      <translation>Dock pill ile ekran kenarı arasındaki boşluk</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Inner padding</source>
+      <translation>İç dolgu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Padding around icons inside the dock container</source>
+      <translation>Dock kapsayıcısı içindeki simgeler etrafındaki dolgu</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Item spacing</source>
+      <translation>Öğeler arası boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Distance between adjacent icons</source>
+      <translation>Komşu simgeler arasındaki mesafe</translation>
+    </message>
+  </context>
+  <context>
+    <name>DockSharedSettings</name>
+    <message>
+      <location filename="../modules/nexus/common/DockSharedSettings.qml" line="+16"/>
+      <source>Circular Spinner</source>
+      <translation>Dairesel Döndürme</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Elastic Bounce</source>
+      <translation>Elastik Zıplama</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Breathing glow / aura</source>
+      <translation>Nefes alan ışık / aura</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Orbiting Satellite</source>
+      <translation>Yörüngede Dolaşan Uydu</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Pulsing wave dots</source>
+      <translation>Nabızlayan dalga noktaları</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Group all windows</source>
+      <translation>Tüm pencereleri grupla</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Pinned icon holds first window</source>
+      <translation>Sabitlenmiş simge ilk pencereyi tutar</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>No grouping</source>
+      <translation>Grup yok</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <location line="+33"/>
+      <source>None</source>
+      <translation>Yok</translation>
+    </message>
+    <message>
+      <location line="-28"/>
+      <source>Application name</source>
+      <translation>Uygulama adı</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Window title</source>
+      <translation>Pencere başlığı</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Pill / Dash</source>
+      <translation>Pill / Dash</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Dot</source>
+      <translation>Dot</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Line / Bar</source>
+      <translation>Line / Bar</translation>
+    </message>
+  </context>
+  <context>
     <name>DrawerConfirmModal</name>
     <message>
       <location filename="../modules/utilities/DrawerConfirmModal.qml" line="+45"/>
       <source>Cancel</source>
-      <translation type="unfinished"/>
+      <translation>İptal</translation>
     </message>
   </context>
   <context>
@@ -6178,55 +7339,55 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/background/desktopicons/DropMenu.qml" line="+45"/>
       <source>Move Here</source>
-      <translation type="unfinished"/>
+      <translation>Buraya Taşı</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Copy Here</source>
-      <translation type="unfinished"/>
+      <translation>Buraya Kopyala</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Link Here</source>
-      <translation type="unfinished"/>
+      <translation>Buraya Bağla</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Cancel</source>
-      <translation type="unfinished"/>
+      <translation>İptal</translation>
     </message>
   </context>
   <context>
     <name>EditModeOverlay</name>
     <message>
-      <location filename="../modules/background/EditModeOverlay.qml" line="+112"/>
+      <location filename="../modules/background/EditModeOverlay.qml" line="+114"/>
       <source>Exit Plasma edit mode</source>
-      <translation type="unfinished"/>
+      <translation>Plasma düzenleme modundan çık</translation>
     </message>
     <message>
       <location line="+14"/>
       <source>Editing widgets</source>
-      <translation type="unfinished"/>
+      <translation>Bileşenleri düzenleme</translation>
     </message>
     <message>
       <location line="+19"/>
       <source>Add widget</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen ekle</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Lock all</source>
-      <translation type="unfinished"/>
+      <translation>Tümünü kilitle</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Unlock all</source>
-      <translation type="unfinished"/>
+      <translation>Tümünü aç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Done</source>
-      <translation type="unfinished"/>
+      <translation>Bitti</translation>
     </message>
   </context>
   <context>
@@ -6240,194 +7401,84 @@ Now go touch grass</source>
   <context>
     <name>Entries</name>
     <message>
-      <location filename="../modules/whatsnew/Entries.qml" line="+14"/>
-      <source>Cheaper Inference AI Provider</source>
-      <translation type="unfinished"/>
+      <location filename="../modules/whatsnew/Entries.qml" line="+16"/>
+      <source>A Wallpaper for Each Screen</source>
+      <translation>Her Ekran için Duvar Kağıdı</translation>
     </message>
     <message>
       <location line="+3"/>
-      <source>Added Cheaper Inference as a supported assistant provider in AI settings, allowing seamless integration with cost-effective cloud AI inference models alongside existing local and cloud providers.</source>
-      <translation type="unfinished"/>
+      <source>Share one wallpaper, span it across monitors, or set each screen separately. Quickshell engine only.</source>
+      <translation>Bir duvar kağıdı paylaşın, monitörler arasında yaydırın veya her ekranı ayrı ayrı ayarlayın. Sadece Quickshell motoru.</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Accessibility Controls</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>A dedicated Accessibility page in Nexus provides instant controls for screen magnification, colour inversion, high-contrast filters, reduced motion, and on-screen keyboard options to suit your workflow.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Captive Portal &amp; Proxy Settings</source>
-      <translation type="unfinished"/>
+      <location line="+8"/>
+      <source>KRunner in the Launcher</source>
+      <translation>KRunner, Başlatıcıda</translation>
     </message>
     <message>
       <location line="+3"/>
-      <source>The shell now automatically detects public and hotel captive Wi-Fi portals with one-click sign-in prompts, alongside comprehensive system proxy configuration options in Network settings.</source>
-      <translation type="unfinished"/>
+      <source>Files, places, web shortcuts, and unit conversions from KRunner appear in the launcher list as you type.</source>
+      <translation>KRunner&apos;dan dosyalar, yerler, web kısayolları ve birim dönüşümleri, yazdıkça başlatıcı listesinde görünür.</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Dock Recent Files &amp; Jump Lists</source>
-      <translation type="unfinished"/>
+      <location line="+8"/>
+      <source>Drag Pinned Apps Into Place</source>
+      <translation>Sabitlenmiş Uygulamaları Yerleştir</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Pinned and running applications on the dock now display their recently accessed documents and jump-list actions directly in their right-click context menus for faster resumption.</source>
-      <translation type="unfinished"/>
+      <source>Pick up a pinned app in the launcher grid, drag it where you want, and the new order sticks.</source>
+      <translation>Başlatıcı ızgarasından sabitlenmiş bir uygulamayı kaldırın, istediğiniz yere sürükleyin ve yeni sıralama kalıcı olur.</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Nexus Keyboard Navigation</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Nexus settings now offers full keyboard accessibility: press Meta+U to open Nexus, &apos;/&apos; to jump immediately into search, arrow keys and Tab to navigate categories and controls, and hold-to-confirm key captures.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Instant Window Tiling Reload</source>
-      <translation type="unfinished"/>
+      <location line="+8"/>
+      <source>Session Menu You Can Edit</source>
+      <translation>Düzenlenebilir Oturum Menüsü</translation>
     </message>
     <message>
       <location line="+3"/>
-      <source>Krohnkite window tiling settings now reload and apply dynamically in real time without requiring a session logout or restart when tweaking tiling layouts, rules, and window gaps.</source>
-      <translation type="unfinished"/>
+      <source>Reorder the session entries, add your own command with a label and icon, or put an image or video in the menu.</source>
+      <translation>Oturum girişlerini yeniden sıralayın, kendi komutunuzu etiket ve simgeyle ekleyin veya menüye bir resim veya video koyun.</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Toast Positioning &amp; Corner Rounding</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Toast notification banners can now be anchored to any corner of the screen (top-left, top-right, bottom-left, bottom-right) with configurable corner radii and independent surface styling rules.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Startup Applications Manager</source>
-      <translation type="unfinished"/>
+      <location line="+8"/>
+      <source>A Lock Screen That Moves</source>
+      <translation>Hareket Eden Bir Kilit Ekranı</translation>
     </message>
     <message>
       <location line="+3"/>
-      <source>Easily manage programs that run when you log in through Nexus. View all configured autostart entries, toggle individual background services, and add new apps with the integrated application picker.</source>
-      <translation type="unfinished"/>
+      <source>The password pill scales and fades in, then the side cards follow, instead of the screen cutting to black.</source>
+      <translation>Parola pilleri ölçeklenir ve soluklaşır, ardından yan kartlar izler, ekran kara kesilmez.</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Disk &amp; Storage Management</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Nexus now includes a dedicated Disk &amp; Storage settings page to inspect mounted drives, monitor filesystem capacity and partition health, and safely mount, unmount, or eject external USB media.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Countdown Timers &amp; Quick Toggles</source>
-      <translation type="unfinished"/>
+      <location line="+8"/>
+      <source>Music on the Wallpaper</source>
+      <translation>Duvar Kağıdında Müzik</translation>
     </message>
     <message>
       <location line="+3"/>
-      <source>The Utilities drawer introduces persistent countdown timers that survive shell restarts, pin active timers directly to the taskbar, and convert utilities like Keep Awake into persistent quick toggles.</source>
-      <translation type="unfinished"/>
+      <source>Circular bars, a spinning vinyl record, or snowfall that reacts to music can sit on the wallpaper or a desktop widget.</source>
+      <translation>Çevrim içi çubuklar, dönen vinil plak veya müziğe tepki veren kar taneleri duvar kağıdında veya masaüstü widget&apos;ında bulunabilir.</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>System Tray Ordering &amp; Renaming</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>The taskbar system tray now provides granular per-icon control: set icons to Always Visible, Collapsible, or Hidden, drag and drop to reorder pinned tray items, and assign custom display names and tooltips.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Shell Animation Presets</source>
-      <translation type="unfinished"/>
+      <location line="+8"/>
+      <source>Clipboard on Meta+V</source>
+      <translation>Meta+V ile Panoya</translation>
     </message>
     <message>
       <location line="+3"/>
-      <source>Fine-tune interface motion with new shell animation presets, allowing you to choose between expressive motion, standard timing, snappy transitions, or instant response across all panels and drawers. You can also switch animation profiles from launcher by typing &gt; and selecting Animations.</source>
-      <translation type="unfinished"/>
+      <source>Meta+V or the status pill opens clipboard history in its own panel, with search, pinned entries, and a clear button.</source>
+      <translation>Meta+V veya durum pilleri, kendi panelinde panoya geçmişini açar, arama, sabitlenmiş girişler ve temizle düğmesi ile.</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Display &amp; HDR Management</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Manage multiple monitors seamlessly within Nexus: configure display resolutions, refresh rates, monitor rotation, fractional HiDPI scaling, and High Dynamic Range (HDR) toggles all in one place.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Focus Sessions &amp; Meeting DND</source>
-      <translation type="unfinished"/>
+      <location line="+8"/>
+      <source>A Bar You Can Rearrange</source>
+      <translation>Yeniden Düzenlenebilir Çubuk</translation>
     </message>
     <message>
       <location line="+3"/>
-      <source>Focus Sessions let you schedule distraction-free work periods that automatically silence notifications and dim background distractions, with optional automated start whenever calendar meetings begin.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Calendar Agenda &amp; Google Calendar Sync</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>The taskbar calendar synchronizes with Google Calendar and remote ICS feeds to display upcoming meeting agendas and event schedules, with hover activation and direct link access right from the bar.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>KRunner System Search in Launcher</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>The launcher now integrates with KDE&apos;s KRunner search service to execute math equations, locate system files and browser bookmarks, look up system settings, and configure custom web search engines. Type &gt; to open commands and select Search everything.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Three-Panel Nexus Settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Nexus settings has been overhauled with a three-panel layout displaying sections, subcategories, and active settings side by side. It folds smoothly into two panels on compact screens, and introduces an integrated system font picker previewing every installed typeface.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Plasma Audio Visualizer</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Desktop audio visualization is now powered by the native Plasma Audio Visualizer with multi-monitor positioning, idle auto-hiding, responsive geometry calculations, and multiple profiles.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>New Wallpaper Engine</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Deep integration with the skwd-wall daemon brings high-performance animated and video wallpapers with thumbnail caching, automatic Material You smart color extraction via caelestia-color, and a new Library and Community wallpapers browser. Press Meta + X to open the new Wallpaper Switcher.</source>
-      <translation type="unfinished"/>
+      <source>Drag bar components from the library onto the bar, move them between zones, or drop one back to remove it.</source>
+      <translation>Çubuk bileşenlerini kütüphaneden çubuğa sürükleyin, bölgeler arasında taşıyın veya birini geri bırakarak kaldırın.</translation>
     </message>
   </context>
   <context>
@@ -6435,7 +7486,7 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/nexus/pages/network/EthernetDetailPage.qml" line="+20"/>
       <source>Ethernet</source>
-      <translation type="unfinished"/>
+      <translation>Ethernet</translation>
     </message>
     <message>
       <location line="+54"/>
@@ -6448,12 +7499,12 @@ Now go touch grass</source>
       <translation>Bağlan</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Connection</source>
       <translation>Bağlantı</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Status</source>
       <translation>Durum</translation>
     </message>
@@ -6476,12 +7527,12 @@ Now go touch grass</source>
       <location line="+1"/>
       <location line="+13"/>
       <location line="+6"/>
-      <location line="+7"/>
-      <source>—</source>
-      <translation type="unfinished"/>
+      <location line="+6"/>
+      <source>Unavailable</source>
+      <translation>Kullanılamıyor</translation>
     </message>
     <message>
-      <location line="-21"/>
+      <location line="-20"/>
       <source>Speed</source>
       <translation>Hız</translation>
     </message>
@@ -6496,7 +7547,7 @@ Now go touch grass</source>
       <translation>Ağ geçidi</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>MAC address</source>
       <translation>MAC adresi</translation>
     </message>
@@ -6506,7 +7557,7 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/nexus/common/EthernetSection.qml" line="+52"/>
       <source>Ethernet</source>
-      <translation type="unfinished"/>
+      <translation>Ethernet</translation>
     </message>
     <message>
       <location line="+10"/>
@@ -6535,8 +7586,8 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+44"/>
-      <source>Local IP Address</source>
-      <translation>Yerel IP Adresi</translation>
+      <source>Local IP address</source>
+      <translation>Yerel IP adresi</translation>
     </message>
     <message>
       <location line="+6"/>
@@ -6549,7 +7600,7 @@ Now go touch grass</source>
     <message>
       <location filename="../components/widgets/ExtraIndicator.qml" line="+35"/>
       <source>+%1</source>
-      <translation type="unfinished"/>
+      <translation>+%1</translation>
     </message>
   </context>
   <context>
@@ -6557,12 +7608,12 @@ Now go touch grass</source>
     <message>
       <location filename="../components/filedialog/FileDialog.qml" line="+14"/>
       <source>All files</source>
-      <translation type="unfinished"/>
+      <translation>Tüm dosyalar</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Select a folder</source>
-      <translation type="unfinished"/>
+      <translation>Bir klasör seçin</translation>
     </message>
     <message>
       <location line="+0"/>
@@ -6571,11 +7622,24 @@ Now go touch grass</source>
     </message>
   </context>
   <context>
+    <name>FileEntry</name>
+    <message>
+      <location filename="../modules/background/desktopicons/FileEntry.qml" line="+179"/>
+      <source>This launcher is not trusted</source>
+      <translation>Bu başlatıcı güvenilir değil</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Mark %1 as executable before running it.</source>
+      <translation>Çalıştırmadan önce %1&apos;i çalıştırılabilir olarak işaretleyin.</translation>
+    </message>
+  </context>
+  <context>
     <name>FloatingOsd</name>
     <message>
       <location filename="../modules/osd/floating/FloatingOsd.qml" line="+28"/>
       <source>Volume</source>
-      <translation type="unfinished"/>
+      <translation>Ses düzeyi</translation>
     </message>
   </context>
   <context>
@@ -6583,7 +7647,7 @@ Now go touch grass</source>
     <message>
       <location filename="../services/Focus.qml" line="+44"/>
       <source>Meeting</source>
-      <translation type="unfinished"/>
+      <translation>Toplantı</translation>
     </message>
   </context>
   <context>
@@ -6592,111 +7656,115 @@ Now go touch grass</source>
       <location filename="../modules/nexus/pages/services/FocusPage.qml" line="+61"/>
       <location line="+2"/>
       <source>Every day</source>
-      <translation type="unfinished"/>
+      <translation>Her gün</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Focus sessions are off</source>
-      <translation type="unfinished"/>
+      <translation>Odak oturumları kapalı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>%1 until %2</source>
-      <translation type="unfinished"/>
+      <translation>%1 ile %2 arasında</translation>
     </message>
     <message>
       <location line="+0"/>
-      <location line="+33"/>
-      <location line="+65"/>
+      <location line="+32"/>
+      <location line="+62"/>
       <source>Focus</source>
-      <translation type="unfinished"/>
+      <translation>Odaklan</translation>
     </message>
     <message>
-      <location line="-96"/>
+      <location line="-92"/>
       <source>No session running now</source>
-      <translation type="unfinished"/>
+      <translation>Şu anda oturum çalışmıyor</translation>
     </message>
     <message>
       <location line="+20"/>
-      <location line="+16"/>
+      <source>Focus Sessions</source>
+      <translation>Odak Oturumları</translation>
+    </message>
+    <message>
+      <location line="+13"/>
       <source>Focus sessions</source>
-      <translation type="unfinished"/>
+      <translation>Odak oturumları</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Turn notifications off by themselves on a schedule</source>
-      <translation type="unfinished"/>
+      <translation>Bildirimleri kendi kendine bir takvimde kapat</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Follow the calendar</source>
-      <translation type="unfinished"/>
+      <translation>Takvimi izle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Start a session while a calendar event is running</source>
-      <translation type="unfinished"/>
+      <translation>Takvim etkinliği çalışırken bir oturum başlat</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>Schedules</source>
-      <translation type="unfinished"/>
+      <translation>Takvimler</translation>
     </message>
     <message>
-      <location line="+58"/>
+      <location line="+57"/>
       <source>Name</source>
-      <translation type="unfinished"/>
+      <translation>Ad</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Deep work</source>
-      <translation type="unfinished"/>
+      <translation>Derin çalışma</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>Days</source>
-      <translation type="unfinished"/>
+      <translation>Günler</translation>
     </message>
     <message>
-      <location line="+50"/>
+      <location line="+49"/>
       <source>From</source>
-      <translation type="unfinished"/>
+      <translation>Başlangıç</translation>
     </message>
     <message>
       <location line="+15"/>
       <source>to</source>
-      <translation type="unfinished"/>
+      <translation>Bitiş</translation>
     </message>
     <message>
       <location line="+19"/>
       <source>Add</source>
-      <translation type="unfinished"/>
+      <translation>Ekle</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+10"/>
       <source>Allowed through</source>
-      <translation type="unfinished"/>
+      <translation>İzin verilen</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Notifications from these apps still pop up during a focus session.</source>
+      <translation>Bu uygulamalardan gelen bildirimler odak oturumu sırasında hala görünür.</translation>
     </message>
     <message>
       <location line="+6"/>
-      <source>Notifications from these apps still pop up during a focus session.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
       <source>Allow an application</source>
-      <translation type="unfinished"/>
+      <translation>Bir uygulamaya izin ver</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Pick it from the applications installed here</source>
-      <translation type="unfinished"/>
+      <translation>Burada kurulu uygulamalardan seç</translation>
     </message>
   </context>
   <context>
     <name>FolderContents</name>
     <message>
-      <location filename="../components/filedialog/FolderContents.qml" line="+63"/>
+      <location filename="../components/filedialog/FolderContents.qml" line="+64"/>
       <source>This folder is empty</source>
       <translation>Bu klasör boş</translation>
     </message>
@@ -6706,43 +7774,81 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/background/desktopicons/widgets/FolderWidget.qml" line="+44"/>
       <source>Choose a folder to show</source>
-      <translation type="unfinished"/>
+      <translation>Gösterilecek klasörü seç</translation>
     </message>
     <message>
       <location line="+171"/>
       <source>Empty folder</source>
-      <translation type="unfinished"/>
+      <translation>Boş klasör</translation>
     </message>
     <message>
       <location line="+31"/>
       <source>Open</source>
-      <translation type="unfinished"/>
+      <translation>Açık</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Copy</source>
-      <translation type="unfinished"/>
+      <translation>Kopyala</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Cut</source>
-      <translation type="unfinished"/>
+      <translation>Kes</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Move to Trash</source>
-      <translation type="unfinished"/>
+      <translation>Çöp Kutusuna Taşı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>File operation failed</source>
-      <translation type="unfinished"/>
+      <translation>Dosya işlemi başarısız</translation>
+    </message>
+  </context>
+  <context>
+    <name>FontPickerRow</name>
+    <message>
+      <location filename="../modules/nexus/common/FontPickerRow.qml" line="+18"/>
+      <source>Automatic</source>
+      <translation>Otomatik</translation>
+    </message>
+    <message>
+      <location line="+27"/>
+      <source>Monospace font</source>
+      <translation>Eş aralıklı yazı tipi</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>System font</source>
+      <translation>Sistem yazı tipi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Monospace fonts</source>
+      <translation>Monospace yazı tipleri</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>System fonts</source>
+      <translation>Sistem yazı tipleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Apply</source>
+      <translation>Uygula</translation>
+    </message>
+    <message>
+      <location line="+25"/>
+      <source>Search fonts...</source>
+      <translation>Yazı tiplerini ara...</translation>
     </message>
   </context>
   <context>
     <name>GameMode</name>
     <message>
-      <location filename="../services/GameMode.qml" line="+113"/>
+      <location filename="../services/GameMode.qml" line="+151"/>
       <source>Game mode enabled</source>
       <translation>Oyun kipi etkinleştirildi</translation>
     </message>
@@ -6776,16 +7882,16 @@ Now go touch grass</source>
     <name>GameModePage</name>
     <message>
       <location filename="../modules/nexus/pages/services/GameModePage.qml" line="+19"/>
-      <source>Game mode</source>
-      <translation>Oyun kipi</translation>
+      <source>Game Mode</source>
+      <translation>Oyun Modu</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+12"/>
       <source>Auto-enable rules</source>
       <translation>Otomatik etkinleştirme kuralları</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Enable automatically</source>
       <translation>Otomatik olarak etkinleştir</translation>
     </message>
@@ -6795,7 +7901,7 @@ Now go touch grass</source>
       <translation>Bir hedef pencere odaklandığında veya çalışırken oyun kipini açar</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Target windows</source>
       <translation>Hedef pencereler</translation>
     </message>
@@ -6805,42 +7911,78 @@ Now go touch grass</source>
       <translation>Otomatik etkinleştirme hedeflerini ekleyin veya kaldırın</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+6"/>
       <source>Hyprland overrides</source>
       <translation>Hyprland geçersiz kılmaları</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Disable animations</source>
       <translation>Animasyonları kapat</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Disable blur</source>
       <translation>Bulanıklığı kapat</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Disable gaps and rounding</source>
       <translation>Boşlukları ve yuvarlatmayı kapat</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Disable shadows</source>
       <translation>Gölgeleri kapat</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Disable window transparency</source>
       <translation>Pencere şeffaflığını kapat</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
+      <source>KDE desktop effects</source>
+      <translation>KDE masaüstü efektleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Game mode switches these off for as long as it is on.</source>
+      <translation>Oyun modu açıkken bunları kapatır.</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Animations</source>
+      <translation>Animasyonlar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <source>Disabled while game mode is on</source>
+      <translation>Oyun modu açıkken devre dışı</translation>
+    </message>
+    <message>
+      <location line="-1"/>
+      <source>Blur</source>
+      <translation>Bulanık</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Video wallpaper</source>
+      <translation>Video duvar kağıdı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Paused while game mode is on</source>
+      <translation>Oyun modu açıkken duraklatıldı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
       <source>Caelestia feature overrides</source>
       <translation>Caelestia özellik geçersiz kılmaları</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Disable shell transparency</source>
       <translation>Kabuk şeffaflığını kapat</translation>
     </message>
@@ -6868,22 +8010,22 @@ Now go touch grass</source>
       <translation>Hedef pencereler</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+12"/>
       <source>Add target window</source>
       <translation>Hedef pencere ekle</translation>
     </message>
     <message>
-      <location line="+28"/>
+      <location line="+3"/>
       <source>Custom regex</source>
       <translation>Özel düzenli ifade</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+1"/>
       <source>Add a custom class or regex pattern</source>
       <translation>Özel bir sınıf veya düzenli ifade kalıbı ekleyin</translation>
     </message>
     <message>
-      <location line="+58"/>
+      <location line="+52"/>
       <source>Pick from running windows</source>
       <translation>Çalışan pencerelerden seç</translation>
     </message>
@@ -6893,7 +8035,7 @@ Now go touch grass</source>
       <translation>Otomatik olarak eklemek için açık bir pencere seçin</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+13"/>
       <source>Target window list</source>
       <translation>Hedef pencere listesi</translation>
     </message>
@@ -6903,7 +8045,7 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/bar/popouts/Github.qml" line="+31"/>
       <source>GitHub</source>
-      <translation type="unfinished"/>
+      <translation>GitHub</translation>
     </message>
     <message>
       <location line="+33"/>
@@ -6929,43 +8071,43 @@ Now go touch grass</source>
   <context>
     <name>GithubActivity</name>
     <message>
-      <location filename="../modules/bar/components/GithubActivity.qml" line="+83"/>
+      <location filename="../modules/bar/components/GithubActivity.qml" line="+84"/>
       <source>GitHub widget needs a token</source>
-      <translation type="unfinished"/>
+      <translation>GitHub widget&apos;ı bir token gerektiriyor</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Add a personal access token in Settings -&gt; Panels -&gt; Taskbar -&gt; GitHub.</source>
-      <translation type="unfinished"/>
+      <translation>Ayarlar -&gt; Paneller -&gt; Görev çubuğu -&gt; GitHub&apos;da kişisel erişim tokenı ekle.</translation>
     </message>
   </context>
   <context>
     <name>Greeter</name>
     <message>
-      <location filename="../modules/bar/components/Greeter.qml" line="+26"/>
+      <location filename="../modules/bar/components/Greeter.qml" line="+25"/>
       <source>User</source>
-      <translation type="unfinished"/>
+      <translation>Kullanıcı</translation>
     </message>
     <message>
       <location line="+18"/>
       <location line="+8"/>
       <source>Good Night</source>
-      <translation type="unfinished"/>
+      <translation>İyi Gece</translation>
     </message>
     <message>
       <location line="-6"/>
       <source>Good Morning</source>
-      <translation type="unfinished"/>
+      <translation>Günaydın</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Good Afternoon</source>
-      <translation type="unfinished"/>
+      <translation>İyi Öğleden Sonra</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Good Evening</source>
-      <translation type="unfinished"/>
+      <translation>İyi Akşam</translation>
     </message>
   </context>
   <context>
@@ -6973,19 +8115,19 @@ Now go touch grass</source>
     <message>
       <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/GreetingPill.qml" line="+9"/>
       <source>Good day</source>
-      <translation type="unfinished"/>
+      <translation>İyi gün</translation>
     </message>
     <message>
       <location line="+1"/>
       <location line="+36"/>
       <source>User</source>
-      <translation type="unfinished"/>
+      <translation>Kullanıcı</translation>
     </message>
   </context>
   <context>
     <name>HeroCard</name>
     <message>
-      <location filename="../modules/dashboard/performance/HeroCard.qml" line="+166"/>
+      <location filename="../modules/dashboard/performance/HeroCard.qml" line="+199"/>
       <source>Usage</source>
       <translation>Kullanım</translation>
     </message>
@@ -6995,157 +8137,157 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/sidebar/ai/HistoryPane.qml" line="+73"/>
       <source>You: </source>
-      <translation type="unfinished"/>
+      <translation>Sen:</translation>
     </message>
     <message>
       <location line="+14"/>
       <source>Pinned</source>
-      <translation type="unfinished"/>
+      <translation>Sabitlenmiş</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Today</source>
-      <translation type="unfinished"/>
+      <translation>Bugün</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Yesterday</source>
-      <translation type="unfinished"/>
+      <translation>Dün</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Previous 7 days</source>
-      <translation type="unfinished"/>
+      <translation>Önceki 7 gün</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Previous 30 days</source>
-      <translation type="unfinished"/>
+      <translation>Önceki 30 gün</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Older</source>
-      <translation type="unfinished"/>
+      <translation>Daha eski</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>just now</source>
-      <translation type="unfinished"/>
+      <translation>Şimdi</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>%1 min ago</source>
-      <translation type="unfinished"/>
+      <translation>%1 dk önce</translation>
     </message>
     <message>
       <location line="+68"/>
       <source>Chat deleted</source>
-      <translation type="unfinished"/>
+      <translation>Sohbet silindi</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>1 chat cleared</source>
-      <translation type="unfinished"/>
+      <translation>1 sohbet temizlendi</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>%1 chats cleared</source>
-      <translation type="unfinished"/>
+      <translation>%1 sohbet temizlendi</translation>
     </message>
     <message>
       <location line="+46"/>
       <source>Search 1 chat</source>
-      <translation type="unfinished"/>
+      <translation>1 sohbet ara</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Search %1 chats</source>
-      <translation type="unfinished"/>
+      <translation>%1 sohbet ara</translation>
     </message>
     <message>
       <location line="+224"/>
       <source>Unpin</source>
-      <translation type="unfinished"/>
+      <translation>Sabitlemeyi kaldır</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Pin to top</source>
-      <translation type="unfinished"/>
+      <translation>Üste sabitle</translation>
     </message>
     <message>
       <location line="+14"/>
       <source>Rename</source>
-      <translation type="unfinished"/>
+      <translation>Yeniden Adlandır</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>Copy as Markdown</source>
-      <translation type="unfinished"/>
+      <translation>Markdown olarak kopyala</translation>
     </message>
     <message>
       <location line="+22"/>
       <source>Click again to delete</source>
-      <translation type="unfinished"/>
+      <translation>Silmek için tekrar tıkla</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Delete</source>
-      <translation type="unfinished"/>
+      <translation>Sil</translation>
     </message>
     <message>
       <location line="+37"/>
       <source>1 message</source>
-      <translation type="unfinished"/>
+      <translation>1 mesaj</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>%1 messages</source>
-      <translation type="unfinished"/>
+      <translation>%1 mesaj</translation>
     </message>
     <message>
       <location line="+49"/>
       <source>No chats match &quot;%1&quot;</source>
-      <translation type="unfinished"/>
+      <translation>&quot;%1&quot; ile eşleşen sohbet yok</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>No saved chats yet</source>
-      <translation type="unfinished"/>
+      <translation>Henüz kaydedilmiş sohbet yok</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Saving chat history is turned off in AI settings</source>
-      <translation type="unfinished"/>
+      <translation>AI ayarlarında sohbet geçmişi kaydetme kapalı</translation>
     </message>
     <message>
       <location line="+56"/>
       <source>Undo</source>
-      <translation type="unfinished"/>
+      <translation>Geri al</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Clear unpinned</source>
-      <translation type="unfinished"/>
+      <translation>Sabitlenmemişleri temizle</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Clear all</source>
-      <translation type="unfinished"/>
+      <translation>Tümünü temizle</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hold to clear</source>
-      <translation type="unfinished"/>
+      <translation>Temizlemek için basılı tut</translation>
     </message>
     <message>
-      <location line="+113"/>
+      <location line="+115"/>
       <source>Press and hold to delete %1 chats</source>
-      <translation type="unfinished"/>
+      <translation>%1 sohbeti silmek için basılı tut</translation>
     </message>
     <message>
       <location line="+33"/>
       <source>New Chat</source>
-      <translation type="unfinished"/>
+      <translation>Yeni Sohbet</translation>
     </message>
   </context>
   <context>
@@ -7153,68 +8295,68 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/nexus/pages/network/HotspotPage.qml" line="+20"/>
       <source>The hotspot could not be started</source>
-      <translation type="unfinished"/>
+      <translation>Hotspot başlatılamadı</translation>
     </message>
     <message>
       <location line="+37"/>
       <location line="+36"/>
       <source>Hotspot</source>
-      <translation type="unfinished"/>
+      <translation>Hotspot</translation>
     </message>
     <message>
       <location line="-19"/>
       <source>Share this machine&apos;s connection over Wi-Fi. The hotspot is saved as a connection named &quot;%1&quot;, so Plasma&apos;s own network applet can see it too.</source>
-      <translation type="unfinished"/>
+      <translation>Bu makinenin bağlantısını Wi‑Fi üzerinden paylaşın. Hotspot, \&quot;%1\&quot; adlı bir bağlantı olarak kaydedilir, böylece Plasma&apos;nın kendi ağ uygulaması da görebilir.</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>No wireless device on this machine can run an access point.</source>
-      <translation type="unfinished"/>
+      <translation>Bu makinede erişim noktası çalıştırabilecek kablosuz cihaz yok.</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Sharing as &quot;%1&quot;</source>
-      <translation type="unfinished"/>
+      <translation>\&quot;%1\&quot; olarak paylaşılıyor</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Off</source>
-      <translation type="unfinished"/>
+      <translation>Kapalı</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Hotspot name (SSID)</source>
-      <translation type="unfinished"/>
+      <translation>Hotspot adı (SSID)</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Leave empty to use this machine&apos;s name, %1</source>
-      <translation type="unfinished"/>
+      <translation>Bu makinenin adı, %1 kullanmak için boş bırakın</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+11"/>
       <source>Password</source>
-      <translation type="unfinished"/>
+      <translation>Parola</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>At least %1 characters. Leave empty to share an open network.</source>
-      <translation type="unfinished"/>
+      <translation>En az %1 karakter. Açık ağ paylaşmak için boş bırakın.</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>A password is either empty or at least %1 characters</source>
-      <translation type="unfinished"/>
+      <translation>Parola boş veya en az %1 karakter olmalı</translation>
     </message>
     <message>
       <location line="+28"/>
       <source>Cancel</source>
-      <translation type="unfinished"/>
+      <translation>İptal</translation>
     </message>
     <message>
       <location line="+21"/>
       <source>Save</source>
-      <translation type="unfinished"/>
+      <translation>Kaydet</translation>
     </message>
   </context>
   <context>
@@ -7223,17 +8365,17 @@ Now go touch grass</source>
       <location filename="../services/HotspotSwitch.qml" line="+27"/>
       <location line="+14"/>
       <source>Hotspot</source>
-      <translation type="unfinished"/>
+      <translation>Hotspot</translation>
     </message>
     <message>
       <location line="-14"/>
       <source>Give it a name and a password in Settings &gt; Network &gt; Hotspot</source>
-      <translation type="unfinished"/>
+      <translation>Adı ve parolayı Ayarlar &gt; Ağ &gt; Hotspot&apos;ta verin</translation>
     </message>
     <message>
       <location line="+14"/>
       <source>The hotspot could not be started</source>
-      <translation type="unfinished"/>
+      <translation>Hotspot başlatılamadı</translation>
     </message>
   </context>
   <context>
@@ -7251,20 +8393,33 @@ Now go touch grass</source>
       <source>Keep Awake</source>
       <translation>Uyanık Tut</translation>
     </message>
+  </context>
+  <context>
+    <name>IdleInhibitor</name>
     <message>
-      <location line="+7"/>
-      <source>Preventing sleep mode</source>
-      <translation>Uyku kipi engelleniyor</translation>
+      <location filename="../services/IdleInhibitor.qml" line="+45"/>
+      <source>Until %1</source>
+      <translation>%1&apos;e kadar</translation>
     </message>
     <message>
-      <location line="+0"/>
+      <location line="+1"/>
+      <source>Active since %1</source>
+      <translation>%1&apos;den beri aktif</translation>
+    </message>
+    <message>
+      <location line="+3"/>
       <source>Normal power management</source>
       <translation>Normal güç yönetimi</translation>
     </message>
     <message>
-      <location line="+39"/>
-      <source>Active since %1</source>
-      <translation>%1 tarihinden beri etkin</translation>
+      <location line="+2"/>
+      <source>Preventing sleep until %1</source>
+      <translation>%1&apos;e kadar uyku önleniyor</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Preventing sleep mode</source>
+      <translation>Uyku modunu önleme</translation>
     </message>
   </context>
   <context>
@@ -7272,18 +8427,18 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/nexus/common/Ipv4ConfigSection.qml" line="+98"/>
       <source>IPv4</source>
-      <translation type="unfinished"/>
+      <translation>IPv4</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+7"/>
       <source>IP assignment</source>
       <translation>IP atama</translation>
     </message>
     <message>
       <location line="+1"/>
       <location line="+8"/>
-      <source>Automatic (DHCP)</source>
-      <translation>Otomatik (DHCP)</translation>
+      <source>Automatic</source>
+      <translation>Otomatik</translation>
     </message>
     <message>
       <location line="+6"/>
@@ -7347,17 +8502,17 @@ Now go touch grass</source>
     <message>
       <location filename="../services/JsonScript.qml" line="+49"/>
       <source>The script failed with exit code %1.</source>
-      <translation type="unfinished"/>
+      <translation>Komut dosyası %1 çıkış koduyla başarısız oldu.</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>The script printed something that is not JSON.</source>
-      <translation type="unfinished"/>
+      <translation>Komut dosyası JSON olmayan bir şey yazdı.</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>The script printed nothing.</source>
-      <translation type="unfinished"/>
+      <translation>Komut dosyası hiçbir şey yazmadı.</translation>
     </message>
   </context>
   <context>
@@ -7370,7 +8525,7 @@ Now go touch grass</source>
     <message>
       <location line="+62"/>
       <source>XKB supports only 4 layouts at a time</source>
-      <translation type="unfinished"/>
+      <translation>XKB aynı anda yalnızca 4 düzeni destekler</translation>
     </message>
   </context>
   <context>
@@ -7387,16 +8542,92 @@ Now go touch grass</source>
     </message>
   </context>
   <context>
-    <name>KeepAwakeWidget</name>
+    <name>KeepAwakeExpiry</name>
     <message>
-      <location filename="../modules/bar/components/KeepAwakeWidget.qml" line="+109"/>
-      <source>Active since %1</source>
-      <translation type="unfinished"/>
+      <location filename="../modules/bar/popouts/KeepAwakeExpiry.qml" line="+84"/>
+      <source>Keep awake until</source>
+      <translation>Uyanık tut</translation>
     </message>
     <message>
-      <location line="+0"/>
-      <source>Inactive</source>
-      <translation type="unfinished"/>
+      <location line="+27"/>
+      <source>Time</source>
+      <translation>Zaman</translation>
+    </message>
+    <message>
+      <location line="+25"/>
+      <source>That moment has already passed</source>
+      <translation>O an zaten geçmiş</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Cancel</source>
+      <translation>İptal</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Set</source>
+      <translation>Ayarla</translation>
+    </message>
+  </context>
+  <context>
+    <name>KeepAwakeMenu</name>
+    <message>
+      <location filename="../modules/bar/popouts/KeepAwakeMenu.qml" line="+23"/>
+      <source>30 minutes</source>
+      <translation>30 dakika</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>1 hour</source>
+      <translation>1 saat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>2 hours</source>
+      <translation>2 saat</translation>
+    </message>
+    <message>
+      <location line="+36"/>
+      <source>Keep awake on interval</source>
+      <translation>Aralıkta uyanık tut</translation>
+    </message>
+    <message>
+      <location line="+20"/>
+      <source>Keep awake until expiration date and time</source>
+      <translation>Bitiş tarihi ve saatiyle uyanık tut</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Keep awake indefinitely</source>
+      <translation>Süresiz uyanık tut</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Off (keep using the selected power plan)</source>
+      <translation>Kapat (seçilen güç planını kullanmaya devam et)</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Keep screen on</source>
+      <translation>Ekranı açık tut</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Included</source>
+      <translation>Dahil</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Settings</source>
+      <translation>Ayarlar</translation>
+    </message>
+  </context>
+  <context>
+    <name>KeepAwakeWidget</name>
+    <message>
+      <location filename="../modules/bar/components/KeepAwakeWidget.qml" line="+24"/>
+      <source>Keep awake</source>
+      <translation>Uyanık tut</translation>
     </message>
   </context>
   <context>
@@ -7413,18 +8644,18 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+64"/>
-      <source>Hold Escape to cancel (%1s)</source>
-      <translation type="unfinished"/>
+      <source>Hold Escape to cancel</source>
+      <translation>İptal etmek için Escape tuşuna basın</translation>
     </message>
     <message>
       <location line="+39"/>
-      <source>Hold Enter to accept shortcut (%1s)</source>
-      <translation type="unfinished"/>
+      <source>Hold Enter to accept</source>
+      <translation>Kabul etmek için Enter tuşuna basın</translation>
     </message>
     <message>
       <location line="+25"/>
       <source>Already used by %1</source>
-      <translation type="unfinished"/>
+      <translation>%1 tarafından zaten kullanılıyor</translation>
     </message>
     <message>
       <location line="+11"/>
@@ -7434,7 +8665,7 @@ Now go touch grass</source>
     <message>
       <location line="+7"/>
       <source>Replace</source>
-      <translation type="unfinished"/>
+      <translation>Değiştir</translation>
     </message>
     <message>
       <location line="+0"/>
@@ -7455,70 +8686,70 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/nexus/pages/desktop/KrohnkitePage.qml" line="+24"/>
       <source>BTree</source>
-      <translation type="unfinished"/>
+      <translation>BTree</translation>
     </message>
     <message>
       <location line="+1"/>
-      <location line="+329"/>
+      <location line="+314"/>
       <source>Monocle</source>
-      <translation type="unfinished"/>
+      <translation>Monocle</translation>
     </message>
     <message>
-      <location line="-328"/>
-      <location line="+321"/>
+      <location line="-313"/>
+      <location line="+306"/>
       <source>Floating</source>
-      <translation type="unfinished"/>
+      <translation>Yüzen</translation>
     </message>
     <message>
-      <location line="-320"/>
-      <location line="+334"/>
+      <location line="-305"/>
+      <location line="+319"/>
       <source>Quarter</source>
-      <translation type="unfinished"/>
+      <translation>Dörtlü</translation>
     </message>
     <message>
-      <location line="-333"/>
-      <location line="+347"/>
+      <location line="-318"/>
+      <location line="+332"/>
       <source>Spread</source>
-      <translation type="unfinished"/>
+      <translation>Yayıl</translation>
     </message>
     <message>
-      <location line="-346"/>
-      <location line="+353"/>
+      <location line="-331"/>
+      <location line="+338"/>
       <source>Stacked</source>
-      <translation type="unfinished"/>
+      <translation>Yığılmış</translation>
     </message>
     <message>
-      <location line="-352"/>
-      <location line="+359"/>
+      <location line="-337"/>
+      <location line="+344"/>
       <source>Stair</source>
-      <translation type="unfinished"/>
+      <translation>Merdiven</translation>
     </message>
     <message>
-      <location line="-358"/>
-      <location line="+387"/>
+      <location line="-343"/>
+      <location line="+371"/>
       <source>Columns</source>
-      <translation type="unfinished"/>
+      <translation>Sütunlar</translation>
     </message>
     <message>
-      <location line="-386"/>
-      <location line="+364"/>
+      <location line="-370"/>
+      <location line="+349"/>
       <source>Three Column</source>
-      <translation type="unfinished"/>
+      <translation>Üç Sütun</translation>
     </message>
     <message>
-      <location line="-363"/>
-      <location line="+335"/>
+      <location line="-348"/>
+      <location line="+320"/>
       <source>Spiral</source>
-      <translation type="unfinished"/>
+      <translation>Spiral</translation>
     </message>
     <message>
-      <location line="-334"/>
-      <location line="+369"/>
+      <location line="-319"/>
+      <location line="+354"/>
       <source>Tile</source>
-      <translation type="unfinished"/>
+      <translation>Tahta</translation>
     </message>
     <message>
-      <location line="-350"/>
+      <location line="-335"/>
       <location line="+78"/>
       <source>Window Tiling</source>
       <translation>Pencere Döşeme</translation>
@@ -7526,17 +8757,17 @@ Now go touch grass</source>
     <message>
       <location line="-72"/>
       <source>Updating...</source>
-      <translation type="unfinished"/>
+      <translation>Güncelleniyor...</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Update Krohnkite (v%1)</source>
-      <translation type="unfinished"/>
+      <translation>Krohnkite&apos;i güncelle (v%1)</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Update Krohnkite</source>
-      <translation type="unfinished"/>
+      <translation>Krohnkite&apos;i güncelle</translation>
     </message>
     <message>
       <location line="+73"/>
@@ -7560,23 +8791,23 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+13"/>
-      <source>Magic Lamp Minimize</source>
-      <translation type="unfinished"/>
+      <source>Magic lamp minimize</source>
+      <translation>Büyülü lamba simgeleme</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Enable the magic lamp effect when minimizing windows</source>
-      <translation type="unfinished"/>
+      <translation>Pencereleri küçültürken büyülü lamba etkisini etkinleştir</translation>
     </message>
     <message>
-      <location line="+40"/>
+      <location line="+34"/>
       <source>Gaps</source>
       <translation>Boşluklar</translation>
     </message>
     <message>
-      <location line="+20"/>
-      <source>Gap Between Windows</source>
-      <translation>Pencereler Arası Boşluk</translation>
+      <location line="+16"/>
+      <source>Gap between windows</source>
+      <translation>Pencereler arasındaki boşluk</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -7625,18 +8856,18 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+9"/>
-      <source>Ignored Window Classes</source>
-      <translation>Yok Sayılan Pencere Sınıfları</translation>
+      <source>Ignored window classes</source>
+      <translation>Yoksayılan pencere sınıfları</translation>
     </message>
     <message>
-      <location line="+24"/>
+      <location line="+21"/>
       <source>Window Classes</source>
       <translation>Pencere Sınıfları</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Comma separated list of classes to not tile (e.g. quickshell,krunner)</source>
-      <translation>Döşenmeyecek sınıfların virgülle ayrılmış listesi (örn. quickshell,krunner)</translation>
+      <source>Comma-separated window classes to leave untiled</source>
+      <translation>Taşınmayan pencere sınıflarını ayırmak için virgülle ayrılmış liste</translation>
     </message>
     <message>
       <location line="+30"/>
@@ -7644,7 +8875,7 @@ Now go touch grass</source>
       <translation>Etkin Düzenler</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Binary Tree</source>
       <translation>İkili Ağaç</translation>
     </message>
@@ -7709,7 +8940,7 @@ Now go touch grass</source>
       <translation>Pencereler şelale gibi sırayla üst üste biner</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Splits the screen into equal vertical columns</source>
       <translation>Ekranı eşit dikey sütunlara böler</translation>
     </message>
@@ -7730,7 +8961,7 @@ Now go touch grass</source>
   <context>
     <name>Kwin</name>
     <message>
-      <location filename="../services/Kwin.qml" line="+507"/>
+      <location filename="../services/Kwin.qml" line="+549"/>
       <source>Caps lock enabled</source>
       <translation>Caps Lock etkin</translation>
     </message>
@@ -7782,7 +9013,7 @@ Now go touch grass</source>
     <message>
       <location line="+57"/>
       <source>Reload devices</source>
-      <translation type="unfinished"/>
+      <translation>Cihazları yeniden yükle</translation>
     </message>
   </context>
   <context>
@@ -7796,36 +9027,36 @@ Now go touch grass</source>
     <message>
       <location line="-37"/>
       <source>°C</source>
-      <translation type="unfinished"/>
+      <translation>°C</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>°F</source>
-      <translation type="unfinished"/>
+      <translation>°F</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>K</source>
-      <translation type="unfinished"/>
+      <translation>K</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Binary (KiB, MiB)</source>
-      <translation type="unfinished"/>
+      <source>Binary units</source>
+      <translation>İkili birimler</translation>
     </message>
     <message>
       <location line="+4"/>
-      <source>Decimal (KB, MB)</source>
-      <translation type="unfinished"/>
+      <source>Decimal units</source>
+      <translation>Ondalık birimler</translation>
     </message>
     <message>
       <location line="+8"/>
-      <location line="+60"/>
+      <location line="+56"/>
       <source>System language</source>
       <translation>Sistem dili</translation>
     </message>
     <message>
-      <location line="-46"/>
+      <location line="-42"/>
       <source>12-hour</source>
       <translation>12 saat</translation>
     </message>
@@ -7836,16 +9067,16 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+5"/>
-      <source>Language &amp; region</source>
-      <translation>Dil ve bölge</translation>
+      <source>Language &amp; Region</source>
+      <translation>Dil &amp; Bölge</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+9"/>
       <source>Language</source>
       <translation>Dil</translation>
     </message>
     <message>
-      <location line="+22"/>
+      <location line="+19"/>
       <source>Shell language</source>
       <translation>Kabuk dili</translation>
     </message>
@@ -7860,12 +9091,12 @@ Now go touch grass</source>
       <translation>Çevrilmemiş metinler İngilizce gösterilir</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+10"/>
       <source>Weather</source>
       <translation>Hava durumu</translation>
     </message>
     <message>
-      <location line="+32"/>
+      <location line="+29"/>
       <source>Using auto-detected location</source>
       <translation>Otomatik algılanan konum kullanılıyor</translation>
     </message>
@@ -7896,8 +9127,8 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+7"/>
-      <source>Use auto-detect</source>
-      <translation>Otomatik algılamayı kullan</translation>
+      <source>Auto-detect</source>
+      <translation>Otomatik algıla</translation>
     </message>
     <message>
       <location line="+14"/>
@@ -7905,12 +9136,12 @@ Now go touch grass</source>
       <translation>Konum seçilmedi</translation>
     </message>
     <message>
-      <location line="+18"/>
+      <location line="+19"/>
       <source>Units</source>
       <translation>Birimler</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Temperature</source>
       <translation>Sıcaklık</translation>
     </message>
@@ -7930,22 +9161,22 @@ Now go touch grass</source>
       <translation>İşlemci ve ekran kartı sıcaklıklarının birimi</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Data sizes</source>
-      <translation type="unfinished"/>
+      <translation>Veri boyutları</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Units for data sizes and network speeds</source>
-      <translation type="unfinished"/>
+      <translation>Veri boyutları ve ağ hızları için birimler</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Time &amp; date</source>
       <translation>Saat ve tarih</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
       <source>Clock format</source>
       <translation>Saat biçimi</translation>
     </message>
@@ -7958,34 +9189,44 @@ Now go touch grass</source>
   <context>
     <name>LauncherPanel</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/LauncherPanel.qml" line="+20"/>
+      <location filename="../modules/nexus/pages/panels/LauncherPanel.qml" line="+22"/>
       <source>Default</source>
-      <translation type="unfinished"/>
+      <translation>Varsayılan</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Simple</source>
-      <translation type="unfinished"/>
+      <translation>Basit</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Compact</source>
-      <translation type="unfinished"/>
+      <translation>Sıkışık</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Classic</source>
+      <translation>Klasik</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Modern</source>
+      <translation>Modern</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Tooltip</source>
-      <translation type="unfinished"/>
+      <translation>İpucu</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Shrink icon</source>
-      <translation type="unfinished"/>
+      <translation>Simgeleri küçült</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Flip icon</source>
-      <translation type="unfinished"/>
+      <translation>Simgeyi çevir</translation>
     </message>
     <message>
       <location line="+4"/>
@@ -7993,19 +9234,71 @@ Now go touch grass</source>
       <translation>Başlatıcı</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>General</source>
       <translation>Genel</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Enabled</source>
       <translation>Etkin</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Use alternative logo</source>
-      <translation>Alternatif logo kullan</translation>
+      <source>Open at OS logo</source>
+      <translation>OS logosunda aç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Open the launcher anchored to the OS logo button position</source>
+      <translation>OS logosu düğmesi konumuna sabitlenmiş başlatıcıyı aç</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Launcher style</source>
+      <translation>Başlatıcı stili</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Modern adds an avatar header, sort controls and a power menu at the top</source>
+      <translation>Modern, bir avatar başlığı, sıralama kontrolleri ve üstte bir güç menüsü ekler</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <location line="+11"/>
+      <source>Custom avatar</source>
+      <translation>Özel avatar</translation>
+    </message>
+    <message>
+      <location line="-6"/>
+      <source>Using your profile picture</source>
+      <translation>Profil resminizi kullanarak</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Only used by the modern launcher style</source>
+      <translation>Sadece modern başlatıcı stilinde kullanılır</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <location line="+48"/>
+      <source>Image files</source>
+      <translation>Görsel dosyaları</translation>
+    </message>
+    <message>
+      <location line="-37"/>
+      <source>Reset custom avatar</source>
+      <translation>Özel avatarı sıfırla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Go back to your profile picture</source>
+      <translation>Profil resminize geri dön</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Alternative logo</source>
+      <translation>Alternatif logo</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -8024,18 +9317,13 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+6"/>
-      <source>Select a custom logo</source>
-      <translation>Özel bir logo seçin</translation>
+      <source>Custom logo</source>
+      <translation>Özel logo</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Image files</source>
-      <translation>Görsel dosyaları</translation>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Select KDE icon</source>
-      <translation>KDE simgesi seç</translation>
+      <location line="+12"/>
+      <source>KDE icon</source>
+      <translation>KDE simgesi</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -8054,11 +9342,11 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+13"/>
-      <source>Logo size (%)</source>
-      <translation>Logo boyutu (%)</translation>
+      <source>Logo size</source>
+      <translation>Logo boyutu</translation>
     </message>
     <message>
-      <location line="+16"/>
+      <location line="+15"/>
       <source>Show on hover</source>
       <translation>Üzerine gelince göster</translation>
     </message>
@@ -8068,39 +9356,49 @@ Now go touch grass</source>
       <translation>İmleç ekran kenarına ulaşınca göster</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Display</source>
       <translation>Görünüm</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Browse apps when search is empty</source>
       <translation>Arama boşken uygulamalara göz at</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show the categorized app grid in the launcher when the search field is empty</source>
-      <translation>Arama alanı boşken başlatıcıda kategorilere ayrılmış uygulama ızgarasını göster</translation>
+      <translation>Arama alanı boşken başlatıcıda kategorize edilmiş uygulama ızgarasını göster</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Search the system with KRunner</source>
+      <translation>KRunner ile sistemi ara</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>See system-wide results without typing &gt;search.</source>
+      <translation>&gt;search yazmadan sistem genelinde sonuçları gör</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>App browser layout</source>
-      <translation type="unfinished"/>
+      <translation>Uygulama tarayıcı düzeni</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Default: a sidebar of categories next to the apps. Simple: full-width app grid with favourites on top. Compact: vertical list of apps like search results</source>
-      <translation type="unfinished"/>
+      <source>Default groups apps by category, Simple shows one flat grid, and Compact lists them in rows</source>
+      <translation>Varsayılan, uygulamaları kategoriye göre gruplar, Basit tek düz ızgara gösterir, Compact ise satırlarda listeler</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Truncated app names</source>
-      <translation type="unfinished"/>
+      <translation>Kısaltılmış uygulama adları</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>How to show app names that are too long for the tile: a hover tooltip, shrinking the icon to make room for a second line, or flipping the icon away to show the full name</source>
-      <translation type="unfinished"/>
+      <source>Tooltip shows the full name on hover, Shrink icon makes room for more lines, and Flip icon turns the tile over</source>
+      <translation>İpucu tam adı gösterir, küçültme simgesi daha fazla satır için yer açar, ve çevirme simgesi döşemeyi ters çevirir</translation>
     </message>
     <message>
       <location line="+7"/>
@@ -8109,8 +9407,8 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+1"/>
-      <source>Show the quick session controls (shutdown, sleep, logout) at the bottom</source>
-      <translation>Hızlı oturum denetimlerini (kapatma, uyku, çıkış) altta gösterir</translation>
+      <source>Shutdown, sleep, logout, and restart from the launcher</source>
+      <translation>Çalıştırıcıdan kapanma, uyku, oturumu kapatma ve yeniden başlatma</translation>
     </message>
     <message>
       <location line="+7"/>
@@ -8143,7 +9441,7 @@ Now go touch grass</source>
       <translation>Alt kenarın ne kadarının başlatıcıyı açacağı, genişliğinin yüzdesi olarak</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Drag threshold</source>
       <translation>Sürükleme eşiği</translation>
     </message>
@@ -8153,37 +9451,12 @@ Now go touch grass</source>
       <translation>Başlatıcı açılmadan önce sürüklenecek piksel miktarı</translation>
     </message>
     <message>
-      <location line="+10"/>
-      <source>Clipboard</source>
-      <translation>Pano</translation>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Max clipboard entries</source>
-      <translation>En fazla pano girdisi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Number of copied items kept in history</source>
-      <translation>Geçmişte tutulan kopyalanmış öge sayısı</translation>
-    </message>
-    <message>
       <location line="+11"/>
-      <source>Confirm clear</source>
-      <translation>Temizlemeyi onayla</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Ask before clearing the clipboard history</source>
-      <translation>Pano geçmişini temizlemeden önce sorar</translation>
-    </message>
-    <message>
-      <location line="+7"/>
       <source>Behavior</source>
       <translation>Davranış</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Vim keybinds</source>
       <translation>Vim tuş atamaları</translation>
     </message>
@@ -8193,7 +9466,7 @@ Now go touch grass</source>
       <translation>Sonuçlar arasında Ctrl+hjkl ile gezinin</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Enable dangerous actions</source>
       <translation>Tehlikeli eylemleri etkinleştir</translation>
     </message>
@@ -8203,12 +9476,12 @@ Now go touch grass</source>
       <translation>Bilgisayarı kapatan veya oturumu kapatan eylemlere izin verir</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Fuzzy search</source>
       <translation>Bulanık arama</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Apps</source>
       <translation>Uygulamalar</translation>
     </message>
@@ -8228,7 +9501,7 @@ Now go touch grass</source>
       <translation>Türevler</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Wallpapers</source>
       <translation>Duvar kâğıtları</translation>
     </message>
@@ -8236,64 +9509,120 @@ Now go touch grass</source>
   <context>
     <name>LibraryAndCommunityPage</name>
     <message>
-      <location filename="../modules/nexus/pages/wallandstyle/LibraryAndCommunityPage.qml" line="+37"/>
-      <source>Community &amp; Online</source>
-      <translation type="unfinished"/>
+      <location filename="../modules/nexus/pages/wallandstyle/LibraryAndCommunityPage.qml" line="+38"/>
+      <source>Library &amp; Components</source>
+      <translation>Kütüphane &amp; Bileşenler</translation>
     </message>
     <message>
-      <location line="+15"/>
+      <location line="+9"/>
+      <source>Online sources</source>
+      <translation>Çevrimiçi kaynaklar</translation>
+    </message>
+    <message>
+      <location line="+4"/>
       <source>Wallhaven</source>
-      <translation type="unfinished"/>
+      <translation>Wallhaven</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Download wallpapers from Wallhaven</source>
-      <translation type="unfinished"/>
+      <translation>Wallhaven&apos;dan duvar kağıtları indir</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Online Wallpapers</source>
-      <translation type="unfinished"/>
+      <translation>Çevrimiçi Duvar Kağıtları</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Browse and download community wallpapers</source>
-      <translation type="unfinished"/>
+      <translation>Topluluk duvar kağıtlarını gözden geçir ve indir</translation>
     </message>
     <message>
       <location line="+8"/>
-      <source>Library Management</source>
-      <translation type="unfinished"/>
+      <source>Library management</source>
+      <translation>Kütüphane yönetimi</translation>
     </message>
     <message>
-      <location line="+12"/>
-      <source>skwd-wall not available</source>
-      <translation type="unfinished"/>
+      <location line="+3"/>
+      <source>Troubleshooting</source>
+      <translation>Sorun giderme</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Click to open troubleshooting guide</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Tags &amp; Filters</source>
-      <translation type="unfinished"/>
+      <translation>Etiketler &amp; Filtreler</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Organize library with custom tags</source>
-      <translation type="unfinished"/>
+      <translation>Özel etiketlerle kütüphaneyi düzenle</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Open skwd-wall</source>
-      <translation type="unfinished"/>
+      <translation>skwd-wall&apos;ı aç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Launch the main wallpaper picker interface</source>
-      <translation type="unfinished"/>
+      <translation>Ana duvar kağıdı seçici arayüzünü başlat</translation>
+    </message>
+  </context>
+  <context>
+    <name>LibraryPane</name>
+    <message>
+      <location filename="../modules/nexus/pages/panels/taskbar/LibraryPane.qml" line="+137"/>
+      <source>Library</source>
+      <translation>Kitaplık</translation>
+    </message>
+    <message>
+      <location line="+30"/>
+      <source>Categorized components ready to add</source>
+      <translation>Eklenmeye hazır kategorize bileşenler</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>RESET</source>
+      <translation>SIFIRLA</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Restore the default taskbar component layout</source>
+      <translation>Varsayılan görev çubuğu bileşen düzenini geri yükle</translation>
+    </message>
+    <message>
+      <location line="+209"/>
+      <source>All components active</source>
+      <translation>Tüm bileşenler aktif</translation>
+    </message>
+    <message>
+      <location line="+291"/>
+      <source>Not Available</source>
+      <translation>Kullanılamıyor</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Add to right zone</source>
+      <translation>Sağa bölge ekle</translation>
+    </message>
+  </context>
+  <context>
+    <name>ListEditor</name>
+    <message>
+      <location filename="../modules/nexus/common/ListEditor.qml" line="+421"/>
+      <source>Collapse entry</source>
+      <translation>Girişi daralt</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Edit entry</source>
+      <translation>Girişi düzenle</translation>
+    </message>
+    <message>
+      <location line="+37"/>
+      <source>Remove entry</source>
+      <translation>Girişi kaldır</translation>
     </message>
   </context>
   <context>
@@ -8355,12 +9684,12 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+5"/>
-      <location line="+160"/>
+      <location line="+165"/>
       <source>Pentagon</source>
       <translation>Beşgen</translation>
     </message>
     <message>
-      <location line="-155"/>
+      <location line="-160"/>
       <source>Gem</source>
       <translation>Mücevher</translation>
     </message>
@@ -8395,12 +9724,12 @@ Now go touch grass</source>
       <translation>Kilit Ekranı</translation>
     </message>
     <message>
-      <location line="+25"/>
+      <location line="+24"/>
       <source>Wallpaper</source>
       <translation>Duvar kâğıdı</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Sync with desktop wallpaper</source>
       <translation>Masaüstü duvar kâğıdıyla eşitle</translation>
     </message>
@@ -8411,41 +9740,37 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+17"/>
+      <location line="+7"/>
       <source>Lock screen wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Kilit ekranı duvar kağıdı</translation>
     </message>
     <message>
-      <location line="+1"/>
+      <location line="-6"/>
       <source>Select an image...</source>
-      <translation type="unfinished"/>
+      <translation>Bir resim seç...</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Select lock screen wallpaper</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
+      <location line="+7"/>
       <source>Image files</source>
       <translation>Görsel dosyaları</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+11"/>
       <source>Blur wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdını bulanıklaştır</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Blur the entire wallpaper, not just behind the widgets</source>
-      <translation type="unfinished"/>
+      <source>Blur the whole wallpaper instead of only the area behind the widgets</source>
+      <translation>Sadece widgetlerin arkasındaki alanı değil, tüm duvar kağıdını bulanıklaştır</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>Authentication</source>
       <translation>Kimlik doğrulama</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Fingerprint unlock</source>
       <translation>Parmak iziyle kilit açma</translation>
     </message>
@@ -8455,7 +9780,7 @@ Now go touch grass</source>
       <translation>Kilit ekranında parmak izi doğrulamasına izin verir</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+11"/>
       <source>Fingerprint attempts</source>
       <translation>Parmak izi denemesi</translation>
     </message>
@@ -8465,14 +9790,24 @@ Now go touch grass</source>
       <translation>Parolaya dönmeden önceki deneme sayısı</translation>
     </message>
     <message>
-      <location line="+16"/>
+      <location line="+17"/>
       <source>General</source>
       <translation>Genel</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
+      <source>Lock screen transitions</source>
+      <translation>Kilit ekranı geçişleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Animate when locking and unlocking</source>
+      <translation>Kilitlenirken ve kilit açılırken animasyon</translation>
+    </message>
+    <message>
+      <location line="+11"/>
       <source>Profile picture shape</source>
-      <translation type="unfinished"/>
+      <translation>Profil fotoğrafı şekli</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -8482,12 +9817,12 @@ Now go touch grass</source>
     <message>
       <location line="+19"/>
       <source>Rotate profile picture shape</source>
-      <translation type="unfinished"/>
+      <translation>Profil resim şekli döndür</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Continuously rotate the profile picture shape</source>
-      <translation type="unfinished"/>
+      <translation>Profil resim şekli sürekli döndür</translation>
     </message>
     <message>
       <location line="+11"/>
@@ -8510,7 +9845,7 @@ Now go touch grass</source>
       <translation>Kilidi açana dek bildirim önizlemelerini gizler</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+11"/>
       <source>Recolor logo</source>
       <translation>Logoyu yeniden renklendir</translation>
     </message>
@@ -8520,19 +9855,19 @@ Now go touch grass</source>
       <translation>Kilit ekranı görselini palete uyacak şekilde renklendirir</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>Session icons</source>
-      <translation type="unfinished"/>
+      <translation>Oturum simgeleri</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Sleep</source>
       <translation>Uyku</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show sleep action on the lock screen</source>
-      <translation type="unfinished"/>
+      <translation>Kilit ekranında uyku eylemini göster</translation>
     </message>
     <message>
       <location line="+11"/>
@@ -8542,27 +9877,27 @@ Now go touch grass</source>
     <message>
       <location line="+1"/>
       <source>Show hibernate action on the lock screen</source>
-      <translation type="unfinished"/>
+      <translation>Kilit ekranında hibernasyon eylemini göster</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Switch user</source>
-      <translation type="unfinished"/>
+      <translation>Kullanıcı değiştir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show switch user action on the lock screen</source>
-      <translation type="unfinished"/>
+      <translation>Kilit ekranında kullanıcı değiştir eylemini göster</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Log out</source>
-      <translation type="unfinished"/>
+      <translation>Çıkış yap</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show log out action on the lock screen</source>
-      <translation type="unfinished"/>
+      <translation>Kilit ekranında oturumu kapat eylemini göster</translation>
     </message>
     <message>
       <location line="+11"/>
@@ -8572,40 +9907,40 @@ Now go touch grass</source>
     <message>
       <location line="+1"/>
       <source>Show restart action on the lock screen</source>
-      <translation type="unfinished"/>
+      <translation>Kilit ekranında yeniden başlat eylemini göster</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+11"/>
       <source>Shut down</source>
-      <translation type="unfinished"/>
+      <translation>Kapat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show shut down action on the lock screen</source>
-      <translation type="unfinished"/>
+      <translation>Kilit ekranında kapanış eylemini göster</translation>
     </message>
   </context>
   <context>
     <name>LockScreenUi</name>
     <message>
-      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/LockScreenUi.qml" line="+109"/>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/LockScreenUi.qml" line="+146"/>
       <source>Good morning</source>
-      <translation type="unfinished"/>
+      <translation>Günaydın</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Good afternoon</source>
-      <translation type="unfinished"/>
+      <translation>Tünaydın</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Good evening</source>
-      <translation type="unfinished"/>
+      <translation>İyi akşamlar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Good night</source>
-      <translation type="unfinished"/>
+      <translation>İyi geceler</translation>
     </message>
   </context>
   <context>
@@ -8618,33 +9953,33 @@ Now go touch grass</source>
     <message>
       <location line="+22"/>
       <source>Caps Lock enabled</source>
-      <translation type="unfinished"/>
+      <translation>Caps Lock etkin</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Caps Lock disabled</source>
-      <translation type="unfinished"/>
+      <translation>Caps Lock devre dışı</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Num Lock enabled</source>
-      <translation type="unfinished"/>
+      <translation>Num Lock etkin</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Num Lock disabled</source>
-      <translation type="unfinished"/>
+      <translation>Num Lock devre dışı</translation>
     </message>
   </context>
   <context>
     <name>LyricList</name>
     <message>
-      <location filename="../modules/dashboard/media/LyricList.qml" line="+209"/>
+      <location filename="../modules/dashboard/media/LyricList.qml" line="+216"/>
       <source>Loading lyrics...</source>
       <translation>Şarkı sözleri yükleniyor...</translation>
     </message>
     <message>
-      <location line="+32"/>
+      <location line="+36"/>
       <source>No lyrics found</source>
       <translation>Şarkı sözü bulunamadı</translation>
     </message>
@@ -8749,17 +10084,21 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+1"/>
-      <location line="+6"/>
-      <source>A playful theme - the seed color&apos;s hue does not appear in the theme.</source>
-      <translation>Eğlenceli bir tema - tohum renginin tonu temada görünmez.</translation>
+      <source>A playful theme - the seed color shifts through unrelated hues.</source>
+      <translation>Eğlenceli bir tema - tohum renk, ilgili olmayan tonlar arasında değişir.</translation>
     </message>
     <message>
-      <location line="-1"/>
+      <location line="+5"/>
       <source>Rainbow</source>
       <translation>Gökkuşağı</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+1"/>
+      <source>A playful theme - a full spectrum, with the seed only as an accent.</source>
+      <translation>Eğlenceli bir tema - tam bir spektrum, tohum sadece bir vurgu olarak.</translation>
+    </message>
+    <message>
+      <location line="+5"/>
       <source>Neutral</source>
       <translation>Nötr</translation>
     </message>
@@ -8782,19 +10121,62 @@ Now go touch grass</source>
   <context>
     <name>Media</name>
     <message>
-      <location filename="../modules/bar/components/Media.qml" line="+22"/>
+      <location filename="../modules/bar/components/Media.qml" line="+28"/>
+      <location filename="../modules/bar/popouts/Media.qml" line="+36"/>
       <location filename="../modules/dashboard/Media.qml" line="+161"/>
       <source>Nothing playing</source>
       <translation>Hiçbir şey çalmıyor</translation>
     </message>
     <message>
-      <location filename="../modules/bar/popouts/Media.qml" line="+69"/>
-      <location filename="../modules/dashboard/dash/Media.qml" line="+108"/>
+      <location line="+2"/>
+      <location filename="../modules/bar/popouts/Media.qml" line="+3"/>
+      <location line="+108"/>
+      <location filename="../modules/dashboard/dash/Media.qml" line="+111"/>
       <source>No media</source>
       <translation>Ortam yok</translation>
     </message>
     <message>
-      <location filename="../modules/dashboard/dash/Media.qml" line="+0"/>
+      <location line="+184"/>
+      <location filename="../modules/bar/popouts/Media.qml" line="+201"/>
+      <source>Previous</source>
+      <translation>Önceki</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <location filename="../modules/bar/popouts/Media.qml" line="+12"/>
+      <source>Pause</source>
+      <translation>Duraklat</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <location filename="../modules/bar/popouts/Media.qml" line="+0"/>
+      <source>Play</source>
+      <translation>Çal</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <location filename="../modules/bar/popouts/Media.qml" line="+11"/>
+      <source>Next</source>
+      <translation>Sonraki</translation>
+    </message>
+    <message>
+      <location filename="../modules/bar/popouts/Media.qml" line="-331"/>
+      <location filename="../modules/dashboard/dash/Media.qml" line="+28"/>
+      <source>Unknown artist</source>
+      <translation>Bilinmeyen sanatçı</translation>
+    </message>
+    <message>
+      <location line="+294"/>
+      <source>Shuffle</source>
+      <translation>Karıştır</translation>
+    </message>
+    <message>
+      <location line="+49"/>
+      <source>Repeat</source>
+      <translation>Tekrarla</translation>
+    </message>
+    <message>
+      <location filename="../modules/dashboard/dash/Media.qml" line="-28"/>
       <source>Unknown title</source>
       <translation>Bilinmeyen başlık</translation>
     </message>
@@ -8802,11 +10184,6 @@ Now go touch grass</source>
       <location line="+14"/>
       <source>Unknown album</source>
       <translation>Bilinmeyen albüm</translation>
-    </message>
-    <message>
-      <location line="+14"/>
-      <source>Unknown artist</source>
-      <translation>Bilinmeyen sanatçı</translation>
     </message>
     <message>
       <location filename="../modules/dashboard/Media.qml" line="+5"/>
@@ -8817,14 +10194,14 @@ Now go touch grass</source>
   <context>
     <name>MediaCard</name>
     <message>
-      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/MediaCard.qml" line="+72"/>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/MediaCard.qml" line="+76"/>
       <source>Nothing playing</source>
-      <translation type="unfinished"/>
+      <translation>Hiçbir şey çalmıyor</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Try playing some music!</source>
-      <translation type="unfinished"/>
+      <translation>Biraz müzik çalmayı deneyin!</translation>
     </message>
   </context>
   <context>
@@ -8832,18 +10209,18 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/background/desktopicons/widgets/MediaWidget.qml" line="+38"/>
       <source>Nothing playing</source>
-      <translation type="unfinished"/>
+      <translation>Hiçbir şey çalmıyor</translation>
     </message>
     <message>
       <location line="+85"/>
       <source>Unknown title</source>
-      <translation type="unfinished"/>
+      <translation>Bilinmeyen başlık</translation>
     </message>
   </context>
   <context>
     <name>MemoryCard</name>
     <message>
-      <location filename="../modules/dashboard/performance/MemoryCard.qml" line="+44"/>
+      <location filename="../modules/dashboard/performance/MemoryCard.qml" line="+47"/>
       <source>Memory</source>
       <translation>Bellek</translation>
     </message>
@@ -8852,19 +10229,45 @@ Now go touch grass</source>
       <source>Used</source>
       <translation>Kullanılan</translation>
     </message>
+    <message>
+      <location line="+28"/>
+      <source>Swap %1</source>
+      <translation>%1 takası</translation>
+    </message>
+  </context>
+  <context>
+    <name>Menu</name>
+    <message>
+      <location filename="../components/controls/Menu.qml" line="+147"/>
+      <source>(Recommended)</source>
+      <translation>(Önerilen)</translation>
+    </message>
+  </context>
+  <context>
+    <name>MultiTabRow</name>
+    <message>
+      <location filename="../modules/nexus/common/MultiTabRow.qml" line="+22"/>
+      <source>Reset all settings</source>
+      <translation>Tüm ayarları sıfırla</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Reset %1 settings</source>
+      <translation>%1 ayarlarını sıfırla</translation>
+    </message>
   </context>
   <context>
     <name>NavPane</name>
     <message>
-      <location filename="../modules/nexus/NavPane.qml" line="+106"/>
+      <location filename="../modules/nexus/NavPane.qml" line="+105"/>
       <source>Press / to Search</source>
-      <translation type="unfinished"/>
+      <translation>Aramak için / tuşuna basın</translation>
     </message>
   </context>
   <context>
     <name>Network</name>
     <message>
-      <location filename="../modules/bar/popouts/Network.qml" line="+32"/>
+      <location filename="../modules/bar/popouts/Network.qml" line="+38"/>
       <source>IP address</source>
       <translation>IP adresi</translation>
     </message>
@@ -8881,7 +10284,7 @@ Now go touch grass</source>
     <message>
       <location line="+1"/>
       <source>DNS</source>
-      <translation type="unfinished"/>
+      <translation>DNS</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -8889,59 +10292,44 @@ Now go touch grass</source>
       <translation>MAC adresi</translation>
     </message>
     <message>
-      <location line="+22"/>
+      <location line="+64"/>
       <source>Network</source>
       <translation>Ağ</translation>
     </message>
     <message>
-      <location line="+37"/>
-      <source>Wireless</source>
-      <translation>Kablosuz</translation>
-    </message>
-    <message>
       <location line="+9"/>
-      <source>%1 networks available</source>
-      <translation>%1 ağ kullanılabilir</translation>
+      <source>%1 networks</source>
+      <translation>%1 ağları</translation>
     </message>
     <message>
-      <location line="+143"/>
+      <location line="+7"/>
+      <source>%1 devices</source>
+      <translation>%1 cihazları</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Show VPN profiles</source>
+      <translation>VPN profillerini göster</translation>
+    </message>
+    <message>
+      <location line="+24"/>
       <source>Rescan networks</source>
       <translation>Ağları yeniden tara</translation>
     </message>
     <message>
-      <location line="+26"/>
-      <source>VPN</source>
-      <translation type="unfinished"/>
+      <location line="+301"/>
+      <source>Disconnect</source>
+      <translation>Bağlantıyı kes</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>%1 profiles available</source>
-      <translation>%1 profil kullanılabilir</translation>
+      <location line="+0"/>
+      <source>Connect</source>
+      <translation>Bağlan</translation>
     </message>
     <message>
-      <location line="+130"/>
-      <source>No VPN profiles found</source>
-      <translation>VPN profili bulunamadı</translation>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Ethernet</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+9"/>
-      <source>%1 devices available</source>
-      <translation>%1 aygıt kullanılabilir</translation>
-    </message>
-    <message>
-      <location line="+48"/>
+      <location line="+226"/>
       <source>Unknown</source>
       <translation>Bilinmiyor</translation>
-    </message>
-    <message>
-      <location line="+46"/>
-      <source>Connection details</source>
-      <translation>Bağlantı ayrıntıları</translation>
     </message>
   </context>
   <context>
@@ -8952,7 +10340,7 @@ Now go touch grass</source>
       <translation>Ağ</translation>
     </message>
     <message>
-      <location line="+54"/>
+      <location line="+102"/>
       <source>Collecting data...</source>
       <translation>Veriler toplanıyor...</translation>
     </message>
@@ -8995,31 +10383,31 @@ Now go touch grass</source>
       <translation>Bağlantıyı kes</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Connection</source>
       <translation>Bağlantı</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+5"/>
       <source>Signal</source>
       <translation>Sinyal</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>%1%</source>
-      <translation type="unfinished"/>
+      <translation>%1%</translation>
     </message>
     <message>
       <location line="+0"/>
       <location line="+14"/>
       <location line="+7"/>
       <location line="+7"/>
-      <location line="+8"/>
-      <source>—</source>
-      <translation type="unfinished"/>
+      <location line="+7"/>
+      <source>Unavailable</source>
+      <translation>Kullanılamıyor</translation>
     </message>
     <message>
-      <location line="-30"/>
+      <location line="-29"/>
       <source>Security</source>
       <translation>Güvenlik</translation>
     </message>
@@ -9036,7 +10424,7 @@ Now go touch grass</source>
     <message>
       <location line="+1"/>
       <source>%1 MHz</source>
-      <translation type="unfinished"/>
+      <translation>%1 MHz</translation>
     </message>
     <message>
       <location line="+6"/>
@@ -9049,17 +10437,17 @@ Now go touch grass</source>
       <translation>Ağ geçidi</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>MAC address</source>
       <translation>MAC adresi</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Behaviour</source>
+      <source>Behavior</source>
       <translation>Davranış</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+5"/>
       <source>Connect automatically</source>
       <translation>Otomatik bağlan</translation>
     </message>
@@ -9100,39 +10488,39 @@ Now go touch grass</source>
   <context>
     <name>NetworkPage</name>
     <message>
-      <location filename="../modules/nexus/pages/NetworkPage.qml" line="+15"/>
+      <location filename="../modules/nexus/pages/NetworkPage.qml" line="+16"/>
       <source>Network</source>
       <translation>Ağ</translation>
     </message>
     <message>
-      <location line="+49"/>
+      <location line="+48"/>
       <source>Sign-in required</source>
-      <translation type="unfinished"/>
+      <translation>Giriş yapılması gerekiyor</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+6"/>
       <source>Looking for the sign-in page...</source>
-      <translation type="unfinished"/>
+      <translation>Giriş sayfası aranıyor...</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Open sign-in page</source>
-      <translation type="unfinished"/>
+      <translation>Giriş sayfasını aç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>This network asks you to sign in before it lets traffic through</source>
-      <translation type="unfinished"/>
+      <translation>Bu ağ, trafiğin geçmesine izin vermeden önce giriş yapmanızı ister</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Wi-Fi</source>
-      <translation type="unfinished"/>
+      <translation>Kablosuz ağ</translation>
     </message>
     <message>
       <location line="+25"/>
-      <source>Show all networks (%1)</source>
-      <translation>Tüm ağları göster (%1)</translation>
+      <source>Show all networks</source>
+      <translation>Tüm ağları göster</translation>
     </message>
     <message>
       <location line="+13"/>
@@ -9145,33 +10533,33 @@ Now go touch grass</source>
       <translation>Ağ ekle</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Hotspot</source>
-      <translation type="unfinished"/>
+      <translation>Hotspot</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+7"/>
       <source>VPN connections</source>
       <translation>VPN bağlantıları</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>No VPN profiles found</source>
       <translation>VPN profili bulunamadı</translation>
     </message>
     <message>
       <location line="+80"/>
-      <location line="+146"/>
+      <location line="+145"/>
       <source>Connected</source>
       <translation>Bağlı</translation>
     </message>
     <message>
-      <location line="-146"/>
+      <location line="-145"/>
       <source>Available</source>
       <translation>Kullanılabilir</translation>
     </message>
     <message>
-      <location line="+44"/>
+      <location line="+43"/>
       <source>VPN providers</source>
       <translation>VPN sağlayıcıları</translation>
     </message>
@@ -9207,8 +10595,8 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+2"/>
-      <source>An error occurred</source>
-      <translation>Bir hata oluştu</translation>
+      <source>Could not connect. Check the VPN settings and try again.</source>
+      <translation>Bağlanılamadı. VPN ayarlarını kontrol edin ve tekrar deneyin.</translation>
     </message>
     <message>
       <location line="+2"/>
@@ -9228,28 +10616,91 @@ Now go touch grass</source>
     <message>
       <location line="+20"/>
       <source>%1 ms</source>
-      <translation type="unfinished"/>
+      <translation>%1 ms</translation>
     </message>
     <message>
-      <location line="+28"/>
+      <location line="+27"/>
       <source>Add provider</source>
       <translation>Sağlayıcı ekle</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+9"/>
       <source>Advanced</source>
-      <translation type="unfinished"/>
+      <translation>Gelişmiş</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+3"/>
+      <source>Wi-Fi rescan</source>
+      <translation>Wi‑Fi yeniden tarama</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How often available networks are rescanned (seconds)</source>
+      <translation>Kullanılabilir ağların ne sıklıkta yeniden tarandığını belirtin (saniye)</translation>
+    </message>
+    <message>
+      <location line="+11"/>
       <source>Proxy</source>
-      <translation type="unfinished"/>
+      <translation>Proxy</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Install plasma-desktop to set the system proxy</source>
+      <translation>Sistem proxy&apos;sini ayarlamak için plasma-desktop kurun</translation>
+    </message>
+  </context>
+  <context>
+    <name>NewFileTemplates</name>
+    <message>
+      <location filename="../services/NewFileTemplates.qml" line="+21"/>
+      <source>Folder…</source>
+      <translation>Klasör…</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>New Folder</source>
+      <translation>Yeni Klasör</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Text File…</source>
+      <translation>Metin Dosyası…</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Text File</source>
+      <translation>Metin Dosyası</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Empty File…</source>
+      <translation>Boş Dosya…</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Empty File</source>
+      <translation>Boş Dosya</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>HTML File…</source>
+      <translation>HTML Dosyası…</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>HTML File</source>
+      <translation>HTML Dosyası</translation>
+    </message>
+    <message>
+      <location line="+52"/>
+      <source>New Document</source>
+      <translation>Yeni Belge</translation>
     </message>
   </context>
   <context>
     <name>News</name>
     <message>
-      <location filename="../modules/sidebar/News.qml" line="+90"/>
+      <location filename="../modules/sidebar/News.qml" line="+91"/>
       <source>Failed to fetch news (Status: %1)</source>
       <translation>Haberler alınamadı (Durum: %1)</translation>
     </message>
@@ -9267,6 +10718,14 @@ Now go touch grass</source>
       <location line="+26"/>
       <source>Fetching latest news...</source>
       <translation>Son haberler alınıyor...</translation>
+    </message>
+  </context>
+  <context>
+    <name>NexusDialog</name>
+    <message>
+      <location filename="../modules/nexus/common/NexusDialog.qml" line="+22"/>
+      <source>Cancel</source>
+      <translation>İptal</translation>
     </message>
   </context>
   <context>
@@ -9305,7 +10764,7 @@ Now go touch grass</source>
   <context>
     <name>Nmcli</name>
     <message>
-      <location filename="../services/Nmcli.qml" line="+212"/>
+      <location filename="../services/Nmcli.qml" line="+226"/>
       <source>Open</source>
       <translation>Açık</translation>
     </message>
@@ -9325,269 +10784,130 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/background/desktopicons/widgets/NoteWidget.qml" line="+47"/>
       <source>Write something…</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>Notes</name>
-    <message>
-      <location filename="../modules/bar/popouts/Notes.qml" line="+37"/>
-      <location line="+228"/>
-      <source>Untitled</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="-111"/>
-      <source>Notes</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+161"/>
-      <source>No additional text</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+37"/>
-      <source>No notes yet. Tap + to add one.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+72"/>
-      <source>Title</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+47"/>
-      <source>Start writing...</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+115"/>
-      <source>List item</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Add item</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+22"/>
-      <source>Pause</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Play</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Stop</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Record</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+13"/>
-      <location line="+51"/>
-      <source>Upload</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="-42"/>
-      <source>No audio yet</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+51"/>
-      <source>Paste image URL…</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+20"/>
-      <source>No image yet</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+9"/>
-      <source>Add a caption…</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+9"/>
-      <source>Select audio file</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Audio files</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Select image</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Image files</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+17"/>
-      <source>Edited %1</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+28"/>
-      <source>Select a note</source>
-      <translation type="unfinished"/>
+      <translation>Bir şey yaz…</translation>
     </message>
   </context>
   <context>
     <name>NotesTab</name>
     <message>
-      <location filename="../modules/dashboard/NotesTab.qml" line="+32"/>
-      <location line="+248"/>
+      <location filename="../modules/dashboard/NotesTab.qml" line="+380"/>
+      <location line="+371"/>
       <source>Untitled</source>
-      <translation type="unfinished"/>
+      <translation>Başlıksız</translation>
     </message>
     <message>
-      <location line="-117"/>
+      <location line="-204"/>
       <source>Notes</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+167"/>
-      <source>No additional text</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+37"/>
-      <source>No notes yet. Tap + to add one.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+74"/>
-      <source>Title</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+49"/>
-      <source>Start writing...</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+94"/>
-      <source>List item</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Add item</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+26"/>
-      <source>Pause</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Play</source>
-      <translation type="unfinished"/>
+      <translation>Notlar</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Stop</source>
-      <translation type="unfinished"/>
+      <source>%1 of %2</source>
+      <translation>%1 / %2</translation>
     </message>
     <message>
       <location line="+0"/>
-      <source>Record</source>
-      <translation type="unfinished"/>
+      <source>1 note</source>
+      <translation>1 not</translation>
     </message>
     <message>
-      <location line="+13"/>
-      <location line="+68"/>
-      <source>Upload</source>
-      <translation type="unfinished"/>
+      <location line="+0"/>
+      <source>%1 notes</source>
+      <translation>%1 notlar</translation>
     </message>
     <message>
-      <location line="-59"/>
-      <source>No audio yet</source>
-      <translation type="unfinished"/>
+      <location line="+57"/>
+      <source>Search notes</source>
+      <translation>Notları ara</translation>
     </message>
     <message>
-      <location line="+68"/>
-      <source>Paste image URL…</source>
-      <translation type="unfinished"/>
+      <location line="+217"/>
+      <location line="+2"/>
+      <source>No additional text</source>
+      <translation>Ekstra metin yok</translation>
     </message>
     <message>
-      <location line="+20"/>
-      <source>No image yet</source>
-      <translation type="unfinished"/>
+      <location line="+36"/>
+      <source>No notes yet. Tap + to add one.</source>
+      <translation>Henüz not yok. Bir tane eklemek için + tuşuna dokunun.</translation>
     </message>
     <message>
-      <location line="+9"/>
-      <source>Add a caption…</source>
-      <translation type="unfinished"/>
+      <location line="+12"/>
+      <source>Nothing matches “%1”</source>
+      <translation>“%1” ile eşleşen hiçbir şey yok</translation>
     </message>
     <message>
-      <location line="+10"/>
-      <source>Select audio file</source>
-      <translation type="unfinished"/>
+      <location line="+28"/>
+      <source>New note</source>
+      <translation>Yeni not</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Audio files</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Select image</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Image files</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+17"/>
+      <location line="+131"/>
       <source>Edited %1</source>
-      <translation type="unfinished"/>
+      <translation>Düzenlendi %1</translation>
     </message>
     <message>
-      <location line="+46"/>
+      <location line="+118"/>
+      <source>Title</source>
+      <translation>Başlık</translation>
+    </message>
+    <message>
+      <location line="+135"/>
+      <source>Start writing...</source>
+      <translation>Yazmaya başla...</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>1 word</source>
+      <translation>1 kelime</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1 words</source>
+      <translation>%1 kelime</translation>
+    </message>
+    <message>
+      <location line="+76"/>
       <source>Select a note or create one</source>
-      <translation type="unfinished"/>
+      <translation>Bir not seçin veya bir tane oluşturun</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Your notes are saved as markdown files</source>
+      <translation>Notlarınız markdown dosyaları olarak kaydedilir</translation>
+    </message>
+    <message>
+      <location line="+54"/>
+      <source>Note deleted</source>
+      <translation>Not silindi</translation>
+    </message>
+    <message>
+      <location line="+19"/>
+      <source>Undo</source>
+      <translation>Geri al</translation>
     </message>
   </context>
   <context>
     <name>Notif</name>
     <message>
-      <location filename="../modules/sidebar/Notif.qml" line="+164"/>
-      <source>No body here! :/</source>
-      <translation>Burada içerik yok! :/</translation>
+      <location filename="../modules/sidebar/Notif.qml" line="+165"/>
+      <source>No message text</source>
+      <translation>Mesaj metni yok</translation>
     </message>
   </context>
   <context>
     <name>NotifData</name>
     <message>
-      <location filename="../services/NotifData.qml" line="+19"/>
-      <location line="+200"/>
+      <location filename="../services/NotifData.qml" line="+21"/>
+      <location line="+3"/>
+      <location line="+205"/>
       <source>now</source>
       <translation>şimdi</translation>
     </message>
     <message>
       <location line="-164"/>
       <source>Reply…</source>
-      <translation type="unfinished"/>
+      <translation>Cevap ver…</translation>
     </message>
   </context>
   <context>
@@ -9605,70 +10925,113 @@ Now go touch grass</source>
       <translation>Bildirimler</translation>
     </message>
     <message>
-      <location line="+25"/>
       <location line="+18"/>
-      <source>Search notifications</source>
-      <translation type="unfinished"/>
+      <source>Clear all</source>
+      <translation>Tümünü temizle</translation>
     </message>
     <message>
-      <location line="+113"/>
+      <location line="+30"/>
+      <location line="+18"/>
+      <source>Search notifications</source>
+      <translation>Bildirimleri ara</translation>
+    </message>
+    <message>
+      <location line="+112"/>
       <source>Caelestia Mode</source>
       <translation>Caelestia Kipi</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Spinning kurukuru activated</source>
-      <translation type="unfinished"/>
+      <translation>Dönen dönen devre aktif</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Classic dinosaur character</source>
-      <translation type="unfinished"/>
+      <translation>Klasik dinozor karakteri</translation>
     </message>
     <message>
       <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/NotifDock.qml" line="-80"/>
       <location line="+4"/>
       <location line="+5"/>
       <source>now</source>
-      <translation type="unfinished"/>
+      <translation>şimdi</translation>
     </message>
     <message>
       <location line="-4"/>
       <source>m</source>
-      <translation type="unfinished"/>
+      <translation>m</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>h</source>
-      <translation type="unfinished"/>
+      <translation>h</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>d</source>
-      <translation type="unfinished"/>
+      <translation>d</translation>
     </message>
     <message>
       <location line="+70"/>
       <source>Unlock for Notifications</source>
-      <translation type="unfinished"/>
+      <translation>Bildirimler için kilidi aç</translation>
     </message>
     <message>
       <location line="+2"/>
       <source> notification</source>
-      <translation type="unfinished"/>
+      <translation>bildirim</translation>
     </message>
     <message>
       <location line="+0"/>
       <source> notifications</source>
-      <translation type="unfinished"/>
+      <translation>bildirimler</translation>
+    </message>
+  </context>
+  <context>
+    <name>NotifGroup</name>
+    <message>
+      <location filename="../modules/sidebar/NotifGroup.qml" line="+256"/>
+      <source>Dismiss notifications from %1</source>
+      <translation>%1’den gelen bildirimleri kaldır</translation>
     </message>
   </context>
   <context>
     <name>Notification</name>
     <message>
-      <location filename="../modules/notifications/Notification.qml" line="+498"/>
+      <location filename="../modules/notifications/Notification.qml" line="+49"/>
+      <source>Notifications off</source>
+      <translation>Bildirimler kapalı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1 will stay quiet until you turn it back on</source>
+      <translation>%1, tekrar açana kadar sessiz kalacak</translation>
+    </message>
+    <message>
+      <location line="+340"/>
       <source>Turn off notifications from %1</source>
-      <translation type="unfinished"/>
+      <translation>%1’den gelen bildirimleri kapat</translation>
+    </message>
+    <message>
+      <location line="+19"/>
+      <source>Copy the notification text</source>
+      <translation>Bildirim metnini kopyala</translation>
+    </message>
+    <message>
+      <location line="+28"/>
+      <source>Dismiss notification</source>
+      <translation>Bildirimi kaldır</translation>
+    </message>
+    <message>
+      <location line="+46"/>
+      <source>Show less</source>
+      <translation>Daha az göster</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Show more</source>
+      <translation>Daha fazla göster</translation>
     </message>
   </context>
   <context>
@@ -9686,12 +11049,12 @@ Now go touch grass</source>
     <message>
       <location line="+7"/>
       <source>All screens</source>
-      <translation type="unfinished"/>
+      <translation>Tüm ekranlar</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Focused screen</source>
-      <translation type="unfinished"/>
+      <translation>Odaklanmış ekran</translation>
     </message>
     <message>
       <location line="+7"/>
@@ -9730,18 +11093,18 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+6"/>
-      <source>Notifications</source>
-      <translation>Bildirimler</translation>
+      <source>Notification Behavior</source>
+      <translation>Bildirim Davranışı</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Display</source>
       <translation>Görünüm</translation>
     </message>
     <message>
-      <location line="+5"/>
-      <source>Show in fullscreen</source>
-      <translation>Tam ekranda göster</translation>
+      <location line="+3"/>
+      <source>Show popups in fullscreen</source>
+      <translation>Tam ekran pop-up&apos;ları göster</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -9751,17 +11114,17 @@ Now go touch grass</source>
     <message>
       <location line="+7"/>
       <source>Display on screen</source>
-      <translation type="unfinished"/>
+      <translation>Ekranda göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Which screens show notification popups</source>
-      <translation type="unfinished"/>
+      <translation>Bildirim pop-up&apos;larının gösterileceği ekranlar</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Position</source>
-      <translation>Konum</translation>
+      <source>Popup corner</source>
+      <translation>Pop-up köşesi</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -9769,7 +11132,12 @@ Now go touch grass</source>
       <translation>Bildirim açılır pencerelerinin nerede görüneceği</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
+      <source>Behavior</source>
+      <translation>Davranış</translation>
+    </message>
+    <message>
+      <location line="+3"/>
       <source>Expire automatically</source>
       <translation>Otomatik olarak kapansın</translation>
     </message>
@@ -9780,8 +11148,8 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+7"/>
-      <source>Open expanded</source>
-      <translation>Genişletilmiş aç</translation>
+      <source>Open notifications expanded</source>
+      <translation>Bildirimleri genişletilmiş olarak aç</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -9791,12 +11159,12 @@ Now go touch grass</source>
     <message>
       <location line="+7"/>
       <source>Do not disturb while sharing</source>
-      <translation type="unfinished"/>
+      <translation>Paylaşırken rahatsız etmeyin</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Mute notifications while the screen is being shared or recorded</source>
-      <translation type="unfinished"/>
+      <translation>Ekran paylaşıldığında veya kaydedildiğinde bildirimleri sessize al</translation>
     </message>
     <message>
       <location line="+10"/>
@@ -9829,7 +11197,7 @@ Now go touch grass</source>
       <translation>Yalnızca en yeni açılır bildirimler gösterilir; geri kalanı kenar çubuğunda kalır</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Max stored notifications</source>
       <translation>En fazla saklanan bildirim</translation>
     </message>
@@ -9839,19 +11207,19 @@ Now go touch grass</source>
       <translation>Sınıra ulaşıldığında eski bildirimler silinir</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>Interaction</source>
       <translation>Etkileşim</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Click to activate</source>
       <translation>Tıklayınca etkinleştir</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Activate the notification action on click</source>
-      <translation>Tıklandığında bildirim eylemini çalıştırır</translation>
+      <source>Run the notification action or open its app on click</source>
+      <translation>Tıklamada bildirim eylemini çalıştır veya uygulamasını aç</translation>
     </message>
     <message>
       <location line="+7"/>
@@ -9874,7 +11242,7 @@ Now go touch grass</source>
       <translation>Bildirimin tam ekran uygulamanın üzerinde kalacağı milisaniye</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Clear threshold</source>
       <translation>Temizleme eşiği</translation>
     </message>
@@ -9884,62 +11252,62 @@ Now go touch grass</source>
       <translation>Bildirim kapatılmadan önce kaydırılacak uzaklık</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Related settings</source>
-      <translation type="unfinished"/>
+      <translation>İlgili ayarlar</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+7"/>
       <source>Muted notification apps</source>
-      <translation type="unfinished"/>
+      <translation>Sessize alınan bildirim uygulamaları</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Manage applications with disabled notifications or sounds</source>
-      <translation type="unfinished"/>
+      <translation>Bildirimleri veya sesleri devre dışı bırakılmış uygulamaları yönet</translation>
     </message>
   </context>
   <context>
     <name>NotificationSilencingPage</name>
     <message>
       <location filename="../modules/nexus/pages/audio/NotificationSilencingPage.qml" line="+14"/>
-      <source>Muted apps</source>
-      <translation>Sessize alınan uygulamalar</translation>
+      <source>Muted Apps</source>
+      <translation>Sessize alınmış Uygulamalar</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Notifications turned off</source>
-      <translation type="unfinished"/>
+      <translation>Bildirimler kapalı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Nothing arrives from these applications: no banner, no sound, and nothing added to the notification list.</source>
-      <translation type="unfinished"/>
+      <translation>Bu uygulamalardan hiçbir şey gelmiyor: banner yok, ses yok ve bildirim listesine eklenmiyor.</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Turn its notifications off completely</source>
-      <translation type="unfinished"/>
+      <translation>Bildirimlerini tamamen kapat</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Notifications without sound</source>
-      <translation type="unfinished"/>
+      <translation>Sesli olmayan bildirimler</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>These applications still show their notifications. Only the sound is skipped.</source>
-      <translation type="unfinished"/>
+      <translation>Bu uygulamalar hâlâ bildirimlerini gösteriyor. Sadece ses atlanıyor.</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Keep its notifications, drop the sound</source>
-      <translation type="unfinished"/>
+      <translation>Bildirimlerini sakla, sesi kaldır</translation>
     </message>
     <message>
-      <location line="+68"/>
+      <location line="+43"/>
       <source>Add an application</source>
-      <translation type="unfinished"/>
+      <translation>Uygulama ekle</translation>
     </message>
   </context>
   <context>
@@ -9973,7 +11341,7 @@ Now go touch grass</source>
   <context>
     <name>NotificationsIndicator</name>
     <message>
-      <location filename="../modules/bar/components/NotificationsIndicator.qml" line="+38"/>
+      <location filename="../modules/bar/components/NotificationsIndicator.qml" line="+39"/>
       <source>Notifications and sidebar toggle</source>
       <translation>Bildirimler ve kenar çubuğu anahtarı</translation>
     </message>
@@ -9986,25 +11354,29 @@ Now go touch grass</source>
   <context>
     <name>NotificationsPage</name>
     <message>
-      <location filename="../modules/nexus/pages/services/NotificationsPage.qml" line="+9"/>
-      <location line="+16"/>
+      <location filename="../modules/nexus/pages/services/NotificationsPage.qml" line="+10"/>
       <source>Notifications</source>
       <translation>Bildirimler</translation>
     </message>
     <message>
-      <location line="-6"/>
+      <location line="+9"/>
       <source>Delivery</source>
       <translation>Teslim</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+4"/>
+      <source>Notification Behavior</source>
+      <translation>Bildirim Davranışı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
       <source>Position, timeout, and display behavior</source>
       <translation>Konum, zaman aşımı ve görüntüleme davranışı</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <source>Toasts</source>
-      <translation>Bildirim balonları</translation>
+      <location line="+6"/>
+      <source>System toasts</source>
+      <translation>Sistem bildirimleri</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -10012,14 +11384,14 @@ Now go touch grass</source>
       <translation>Tam ekran davranışı, görünüm ve ses</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+6"/>
       <source>Automation</source>
       <translation>Otomasyon</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Toast events</source>
-      <translation>Bildirim balonu olayları</translation>
+      <location line="+4"/>
+      <source>System toast events</source>
+      <translation>Sistem bildirim olayları</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -10027,19 +11399,19 @@ Now go touch grass</source>
       <translation>Hangi sistem değişikliklerinin balon göstereceğini seçin</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <source>Focus sessions</source>
-      <translation type="unfinished"/>
+      <location line="+6"/>
+      <source>Focus Sessions</source>
+      <translation>Odak Oturumları</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Running until %1</source>
-      <translation type="unfinished"/>
+      <translation>%1&apos;e kadar çalışıyor</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Do Not Disturb on a schedule</source>
-      <translation type="unfinished"/>
+      <translation>Planlı olarak Rahatsız Etmeyin</translation>
     </message>
   </context>
   <context>
@@ -10047,7 +11419,7 @@ Now go touch grass</source>
     <message>
       <location filename="../services/Notifs.qml" line="+111"/>
       <source>Caelestia</source>
-      <translation type="unfinished"/>
+      <translation>Caelestia</translation>
     </message>
     <message>
       <location line="+132"/>
@@ -10070,15 +11442,20 @@ Now go touch grass</source>
       <translation>Açılır bildirimler artık etkin</translation>
     </message>
     <message>
-      <location line="+109"/>
+      <location line="+118"/>
       <source>Clear all notifications</source>
-      <translation type="unfinished"/>
+      <translation>Tüm bildirimleri temizle</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Toggle do not disturb</source>
+      <translation>Rahatsız Etmeyin&apos;i aç/kapat</translation>
     </message>
   </context>
   <context>
     <name>OptionsToolbar</name>
     <message>
-      <location filename="../modules/screenshot/regionSelector/OptionsToolbar.qml" line="+40"/>
+      <location filename="../modules/screenshot/regionSelector/OptionsToolbar.qml" line="+41"/>
       <source>Window Selector</source>
       <translation>Pencere Seçici</translation>
     </message>
@@ -10090,7 +11467,7 @@ Now go touch grass</source>
     <message>
       <location line="+1"/>
       <source>Google Lens</source>
-      <translation type="unfinished"/>
+      <translation>Google Lens</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -10103,210 +11480,241 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/osd/OsdFunctions.qml" line="+36"/>
       <source>Volume</source>
-      <translation type="unfinished"/>
+      <translation>Ses düzeyi</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofon</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Brightness</source>
-      <translation type="unfinished"/>
+      <translation>Parlaklık</translation>
     </message>
   </context>
   <context>
     <name>OsdPanel</name>
     <message>
       <location filename="../modules/nexus/pages/panels/OsdPanel.qml" line="+19"/>
-      <source>Default (Edge Drawer)</source>
-      <translation type="unfinished"/>
+      <location line="+33"/>
+      <source>Default</source>
+      <translation>Varsayılan</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="-28"/>
       <source>Pill / Dynamic Island</source>
-      <translation type="unfinished"/>
+      <translation>Pill / Dinamik Ada</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Compact Slider</source>
-      <translation type="unfinished"/>
+      <translation>Küçük Kaydırıcı</translation>
     </message>
     <message>
       <location line="+5"/>
-      <source>Radial Dial HUD</source>
-      <translation type="unfinished"/>
+      <source>Radial dial</source>
+      <translation>Radial dial</translation>
     </message>
     <message>
       <location line="+5"/>
-      <source>Modern Elevated Card</source>
-      <translation type="unfinished"/>
+      <source>Elevated Card</source>
+      <translation>Yükseltilmiş Kart</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Minimal Bar</source>
-      <translation type="unfinished"/>
+      <translation>Minimal Çubuk</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Fast</source>
+      <translation>Hızlı</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Instant</source>
+      <translation>Anında</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Bottom Center</source>
-      <translation type="unfinished"/>
+      <translation>Alt Orta</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Top Center</source>
-      <translation type="unfinished"/>
+      <translation>Üst Orta</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Center</source>
-      <translation type="unfinished"/>
+      <translation>Orta</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Right Side</source>
-      <translation type="unfinished"/>
+      <translation>Sağ Taraf</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Left Side</source>
-      <translation type="unfinished"/>
+      <translation>Sol Taraf</translation>
     </message>
     <message>
       <location line="+4"/>
-      <source>On-screen display (OSD)</source>
-      <translation type="unfinished"/>
+      <source>OSD</source>
+      <translation>OSD</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Design &amp; Style</source>
-      <translation type="unfinished"/>
+      <translation>Tasarım &amp; Stil</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Design</source>
-      <translation type="unfinished"/>
+      <translation>Tasarım</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Visual style for hardware buttons (volume, brightness)</source>
-      <translation type="unfinished"/>
+      <translation>Donanım düğmeleri için görsel stil (ses, parlaklık)</translation>
     </message>
     <message>
       <location line="+25"/>
       <source>Test OSD on screen</source>
-      <translation type="unfinished"/>
+      <translation>Ekranda OSD&apos;yi test et</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Trigger a live test of the current OSD design</source>
-      <translation type="unfinished"/>
+      <translation>Mevcut OSD tasarımının canlı testini tetikle</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <source>Position</source>
-      <translation type="unfinished"/>
+      <location line="+6"/>
+      <source>Screen placement</source>
+      <translation>Ekran yerleşimi</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Screen placement for the floating indicator</source>
-      <translation type="unfinished"/>
+      <source>Where the floating indicator appears</source>
+      <translation>Yüzen göstergenin nerede görüneceği</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+15"/>
       <source>Monitors</source>
-      <translation type="unfinished"/>
+      <translation>Monitörler</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Enabled</source>
-      <translation type="unfinished"/>
+      <translation>Etkin</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Enable on-screen display popups</source>
-      <translation type="unfinished"/>
+      <translation>Ekran görüntüsü açılır pencerelerini etkinleştir</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Volume</source>
-      <translation type="unfinished"/>
+      <translation>Ses düzeyi</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show indicator on speaker volume changes</source>
-      <translation type="unfinished"/>
+      <translation>Hoparlör ses seviyesi değişikliklerinde göstergeyi göster</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofon</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show indicator on microphone volume changes</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofon ses seviyesi değişikliklerinde göstergeyi göster</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Brightness</source>
-      <translation type="unfinished"/>
+      <translation>Parlaklık</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show indicator on display brightness changes</source>
-      <translation type="unfinished"/>
+      <translation>Ekran parlaklığı değişikliklerinde göstergeyi göster</translation>
     </message>
     <message>
-      <location line="+8"/>
-      <source>Show in fullscreen</source>
-      <translation type="unfinished"/>
+      <location line="+7"/>
+      <source>Show over fullscreen apps</source>
+      <translation>Tam ekran uygulamalar üzerinde göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Display indicator over fullscreen applications</source>
-      <translation type="unfinished"/>
+      <translation>Tam ekran uygulamalar üzerinde gösterge göster</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Timing</source>
-      <translation type="unfinished"/>
+      <translation>Zamanlama</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
       <source>Hide delay</source>
-      <translation type="unfinished"/>
+      <translation>Gizleme gecikmesi</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Seconds before the indicator hides</source>
-      <translation type="unfinished"/>
+      <translation>Göstergenin gizlenmesinden önceki saniye sayısı</translation>
     </message>
     <message>
       <location line="+10"/>
-      <source>Edge Drawer (Mouse Trigger)</source>
-      <translation type="unfinished"/>
+      <source>Slider animation</source>
+      <translation>Kaydırıcı animasyonu</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+1"/>
+      <source>Animation speed for volume/mic/brightness sliders</source>
+      <translation>Ses/mikrofon/parlaklık kaydırıcıları için animasyon hızı</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Edge drawer</source>
+      <translation>Kenar çekmece</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Show on hover</source>
+      <translation>Üzerine gelince göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Reveal the edge drawer when the cursor reaches the screen edge</source>
+      <translation>İmleç ekran kenarına ulaştığında kenar çekmecesini göster</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>Depth</source>
-      <translation type="unfinished"/>
+      <translation>Derinlik</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Distance from the screen edge to trigger the drawer</source>
-      <translation type="unfinished"/>
+      <translation>Çekmeceyi tetiklemek için ekran kenarından mesafe</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+12"/>
       <source>Height</source>
-      <translation type="unfinished"/>
+      <translation>Yükseklik</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Portion of the edge that responds to hover</source>
-      <translation type="unfinished"/>
+      <translation>Fareyle üzerine gelindiğinde tepki veren kenar bölümü</translation>
     </message>
   </context>
   <context>
@@ -10318,12 +11726,12 @@ Now go touch grass</source>
       <location line="+12"/>
       <location line="+13"/>
       <source>Volume</source>
-      <translation type="unfinished"/>
+      <translation>Ses düzeyi</translation>
     </message>
     <message>
       <location line="+26"/>
       <source>Edge Drawer</source>
-      <translation type="unfinished"/>
+      <translation>Kenar Çekmecesi</translation>
     </message>
   </context>
   <context>
@@ -10335,12 +11743,12 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+5"/>
-      <location line="+163"/>
+      <location line="+159"/>
       <source>GNOME Grid</source>
       <translation>GNOME Izgarası</translation>
     </message>
     <message>
-      <location line="-155"/>
+      <location line="-151"/>
       <source>Linear</source>
       <translation>Doğrusal</translation>
     </message>
@@ -10391,12 +11799,12 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+5"/>
-      <location line="+160"/>
+      <location line="+156"/>
       <source>Back In</source>
       <translation>Geri Giriş</translation>
     </message>
     <message>
-      <location line="-155"/>
+      <location line="-151"/>
       <source>Back Out</source>
       <translation>Geri Çıkış</translation>
     </message>
@@ -10411,12 +11819,12 @@ Now go touch grass</source>
       <translation>Genel bakış</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Activation</source>
       <translation>Etkinleştirme</translation>
     </message>
     <message>
-      <location line="+4"/>
+      <location line="+3"/>
       <source>Enable overview</source>
       <translation>Genel bakışı etkinleştir</translation>
     </message>
@@ -10451,12 +11859,12 @@ Now go touch grass</source>
       <translation>Genel bakışı açmak için köşeden sürüklenecek uzaklık</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+12"/>
       <source>Corners</source>
       <translation>Köşeler</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+3"/>
       <source>Top-Left corner</source>
       <translation>Sol üst köşe</translation>
     </message>
@@ -10471,24 +11879,24 @@ Now go touch grass</source>
       <translation>Sol alt köşe</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Bottom-Right corner</source>
       <translation>Sağ alt köşe</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+8"/>
       <source>Behavior</source>
       <translation>Davranış</translation>
     </message>
     <message>
-      <location line="+4"/>
+      <location line="+3"/>
       <source>Window layout style</source>
       <translation>Pencere düzeni biçimi</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Choose the layout algorithm used in the overview</source>
-      <translation>Genel bakışta kullanılan düzen algoritmasını seçin</translation>
+      <source>How window previews are arranged</source>
+      <translation>Pencere önizlemelerinin nasıl düzenleneceği</translation>
     </message>
     <message>
       <location line="+16"/>
@@ -10507,36 +11915,36 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+1"/>
-      <source>Enable QuickShell-based blur effect on overview wallpaper</source>
-      <translation>Genel bakış duvar kâğıdında QuickShell tabanlı bulanıklık efektini etkinleştirir</translation>
+      <source>Blur the overview wallpaper</source>
+      <translation>Genel bakış duvar kağıdını bulanıklaştır</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Ambient color mode</source>
-      <translation type="unfinished"/>
+      <translation>Ortam renk modu</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Ambient glow is unavailable in light mode</source>
-      <translation type="unfinished"/>
+      <translation>Işık modunda ortam ışıltısı kullanılamaz</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Ambient light glow in window info panel</source>
-      <translation type="unfinished"/>
+      <translation>Pencere bilgi panelinde ortam ışığı ışıltısı</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Ambient glow opacity</source>
-      <translation type="unfinished"/>
+      <translation>Ortam ışıltısı opaklığı</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+13"/>
       <source>Animations</source>
       <translation>Animasyonlar</translation>
     </message>
     <message>
-      <location line="+4"/>
+      <location line="+3"/>
       <source>Animation easing type</source>
       <translation>Animasyon yumuşatma türü</translation>
     </message>
@@ -10576,240 +11984,350 @@ Now go touch grass</source>
       <translation>Duvar kâğıdı için solma hızı çarpanı</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+9"/>
       <source>Grid fade speed</source>
       <translation>Izgara solma hızı</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Fade speed modifier for the window grid</source>
-      <translation>Pencere ızgarası için solma hızı çarpanı</translation>
+      <source>How fast the window grid fades</source>
+      <translation>Pencere ızgarasının ne kadar hızlı solacağı</translation>
     </message>
   </context>
   <context>
     <name>PageCompRegistry</name>
     <message>
-      <location filename="../modules/nexus/PageCompRegistry.qml" line="+172"/>
-      <source>Page under construction</source>
-      <translation>Sayfa yapım aşamasında</translation>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>This page will be available in a future update.</source>
-      <translation>Bu sayfa ileriki bir güncellemede kullanıma sunulacak.</translation>
-    </message>
-  </context>
-  <context>
-    <name>PageDictionary</name>
-    <message>
-      <location filename="../modules/nexus/PageDictionary.qml" line="+9"/>
+      <location filename="../modules/nexus/PageCompRegistry.qml" line="+34"/>
       <source>Appearance</source>
       <translation>Görünüm</translation>
     </message>
     <message>
-      <location line="+3"/>
-      <source>Wallpapers, colors, themes</source>
-      <translation type="unfinished"/>
+      <location line="+2"/>
+      <source>Wallpapers, colors, typography, effects</source>
+      <translation>Duvar kağıtları, renkler, tipografi, efektler</translation>
     </message>
     <message>
-      <location line="+3"/>
-      <source>Theme &amp; Effects</source>
-      <translation>Tema ve Efektler</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Font</source>
-      <translation>Yazı tipi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Monospace font</source>
-      <translation>Eş aralıklı yazı tipi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Font scale</source>
-      <translation>Yazı tipi ölçeği</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Colors</source>
-      <translation>Renkler</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Advanced color settings</source>
-      <translation>Gelişmiş renk ayarları</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Color intensity</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Blur &amp; Opacity</source>
-      <translation>Bulanıklık ve Saydamlık</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Corner Radius</source>
-      <translation>Köşe Yarıçapı</translation>
-    </message>
-    <message>
-      <location line="+1"/>
+      <location line="+5"/>
       <source>Wallpapers</source>
       <translation>Duvar kâğıtları</translation>
     </message>
     <message>
+      <location line="+2"/>
+      <source>Browse and select wallpapers</source>
+      <translation>Duvar kağıtlarını gözden geçir ve seç</translation>
+    </message>
+    <message>
       <location line="+1"/>
+      <source>Local wallpapers, online sources, and collections</source>
+      <translation>Yerel duvar kağıtları, çevrimiçi kaynaklar ve koleksiyonlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wallpaper Category</source>
+      <translation>Duvar Kağıdı Kategorisi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
       <source>Wallhaven</source>
-      <translation type="unfinished"/>
+      <translation>Wallhaven</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Wallpaper settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
+      <location line="+8"/>
       <source>Library &amp; Components</source>
-      <translation type="unfinished"/>
+      <translation>Kütüphane &amp; Bileşenler</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Wallhaven, online wallpapers, tags and filters</source>
+      <translation>Wallhaven, çevrimiçi duvar kağıtları, etiketler ve filtreler</translation>
     </message>
     <message>
       <location line="+1"/>
+      <source>Community wallpaper sources, tag filters, and downloads</source>
+      <translation>Topluluk duvar kağıdı kaynakları, etiket filtreleri ve indirmeler</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Wallpaper Settings</source>
+      <translation>Duvar Kâğıdı Ayarları</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Configure wallpaper engine, mixer, and effects</source>
+      <translation>Duvar kağıdı motorunu, karıştırıcıyı ve efektleri yapılandır</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Wallpaper scaling, recoloring, video playback, and slideshows</source>
+      <translation>Duvar kağıdı ölçekleme, yeniden renklendirme, video oynatma ve slayt gösterileri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Wallpaper engine, scaling, slideshow timing, and video playback</source>
+      <translation>Duvar kağıdı motoru, ölçekleme, slayt gösterisi zamanlaması ve video oynatma</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Colors</source>
+      <translation>Renkler</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Scheme, accent color, and contrast</source>
+      <translation>Şema, vurgu rengi ve kontrast</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Material You color palette, scheme styles, and accent colors</source>
+      <translation>Material You renk paleti, şema stilleri ve vurgu renkleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Advanced Colors</source>
+      <translation>Gelişmiş Renkler</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Typography</source>
+      <translation>Tipografi</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>%1% text, %2% spacing</source>
+      <translation>%1% metin, %2% aralık</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Fonts, the monospace font, and the shell&apos;s text, spacing and padding scales</source>
+      <translation>Yazı tipleri, monospaced yazı tipi ve kabuğun metin, aralık ve dolgu ölçekleri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Theme &amp; Effects</source>
+      <translation>Tema ve Efektler</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Islands, Pitch Black, Transparency</source>
+      <translation>Adalar, Pitch Black, Şeffaflık</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Blur, opacity, pitch black bezel mode, and corner radius</source>
+      <translation>Bulanıklaştırma, opaklık, pitch black bezel modu ve köşe yarıçapı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <location line="+121"/>
+      <source>Performance</source>
+      <translation>Başarım</translation>
+    </message>
+    <message>
+      <location line="-119"/>
+      <source>Preset active, restore available</source>
+      <translation>Ön ayar aktif, geri yükleme mevcut</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Visual presets</source>
+      <translation>Görsel ön ayarlar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Quality and performance presets for transparency, blur, animations and the compositor&apos;s effects</source>
+      <translation>Şeffaflık, bulanıklaştırma, animasyonlar ve kompozitörün efektleri için kalite ve performans ön ayarları</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>Lock Screen</source>
       <translation>Kilit Ekranı</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Fingerprint</source>
-      <translation type="unfinished"/>
+      <location line="+2"/>
+      <source>Wallpaper sync and lock screen settings</source>
+      <translation>Duvar kağıdı senkronizasyonu ve kilit ekranı ayarları</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Bezel mode</source>
-      <translation type="unfinished"/>
+      <source>Lock screen wallpaper sync and fingerprint unlock</source>
+      <translation>Kilit ekranı duvar kağıdı senkronizasyonu ve parmak izi açma</translation>
     </message>
     <message>
-      <location line="+4"/>
-      <source>Desktop &amp; Tiling</source>
-      <translation>Masaüstü ve Döşeme</translation>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Desktop, addons, tiling</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
+      <location line="+9"/>
+      <location line="+7"/>
       <source>Desktop</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü</translation>
+    </message>
+    <message>
+      <location line="-5"/>
+      <source>Desktop, icons, tiling, overview</source>
+      <translation>Masaüstü, simgeler, döşeme, genel bakış</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Disabled (Plasma)</source>
+      <translation>Devre dışı (Plasma)</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Icons enabled</source>
+      <translation>Simgeler etkin</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Icons disabled</source>
+      <translation>Simgeler devre dışı</translation>
     </message>
     <message>
       <location line="+1"/>
+      <source>Plasma desktop integration, desktop icons, and widget layout</source>
+      <translation>Plasma masaüstü entegrasyonu, masaüstü simgeleri ve widget düzeni</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>Desktop Addons</source>
       <translation>Masaüstü Eklentileri</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Right Click Menu</source>
-      <translation>Sağ Tık Menüsü</translation>
+      <location line="+2"/>
+      <source>Visualizer, auto-hide, styling</source>
+      <translation>Görselleştirici, otomatik gizleme, stillendirme</translation>
     </message>
     <message>
       <location line="+1"/>
+      <source>Audio visualizer, wallpaper clock, auto-hide, and desktop widgets</source>
+      <translation>Ses görselleştirici, duvar kağıdı saat, otomatik gizleme ve masaüstü widget&apos;ları</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Right-click menu</source>
+      <translation>Sağ tık menüsü</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Configure desktop right click menu</source>
+      <translation>Masaüstü sağ tıklama menüsünü yapılandır</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Desktop context menu entries, actions, and tools</source>
+      <translation>Masaüstü bağlam menüsü girişleri, eylemler ve araçlar</translation>
+    </message>
+    <message>
+      <location line="+8"/>
       <source>Window Tiling</source>
       <translation>Pencere Döşeme</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Floating windows</source>
-      <translation type="unfinished"/>
+      <location line="+2"/>
+      <source>Enabled (Krohnkite)</source>
+      <translation>Etkin (Krohnkite)</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Virtual Workspaces</source>
-      <translation>Sanal Çalışma Alanları</translation>
+      <location line="+0"/>
+      <location line="+10"/>
+      <location line="+19"/>
+      <location line="+38"/>
+      <location line="+12"/>
+      <location line="+10"/>
+      <location line="+10"/>
+      <location line="+10"/>
+      <location line="+11"/>
+      <location line="+38"/>
+      <location line="+45"/>
+      <source>Disabled</source>
+      <translation>Devre dışı</translation>
     </message>
     <message>
-      <location line="+4"/>
-      <source>Panels &amp; Interface</source>
-      <translation type="unfinished"/>
+      <location line="-202"/>
+      <source>Automatic window tiling, Krohnkite layout rules, and floating exceptions</source>
+      <translation>Otomatik pencere döşeme, Krohnkite düzen kuralları ve kayan istisnalar</translation>
     </message>
     <message>
-      <location line="+3"/>
-      <source>Dashboard, taskbar, launcher</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Taskbar</source>
-      <translation>Görev çubuğu</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Dashboard</source>
-      <translation>Panel</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Launcher</source>
-      <translation>Başlatıcı</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>App browser layout</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Truncated app names</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Clipboard</source>
-      <translation>Pano</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Sidebar</source>
-      <translation>Kenar çubuğu</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Quick Toggles Panel</source>
-      <translation>Hızlı Anahtarlar Paneli</translation>
-    </message>
-    <message>
-      <location line="+1"/>
+      <location line="+7"/>
       <source>Overview</source>
       <translation>Genel bakış</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Toggle &amp; Rearrange</source>
-      <translation>Aç/Kapat ve Yeniden Sırala</translation>
+      <location line="+2"/>
+      <location line="+19"/>
+      <location line="+50"/>
+      <location line="+10"/>
+      <location line="+10"/>
+      <location line="+104"/>
+      <source>Enabled</source>
+      <translation>Etkin</translation>
+    </message>
+    <message>
+      <location line="-192"/>
+      <source>Window overview, workspace thumbnails, and gesture hot corners</source>
+      <translation>Pencere genel bakışı, çalışma alanı küçük resimleri ve jest sıcak köşeleri</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Panels</source>
+      <translation>Paneller</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Taskbar, dock, launcher, overlays</source>
+      <translation>Görev çubuğu, dock, başlatıcı, örtüler</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Dashboard</source>
+      <translation>Panel</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Performance monitor, media visualizer, and dashboard clock widgets</source>
+      <translation>Performans izleyici, medya görselleştirici ve pano saat widget&apos;ları</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Taskbar</source>
+      <translation>Görev çubuğu</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <location line="+28"/>
+      <source>Always visible</source>
+      <translation>Her zaman görünür</translation>
+    </message>
+    <message>
+      <location line="-28"/>
+      <source>Reveal on hover</source>
+      <translation>Üzerine geldiğinde göster</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Reveal on drag</source>
+      <translation>Sürüklenirken göster</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Workspaces indicator</source>
-      <translation type="unfinished"/>
+      <source>Bar position, visibility behavior, workspaces, tray, and dock modules</source>
+      <translation>Çubuk konumu, görünürlük davranışı, çalışma alanları, tepsi ve dock modülleri</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Components</source>
+      <translation>Bileşenler</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Unoccupied workspaces</source>
-      <translation type="unfinished"/>
+      <source>Workspaces</source>
+      <translation>Çalışma alanları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>App menu</source>
+      <translation>Uygulama menüsü</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Greeter</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Greeter slideshow</source>
-      <translation type="unfinished"/>
+      <translation>Karşılama</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -10818,7 +12336,7 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+1"/>
-      <source>Status icons</source>
+      <source>Status Icons</source>
       <translation>Durum simgeleri</translation>
     </message>
     <message>
@@ -10828,54 +12346,19 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+1"/>
-      <source>Clock seconds</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
+      <location line="+14"/>
       <source>Dock</source>
       <translation>Rıhtım</translation>
     </message>
     <message>
-      <location line="+1"/>
+      <location line="-13"/>
       <source>GitHub</source>
-      <translation type="unfinished"/>
+      <translation>GitHub</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Media</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Weather</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <location line="+8"/>
-      <source>Performance</source>
-      <translation>Başarım</translation>
-    </message>
-    <message>
-      <location line="-7"/>
-      <source>Screen Capture</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Keep Awake</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>OSD</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Per-element scaling offsets</source>
-      <translation>Öge başına ölçek kaydırmaları</translation>
+      <source>Preview Scales</source>
+      <translation>Önizleme ölçekleri</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -10884,389 +12367,43 @@ Now go touch grass</source>
     </message>
     <message>
       <location line="+1"/>
-      <source>Update indicator</source>
-      <translation type="unfinished"/>
+      <source>Updates Indicator</source>
+      <translation>Güncelleme Göstergesi</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Preview scale</source>
-      <translation>Önizleme ölçeği</translation>
+      <source>Media</source>
+      <translation>Ortam</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Weather</source>
+      <translation>Hava durumu</translation>
     </message>
     <message>
       <location line="+2"/>
-      <source>Dashboard clock seconds</source>
-      <translation type="unfinished"/>
+      <source>Screen Capture</source>
+      <translation>Ekran Yakalama</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Fuzzy search</source>
-      <translation>Bulanık arama</translation>
+      <source>Keep Awake</source>
+      <translation>Uyanık Tut</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Auto-hide</source>
+      <translation>Otomatik gizle</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Activation</source>
-      <translation>Etkinleştirme</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Window Switcher</source>
-      <translation type="unfinished"/>
+      <source>Independent floating pill dock, magnification, intellihide, and pinned apps</source>
+      <translation>Bağımsız kayan pill dock, büyütme, akıllı gizleme ve sabitlenmiş uygulamalar</translation>
     </message>
     <message>
       <location line="+4"/>
-      <source>Network &amp; Connectivity</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Wi-Fi, Bluetooth, network</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Wi-Fi &amp; Connection</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>VPN</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>IPv4</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>All networks</source>
-      <translation>Tüm ağlar</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Saved networks</source>
-      <translation>Kayıtlı ağlar</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Hotspot</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Captive portal</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Proxy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Bluetooth</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Discoverable</source>
-      <translation>Keşfedilebilir</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Pairable</source>
-      <translation>Eşleştirilebilir</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Pair New Device</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>Display &amp; Sound</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Displays, audio, notifications</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Layout &amp; Scale</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Resolution</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Refresh rate</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Rotation</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>HDR</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Output &amp; Input</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>App Volumes</source>
-      <translation>Uygulama Sesleri</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Sound Effects</source>
-      <translation>Ses Efektleri</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Notification Silence</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Preferences</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Toasts</source>
-      <translation>Bildirim balonları</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Toast events</source>
-      <translation>Bildirim balonu olayları</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Focus sessions</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>Utilities &amp; Tools</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Utilities panel, toggles, game mode, AI</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Utilities panel</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Quick toggles</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Game Mode</source>
-      <translation>Oyun Kipi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Auto-enable rules</source>
-      <translation>Otomatik etkinleştirme kuralları</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Quick share</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>AI Configuration</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>Applications &amp; Shortcuts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Default apps, shortcuts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Default Applications</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>File Types</source>
-      <translation>Dosya Türleri</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Installed Applications</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Favorites &amp; Hidden</source>
-      <translation>Sık Kullanılanlar ve Gizliler</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Keyboard Shortcuts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Custom Keybinds</source>
-      <translation>Özel Tuş Atamaları</translation>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>System &amp; Services</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Session, services, storage, about</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Session settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>System Services</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Remote IPC</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Calendar Integration</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Language &amp; Format</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Accessibility</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Startup Applications</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Add to startup</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Disk &amp; Storage</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Caelestia Plugins</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Updates</source>
-      <translation>Güncellemeler</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>About System</source>
-      <translation>Sistem Hakkında</translation>
-    </message>
-  </context>
-  <context>
-    <name>PageRegistry</name>
-    <message>
-      <location filename="../modules/nexus/PageRegistry.qml" line="+31"/>
-      <source>Main Page</source>
-      <translation>Ana Sayfa</translation>
-    </message>
-  </context>
-  <context>
-    <name>PanelsPage</name>
-    <message>
-      <location filename="../modules/nexus/pages/PanelsPage.qml" line="+8"/>
-      <source>Panels</source>
-      <translation>Paneller</translation>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Dashboard</source>
-      <translation>Panel</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <location line="+12"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <source>Enabled</source>
-      <translation>Etkin</translation>
-    </message>
-    <message>
-      <location line="-30"/>
-      <location line="+12"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+8"/>
-      <source>Disabled</source>
-      <translation>Devre dışı</translation>
-    </message>
-    <message>
-      <location line="-39"/>
-      <source>Taskbar</source>
-      <translation>Görev çubuğu</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Always visible</source>
-      <translation>Her zaman görünür</translation>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Reveal on hover</source>
-      <translation>Üzerine gelince göster</translation>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Reveal on drag</source>
-      <translation>Sürükleyince göster</translation>
+      <source>Panel Settings</source>
+      <translation>Panel Ayarları</translation>
     </message>
     <message>
       <location line="+5"/>
@@ -11274,87 +12411,5408 @@ Now go touch grass</source>
       <translation>Başlatıcı</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
+      <source>Application search, fuzzy matching, clipboard history, and categories</source>
+      <translation>Uygulama araması, bulanık eşleştirme, panoya geçmişi ve kategoriler</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>Sidebar</source>
       <translation>Kenar çubuğu</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Quick toggle</source>
-      <translation>Hızlı anahtar</translation>
+      <location line="+3"/>
+      <source>Slide-out sidebar, notifications, and quick widgets</source>
+      <translation>Kaydırılabilir yan panel, bildirimler ve hızlı bileşenler</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Overview</source>
-      <translation>Genel bakış</translation>
+      <location line="+7"/>
+      <source>Quick toggle panel</source>
+      <translation>Hızlı geçiş paneli</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
+      <source>Drawer trigger, the cards it shows, and the quick toggles inside it</source>
+      <translation>Çekmece tetikleyici, gösterdiği kartlar ve içindeki hızlı geçişler</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>Window Switcher</source>
-      <translation type="unfinished"/>
+      <translation>Pencere Değiştirici</translation>
     </message>
     <message>
-      <location line="+1"/>
+      <location line="+2"/>
       <source>Current desktop only</source>
-      <translation type="unfinished"/>
+      <translation>Sadece geçerli masaüstü</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>All desktops</source>
-      <translation type="unfinished"/>
+      <translation>Tüm masaüstleri</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+1"/>
+      <source>Alt+Tab task switcher, window previews, and desktop filters</source>
+      <translation>Alt+Tab görev değiştirici, pencere önizlemeleri ve masaüstü filtreleri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>OSD</source>
-      <translation type="unfinished"/>
+      <translation>OSD</translation>
     </message>
     <message>
-      <location line="+4"/>
+      <location line="+5"/>
       <source>Pill</source>
-      <translation type="unfinished"/>
+      <translation>Hap</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Compact</source>
-      <translation type="unfinished"/>
+      <translation>Sıkışık</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Radial</source>
-      <translation type="unfinished"/>
+      <translation>Yarıçaplı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Card</source>
-      <translation type="unfinished"/>
+      <translation>Kart</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Minimal Bar</source>
-      <translation type="unfinished"/>
+      <translation>Minimal Çubuk</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Default (Edge)</source>
-      <translation type="unfinished"/>
+      <translation>Varsayılan (Kenar)</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>On-screen display styles, volume and brightness sliders, and positioning</source>
+      <translation>Ekran içi görüntüleme stilleri, ses ve parlaklık kaydırıcıları ve konumlandırma</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Clipboard</source>
+      <translation>Panoya Kopyala</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>History limit, clear confirmation, and default panel</source>
+      <translation>Geçmiş limiti, temizleme onayı ve varsayılan panel</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Clipboard history panel, bar icon, and Meta+V target</source>
+      <translation>Panoya geçmiş paneli, simge çubuğu simgesi ve Meta+V hedefi</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Connections &amp; Devices</source>
+      <translation>Bağlantılar &amp; Cihazlar</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Network, Bluetooth, displays, sound</source>
+      <translation>Ağ, Bluetooth, ekranlar, ses</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Network</source>
+      <translation>Ağ</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Disconnected</source>
+      <translation>Bağlantı Kesildi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Wi-Fi, wired ethernet, IPv4 gateways, and VPN tunnel connections</source>
+      <translation>Wi‑Fi, kablolu ethernet, IPv4 geçitleri ve VPN tünel bağlantıları</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Ethernet</source>
+      <translation>Ethernet</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Add Network</source>
+      <translation>Ağ Ekle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Network Detail</source>
+      <translation>Ağ Detayı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Add VPN</source>
+      <translation>VPN Ekle</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>All Networks</source>
+      <translation>Tüm Ağlar</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>%1 available</source>
+      <translation>%1 kullanılabilir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Wi-Fi access points in range</source>
+      <translation>Menzil içindeki Wi‑Fi erişim noktaları</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Saved Networks</source>
+      <translation>Kaydedilmiş Ağlar</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Manage known connections</source>
+      <translation>Bilinen bağlantıları yönet</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Remembered Wi-Fi profiles and stored credentials</source>
+      <translation>Hatırlanan Wi‑Fi profilleri ve saklanan kimlik bilgileri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Hotspot</source>
+      <translation>Hotspot</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Active</source>
+      <translation>Etkin</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Inactive</source>
+      <translation>Pasif</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Wi-Fi hotspot sharing with other devices</source>
+      <translation>Diğer cihazlarla Wi‑Fi hotspot paylaşımı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Bluetooth</source>
+      <translation>Bluetooth</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Paired Bluetooth accessories, discoverable visibility, and audio sinks</source>
+      <translation>Çiftli Bluetooth aksesuarları, keşfedilebilir görünürlük ve ses alıcıları</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Device Info</source>
+      <translation>Cihaz Bilgisi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pair new device</source>
+      <translation>Yeni aygıt eşleştir</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Quick Share</source>
+      <translation>Hızlı Paylaşım</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Send files to nearby devices</source>
+      <translation>Yakındaki cihazlara dosya gönder</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Nearby file sharing over Wi-Fi and Bluetooth to Android and Linux devices</source>
+      <translation>Wi-Fi ve Bluetooth üzerinden Android ve Linux cihazlarına yakın dosya paylaşımı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Displays</source>
+      <translation>Ekranlar</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>%1 display(s) connected</source>
+      <translation>%1 ekran(lar) bağlı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Resolution, refresh rate, orientation, fractional scaling, and HDR</source>
+      <translation>Çözünürlük, yenileme hızı, yönelim, kesirli ölçekleme ve HDR</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Display Modes</source>
+      <translation>Ekran Modları</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Audio</source>
+      <translation>Ses</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Muted</source>
+      <translation>Sessiz</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1%</source>
+      <translation>%1%</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Output speakers, input microphones, master volume, and balances</source>
+      <translation>Çıkış hoparlörleri, giriş mikrofonları, ana ses seviyesi ve dengeler</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>App Volumes</source>
+      <translation>Uygulama ses seviyeleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Sounds</source>
+      <translation>Sesler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Muted Apps</source>
+      <translation>Sessize alınmış Uygulamalar</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Services</source>
+      <translation>Hizmetler</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Notifications, calendar, integrations</source>
+      <translation>Bildirimler, takvim, entegrasyonlar</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>System Services</source>
+      <translation>Sistem Hizmetleri</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Lyrics, GPU, and system integration</source>
+      <translation>Şarkı sözleri, GPU ve sistem entegrasyonu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Background services, cava audio visualizer, GPU monitors, and systemd daemons</source>
+      <translation>Arka plan hizmetleri, cava ses görselleştirici, GPU izleyicileri ve systemd daemonları</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Notification Behavior</source>
+      <translation>Bildirim Davranışı</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Popup corner, timeout, and display behavior</source>
+      <translation>Açılır köşe, zaman aşımı ve görüntüleme davranışı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Notification banners, positions, timeouts, toasts, and focus sessions</source>
+      <translation>Bildirim bannerları, konumlar, zaman aşımı, toasts ve odak oturumları</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>System toasts</source>
+      <translation>Sistem bildirimleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>System toast events</source>
+      <translation>Sistem bildirim olayları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Focus Sessions</source>
+      <translation>Odak Oturumları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Notifications</source>
+      <translation>Bildirimler</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Calendar</source>
+      <translation>Takvim</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Sync calendar events and accounts</source>
+      <translation>Takvim etkinliklerini ve hesapları senkronize et</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Google, Nextcloud, and local ICS calendar sync with taskbar popout</source>
+      <translation>Google, Nextcloud ve yerel ICŞ takvim senkronizasyonu görev çubuğu açma ile</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Discord Rich Presence</source>
+      <translation>Discord Zengin Durumu</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Broadcast your activity to Discord</source>
+      <translation>Aktivitenizi Discord&apos;a yayınlayın</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>System media playback and active games on Discord</source>
+      <translation>Discord&apos;da sistem medya oynatma ve aktif oyunlar</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>AI Assistant</source>
+      <translation>Yapay Zekâ Asistanı</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Models, providers, and parameters</source>
+      <translation>Modeller, sağlayıcılar ve parametreler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Ollama local models, Claude accounts, and API provider configurations</source>
+      <translation>Ollama yerel modelleri, Claude hesapları ve API sağlayıcı yapılandırmaları</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Game Mode</source>
+      <translation>Oyun Modu</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Auto-enable rules and performance overrides</source>
+      <translation>Otomatik etkinleştirme kuralları ve performans geçersiz kılmaları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Performance mode, window rule targets, and GPU profile boosts</source>
+      <translation>Performans modu, pencere kural hedefleri ve GPU profili yükseltmeleri</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Auto-enable rules</source>
+      <translation>Otomatik etkinleştirme kuralları</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>System</source>
+      <translation>Sistem</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Session, language, accessibility, storage</source>
+      <translation>Oturum, dil, erişilebilirlik, depolama</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Session</source>
+      <translation>Oturum</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Power, lock, and logout options</source>
+      <translation>Güç, kilitleme ve oturumu kapatma seçenekleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Shutdown, restart, sleep, hibernate, lock screen, and logout controls</source>
+      <translation>Kapat, yeniden başlat, uyku, hazırda beklet, ekran kilitleme ve oturumu kapatma kontrolleri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Language &amp; Region</source>
+      <translation>Dil &amp; Bölge</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>System locale, spellcheck, and formats</source>
+      <translation>Sistem yerel dili, imla denetimi ve biçimler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Display language, regional formats, timezones, and spellcheck options</source>
+      <translation>Görüntüleme dili, bölgesel biçimler, zaman dilimleri ve imla denetimi seçenekleri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Accessibility</source>
+      <translation>Erişilebilirlik</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Vision, hearing, and interaction aids</source>
+      <translation>Görme, işitme ve etkileşim yardımcıları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Font scale, motion reduction, color filters, and screen reader assistance</source>
+      <translation>Yazı tipi ölçeği, hareket azaltma, renk filtreleri ve ekran okuyucu desteği</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Storage</source>
+      <translation>Depolama</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Mount points, free space, and drives</source>
+      <translation>Bağlantı noktaları, boş alan ve sürücüler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Disks, partition free space, mount points, and removable drives</source>
+      <translation>Diskler, bölüm boş alanı, bağlama noktaları ve çıkarılabilir sürücüler</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>About</source>
+      <translation>Hakkında</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>System specifications and versions</source>
+      <translation>Sistem özellikleri ve sürümleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hardware specs, kernel release, Quickshell version, and license details</source>
+      <translation>Donanım özellikleri, çekirdek sürümü, Quickshell sürümü ve lisans ayrıntıları</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Applications</source>
+      <translation>Uygulamalar</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Default apps, installed apps, shortcuts</source>
+      <translation>Varsayılan uygulamalar, kurulu uygulamalar, kısayollar</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Apps</source>
+      <translation>Uygulamalar</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Default openers, installed apps, and search</source>
+      <translation>Varsayılan açıcılar, kurulu uygulamalar ve arama</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Default web browser, email client, file manager, and MIME file associations</source>
+      <translation>Varsayılan web tarayıcısı, e-posta istemcisi, dosya yöneticisi ve MIME dosya ilişkileri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>All Apps</source>
+      <translation>Tüm Uygulamalar</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Browse and manage desktop apps</source>
+      <translation>Masaüstü uygulamalarını gözden geçir ve yönet</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Installed applications, launcher favorites, and uninstalled items</source>
+      <translation>Kurulu uygulamalar, başlatıcı favorileri ve kaldırılmış öğeler</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>App Info</source>
+      <translation>Uygulama Bilgisi</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Keyboard Shortcuts</source>
+      <translation>Klavye Kısayolları</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>View and configure shell keybindings</source>
+      <translation>Kabuk tuş bağlamalarını görüntüle ve yapılandır</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>System hotkeys, window management keys, and custom scripts</source>
+      <translation>Sistem kısayolları, pencere yönetimi tuşları ve özel betikler</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <location line="+8"/>
+      <source>Updates</source>
+      <translation>Güncellemeler</translation>
+    </message>
+    <message>
+      <location line="-6"/>
+      <source>Shell versions and system packages</source>
+      <translation>Kabuk sürümleri ve sistem paketleri</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Check for package and system updates</source>
+      <translation>Paket ve sistem güncellemelerini kontrol et</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pacman, flatpak, firmware updates, and Caelestia shell version upgrades</source>
+      <translation>Pacman, flatpak, donanım yazılımı güncellemeleri ve Caelestia kabuk sürümü yükseltmeleri</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <location line="+8"/>
+      <source>Plugins</source>
+      <translation>Eklentiler</translation>
+    </message>
+    <message>
+      <location line="-6"/>
+      <source>Installed extensions and the plugin store</source>
+      <translation>Kurulu uzantılar ve eklenti mağazası</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Manage installed extensions and add-ons</source>
+      <translation>Kurulu uzantıları ve eklentileri yönet</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Caelestia shell plugins and extensions</source>
+      <translation>Caelestia kabuk eklentileri ve uzantıları</translation>
+    </message>
+    <message>
+      <location line="+85"/>
+      <source>Page under construction</source>
+      <translation>Sayfa yapım aşamasında</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>This page is not available in this build. Update the shell to get it.</source>
+      <translation>Bu sayfa bu derlemede mevcut değil. Kabuku güncelleyerek erişin.</translation>
+    </message>
+  </context>
+  <context>
+    <name>PageRowIndex</name>
+    <message>
+      <location filename="../modules/nexus/PageRowIndex.qml" line="+12"/>
+      <location line="+2594"/>
+      <source>Plugins</source>
+      <translation>Eklentiler</translation>
+    </message>
+    <message>
+      <location line="-2593"/>
+      <source>%1 installed</source>
+      <translation>%1 kuruldu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>About</source>
+      <translation>Hakkında</translation>
+    </message>
+    <message>
+      <location line="-14"/>
+      <source>Debug Mode</source>
+      <translation>Hata Ayıklama Kipi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Enable verbose debug logging for troubleshooting. Run &apos;caelestia shell -l&apos; to view.</source>
+      <translation>Sorun giderme için ayrıntılı hata ayıklama günlüklerini etkinleştirir. Görüntülemek için &apos;caelestia shell -l&apos; komutunu çalıştırın.</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Export configuration</source>
+      <translation>İhracat yapılandırması</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Uninstall Caelestia</source>
+      <translation>Caelestia&apos;yı kaldır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>KDE text size</source>
+      <translation>KDE metin boyutu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Accessibility</source>
+      <translation>Erişilebilirlik</translation>
+    </message>
+    <message>
+      <location line="-16"/>
+      <source>Shell font scale</source>
+      <translation>Kabuk yazı tipi ölçeği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Only affects the shell</source>
+      <translation>Sadece kabuğu etkiler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Reduce motion</source>
+      <translation>Hareketi azalt</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Land every animation immediately instead of animating it</source>
+      <translation>Her animasyonu anında yerleştir, animasyon yapma</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>KDE accessibility settings</source>
+      <translation>KDE erişilebilirlik ayarları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Zoom, filters, and their shortcuts</source>
+      <translation>Yakınlaştırma, filtreler ve kısayolları</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Smart color scheme</source>
+      <translation>Akıllı renk şeması</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Automatically select color variants and theme mode</source>
+      <translation>Renk varyantlarını ve tema kipini otomatik olarak seç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>Advanced Colors</source>
+      <translation>Gelişmiş Renkler</translation>
+    </message>
+    <message>
+      <location line="-34"/>
+      <source>Automatic light and dark</source>
+      <translation>Otomatik açık ve koyu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Switch the theme mode on a schedule</source>
+      <translation>Tema kipini bir zamanlamaya göre değiştirir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Schedule</source>
+      <translation>Zamanlama</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Light mode hour</source>
+      <translation>Açık kip saati</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Switches at %1</source>
+      <translation>%1 saatinde değişir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Dark mode hour</source>
+      <translation>Koyu kip saati</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Switches at %1, also used when sunrise and sunset are unavailable</source>
+      <translation>%1 saatinde değişir; gün doğumu ve gün batımı kullanılamadığında da bu kullanılır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+463"/>
+      <source>Mode</source>
+      <translation>Kip</translation>
+    </message>
+    <message>
+      <location line="-457"/>
+      <source>Color intensity</source>
+      <translation>Renk yoğunluğu</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Ollama</source>
+      <translation>Ollama</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>AI Assistant</source>
+      <translation>Yapay Zekâ Asistanı</translation>
+    </message>
+    <message>
+      <location line="-97"/>
+      <source>Download Ollama</source>
+      <translation>Ollama indir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Claude Code</source>
+      <translation>Claude Code</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Uses the Claude CLI and your Claude login</source>
+      <translation>Claude CLI&apos;yi ve Claude oturumunuzu kullanır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Let the CLI run its own tools</source>
+      <translation>CLI kendi araçlarını çalıştırsın</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Off by default; the assistant&apos;s own tools do not need it</source>
+      <translation>Varsayılan olarak kapalı; asistanın kendi araçları buna gerek duymaz</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Claude API</source>
+      <translation>Claude API</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pay-per-token API with an Anthropic key</source>
+      <translation>Anthropic anahtarıyla belirteç başına ücretlendirilen API</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>OpenAI</source>
+      <translation>OpenAI</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pay-per-token API with an OpenAI key</source>
+      <translation>OpenAI anahtarıyla belirteç başına ücretlendirilen API</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Gemini</source>
+      <translation>Gemini</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Google&apos;s OpenAI-compatible endpoint</source>
+      <translation>Google&apos;ın OpenAI uyumlu uç noktası</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>OpenRouter</source>
+      <translation>OpenRouter</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>One key for models from multiple vendors</source>
+      <translation>Birden çok sağlayıcının modelleri için tek anahtar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>opencode Zen</source>
+      <translation>opencode Zen</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pay per token; no subscription</source>
+      <translation>Token başına ödeme; abonelik yok</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>opencode Go</source>
+      <translation>opencode Go</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Monthly subscription; shares Zen&apos;s key</source>
+      <translation>Aylık abonelik; Zen&apos;in anahtarını paylaşır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Cheaper Inference</source>
+      <translation>Daha ucuz çıkarım</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>OpenAI-compatible gateway; one key for models from multiple vendors</source>
+      <translation>OpenAI uyumlu geçit; birden fazla satıcıdan gelen modeller için tek anahtar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Log in to selected account</source>
+      <translation>Seçili hesaba giriş yap</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Add another account &amp; log in</source>
+      <translation>Başka bir hesap ekle ve giriş yap</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show News tab</source>
+      <translation>Haber sekmesini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the News tab in the sidebar</source>
+      <translation>Yan panelde Haber sekmesini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show Caelestia mode</source>
+      <translation>Caelestia modunu göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the Caelestia Mode toggle at the bottom of notifications</source>
+      <translation>Bildirimlerin altındaki Caelestia Modu geçişini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Save chat history</source>
+      <translation>Sohbet geçmişini kaydet</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep conversations between sessions; the sidebar&apos;s clear button removes what was already saved</source>
+      <translation>Oturumlar arasında konuşmaları sakla; yan menüdeki temizle düğmesi zaten kaydedilenleri kaldırır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Pin to dock</source>
+      <translation>Rıhtıma sabitle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>App info</source>
+      <translation>Uygulama bilgisi</translation>
+    </message>
+    <message>
+      <location line="-7"/>
+      <source>Favorite</source>
+      <translation>Sık kullanılan</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Hidden</source>
+      <translation>Gizli</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Bezel blend</source>
+      <translation>Kenar karışımı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Paint the shell pure black so it disappears into the display bezel</source>
+      <translation>Kabuk tamamen siyah boyayarak görüntü kenarına kaybolmasını sağla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <source>Theme &amp; Effects</source>
+      <translation>Tema ve Efektler</translation>
+    </message>
+    <message>
+      <location line="-87"/>
+      <location line="+3018"/>
+      <source>Transparency</source>
+      <translation>Şeffaflık</translation>
+    </message>
+    <message>
+      <location line="-3017"/>
+      <source>Enable transparency across the shell</source>
+      <translation>Kabuk genelinde şeffaflığı etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Base opacity</source>
+      <translation>Taban saydamlığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Layers opacity</source>
+      <translation>Katman saydamlığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Background blur</source>
+      <translation>Arka plan bulanıklığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>High quality blur masks</source>
+      <translation>Yüksek kaliteli bulanıklık maskeleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Off uses KWin&apos;s faster blur</source>
+      <translation>Kapat, KWin&apos;in daha hızlı bulanıklığını kullanır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Blur corner quality</source>
+      <translation>Köşe bulanıklığı kalitesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Higher values cost frames</source>
+      <translation>Daha yüksek değerler kare maliyeti artırır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Animations</source>
+      <translation>Animasyonlar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Animate the shell&apos;s surfaces as they open, move and close</source>
+      <translation>Kabuk yüzeylerini açarken, hareket ettirirken ve kapatırken animasyonla</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Animation preset</source>
+      <translation>Animasyon ön ayarı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Motion curves and timing profile</source>
+      <translation>Hareket eğrileri ve zamanlama profili</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Animation speed</source>
+      <translation>Animasyon hızı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Multiplier applied to every animation duration</source>
+      <translation>Her animasyon süresine uygulanan çarpan</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Border thickness</source>
+      <translation>Kenarlık kalınlığı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pixels. Set to 0 for a borderless look</source>
+      <translation>Piksel. Kenarsız görünüm için 0&apos;a ayarlayın</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Border rounding</source>
+      <translation>Kenarlık yuvarlatması</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Border smoothing</source>
+      <translation>Kenarlık yumuşatması</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Corner radius scale</source>
+      <translation>Köşe yarıçapı ölçeği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Multiplies the shell&apos;s corner rounding</source>
+      <translation>Kabuğun köşe yuvarlatmasını çarpar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Blur deform</source>
+      <translation>Bulanıklık deformasyonu</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Force system defaults</source>
+      <translation>Sistem varsayılanlarını zorla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Override applications to use KDE system defaults</source>
+      <translation>Uygulamaları KDE sistem varsayılanlarını kullanmaya zorlar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+1699"/>
+      <source>Apps</source>
+      <translation>Uygulamalar</translation>
+    </message>
+    <message>
+      <location line="-1708"/>
+      <source>All apps</source>
+      <translation>Tüm uygulamalar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Browse installed apps, set favorites and hidden</source>
+      <translation>Kurulu uygulamalara göz atın, sık kullanılanları ve gizlileri belirleyin</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Web search engine</source>
+      <translation>Web arama motoru</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Engine behind the launcher&apos;s web search row</source>
+      <translation>Başlatıcının web arama satırının arkasındaki motor</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable rich presence</source>
+      <translation>Zengin durumu etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Broadcast custom presence to Vesktop</source>
+      <translation>Vesktop&apos;a özel durum bilgisi yayınla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+2294"/>
+      <source>Discord Rich Presence</source>
+      <translation>Discord Zengin Durumu</translation>
+    </message>
+    <message>
+      <location line="-2316"/>
+      <source>Auto-detect Steam games</source>
+      <translation>Steam oyunlarını otomatik algıla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Automatically broadcast running Steam games</source>
+      <translation>Çalışan Steam oyunlarını otomatik olarak yayınlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Broadcast Caelestia info</source>
+      <translation>Caelestia bilgilerini yayınla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Broadcast shell uptime and system info</source>
+      <translation>Kabuk çalışma süresini ve sistem bilgilerini yayınlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Clear when idle</source>
+      <translation>Boştayken temizle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable manual override</source>
+      <translation>Elle geçersiz kılmayı etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Force broadcast this custom presence and ignore all other apps</source>
+      <translation>Bu özel durumu zorla yayınlar ve diğer tüm uygulamaları yok sayar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Output</source>
+      <translation>Çıkış</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+349"/>
+      <source>Audio</source>
+      <translation>Ses</translation>
+    </message>
+    <message>
+      <location line="-382"/>
+      <source>Muted</source>
+      <translation>Sessiz</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show inactive devices</source>
+      <translation>Pasif cihazları göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Input</source>
+      <translation>Giriş</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>App volumes</source>
+      <translation>Uygulama sesleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+2387"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>Sounds</source>
+      <translation>Sesler</translation>
+    </message>
+    <message>
+      <location line="-2447"/>
+      <source>Notification and feedback sounds</source>
+      <translation>Bildirim ve geri bildirim sesleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Muted notification apps</source>
+      <translation>Sessize alınan bildirim uygulamaları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Applications that send nothing, or send without a sound</source>
+      <translation>Hiçbir şey göndermeyen veya ses göndermeden gönderen uygulamalar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+88"/>
+      <location line="+13"/>
+      <source>Enable component</source>
+      <translation>Bileşeni etkinleştir</translation>
+    </message>
+    <message>
+      <location line="-100"/>
+      <source>Display the focused application&apos;s menu in the bar</source>
+      <translation>Odaklanmış uygulamanın menüsünü çubukta göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+287"/>
+      <location line="+2168"/>
+      <source>App menu</source>
+      <translation>Uygulama menüsü</translation>
+    </message>
+    <message>
+      <location line="-2499"/>
+      <source>Show application icon</source>
+      <translation>Uygulama simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Display the active app&apos;s icon in the bar component</source>
+      <translation>Aktif uygulamanın simgesini çubuk bileşeninde göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show application name</source>
+      <translation>Uygulama adını göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Display the name of the currently focused application</source>
+      <translation>Şu anda odaklanmış uygulamanın adını göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show dropdown indicator</source>
+      <translation>Açılır menü göstergesi göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show an arrow chevron indicating a menu dropdown</source>
+      <translation>Menü açılırını gösteren ok şeridi göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Compact mode</source>
+      <translation>Sıkışık mod</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show only the app icon for a minimal footprint</source>
+      <translation>Minimal izlenim için yalnızca uygulama simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+227"/>
+      <source>Auto-hide</source>
+      <translation>Otomatik gizle</translation>
+    </message>
+    <message>
+      <location line="-226"/>
+      <source>Hide the widget when no application window is active</source>
+      <translation>Uygulama penceresi etkin olmadığında widget&apos;ı gizle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+71"/>
+      <source>Enable popout</source>
+      <translation>Çıkartmayı etkinleştir</translation>
+    </message>
+    <message>
+      <location line="-70"/>
+      <source>Show the application menu panel on click</source>
+      <translation>Tıklama ile uygulama menü panelini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+234"/>
+      <source>Max title length</source>
+      <translation>Maksimum başlık uzunluğu</translation>
+    </message>
+    <message>
+      <location line="-233"/>
+      <source>Maximum characters to display for the application name</source>
+      <translation>Uygulama adı için görüntülenecek maksimum karakter sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+199"/>
+      <location line="+209"/>
+      <source>Background</source>
+      <translation>Arka plan</translation>
+    </message>
+    <message>
+      <location line="-407"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+279"/>
+      <location line="+2172"/>
+      <source>Clock</source>
+      <translation>Saat</translation>
+    </message>
+    <message>
+      <location line="-2472"/>
+      <source>Show date</source>
+      <translation>Tarihi göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show icon</source>
+      <translation>Simgeyi göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show seconds</source>
+      <translation>Saniyeleri göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Add a seconds line to the clock</source>
+      <translation>Saatin altına saniye satırı ekle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Calendar popout</source>
+      <translation>Takvim çıkartması</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show a mini calendar when hovering the clock</source>
+      <translation>Saati üzerine gelince mini takvim göster</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <location line="+279"/>
+      <location line="+600"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+1464"/>
+      <source>Dock</source>
+      <translation>Rıhtım</translation>
+    </message>
+    <message>
+      <location line="-2447"/>
+      <source>Component background</source>
+      <translation>Bileşen arka planı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Render a solid background behind the GitHub activity widget</source>
+      <translation>GitHub etkinlik bileşeninin arkasına düz bir arka plan çizer</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+278"/>
+      <location line="+2174"/>
+      <source>GitHub</source>
+      <translation>GitHub</translation>
+    </message>
+    <message>
+      <location line="-2446"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+89"/>
+      <location line="+2181"/>
+      <source>Greeter</source>
+      <translation>Karşılama</translation>
+    </message>
+    <message>
+      <location line="-2406"/>
+      <source>Inverted</source>
+      <translation>Ters çevrilmiş</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Show a popout panel for the greeter</source>
+      <translation>Karşılama için açılır panel göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Open on hover</source>
+      <translation>Üzerine gelince aç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Open popout on hover instead of on click</source>
+      <translation>Tıklama yerine üzerine gelince açılır panel aç</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Switch media according to time of day or cycle through a slideshow</source>
+      <translation>Günün saatine göre medya değiştir veya slayt gösterisi döngüsü</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Morning Media</source>
+      <translation>Sabah Medya</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Morning start time</source>
+      <translation>Sabah başlangıç saati</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Morning greeting</source>
+      <translation>Sabah selamı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Afternoon Media</source>
+      <translation>Öğleden sonra Medya</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Afternoon start time</source>
+      <translation>Öğleden sonra başlangıç zamanı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Afternoon greeting</source>
+      <translation>Öğleden sonra selamı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Evening Media</source>
+      <translation>Akşam Medyası</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Evening start time</source>
+      <translation>Akşam başlangıç zamanı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Evening greeting</source>
+      <translation>Akşam selamı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Night Media</source>
+      <translation>Gece Medyası</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Night start time</source>
+      <translation>Gece başlangıç zamanı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Night greeting</source>
+      <translation>Gece selamı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Slide interval</source>
+      <translation>Slayt aralığı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1 seconds</source>
+      <translation>%1 saniye</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Random shuffle</source>
+      <translation>Rastgele karıştırma</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pick random media instead of cycling sequentially</source>
+      <translation>Sıralı döngü yerine rastgele medya seç</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Slideshow greeting</source>
+      <translation>Slayt gösterisi selamı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Custom text in the bar; supports {user}</source>
+      <translation>Çubukta özel metin; {user} desteklenir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Slideshow greeting icon</source>
+      <translation>Slayt gösterisi selamı simgesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Material icon name for the bar widget</source>
+      <translation>Çubuk bileşeni için Material simge adı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Add media folder</source>
+      <translation>Medya klasörü ekle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Select a folder containing images, GIFs, or videos</source>
+      <translation>Görüntü, GIF veya video içeren bir klasör seçin</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Add media file</source>
+      <translation>Medya dosyası ekle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Select specific image, GIF, or video file to include</source>
+      <translation>Dahil etmek için belirli bir resim, GIF veya video dosyası seçin</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Auto-hide when inactive</source>
+      <translation>Etkin değilken otomatik gizle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hide the widget when Keep Awake is off</source>
+      <translation>Uyanık tut kapalıysa widget&apos;ı gizle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep Awake</source>
+      <translation>Uyanık Tut</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Render a solid background behind the widget</source>
+      <translation>Widget&apos;ın arkasında katı bir arka plan render et</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Media</source>
+      <translation>Ortam</translation>
+    </message>
+    <message>
+      <location line="-29"/>
+      <source>Hide the widget when no media source is available</source>
+      <translation>Medya kaynağı yoksa widget&apos;ı gizle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show title</source>
+      <translation>Başlığı göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the track title and source in the horizontal bar</source>
+      <translation>Yatay çubukta parça başlığını ve kaynağını göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show controls</source>
+      <translation>Kontrolleri göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show previous, play/pause, and next buttons in the bar</source>
+      <translation>Çubukta önceki, oynat/duraklat ve sonraki düğmelerini göster</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Character count before the track title is cut off</source>
+      <translation>Parça başlığı kesilmeden önceki karakter sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Ignored players</source>
+      <translation>Yoksayılan oynatıcılar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Player names to skip, comma-separated; empty follows everything</source>
+      <translation>Atlanacak oynatıcı adları, virgülle ayrılmış; boş ise her şey takip eder</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Pill style</source>
+      <translation>Şişe stili</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Choose the shape of the specific pills</source>
+      <translation>Belirli şişelerin şeklini seçin</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+2249"/>
+      <source>Performance</source>
+      <translation>Başarım</translation>
+    </message>
+    <message>
+      <location line="-2265"/>
+      <source>Show values</source>
+      <translation>Değerleri göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the value next to the icon in each pill</source>
+      <translation>Her pilin simgesinin yanına değeri göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Style</source>
+      <translation>Stil</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Speed icon or a stat pill in the panel</source>
+      <translation>Panelde hız simgesi veya istatistik pil&apos;i</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Metric</source>
+      <translation>Metri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Stat shown in the bar, the full data is in the popout</source>
+      <translation>Çubukta gösterilen istatistik, tam veri açılır pencerede</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable per-element offsets</source>
+      <translation>Öge başına kaydırmaları etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Customize preview scale and font for each popout type</source>
+      <translation>Her açılır pencere türü için önizleme ölçeğini ve yazı tipini özelleştirin</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>Per-element scaling offset</source>
+      <translation>Her eleman için ölçek kaydırma</translation>
+    </message>
+    <message>
+      <location line="-67"/>
+      <location line="+387"/>
+      <source>Battery</source>
+      <translation>Pil</translation>
+    </message>
+    <message>
+      <location line="-381"/>
+      <location line="+225"/>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Bluetooth</source>
+      <translation>Bluetooth</translation>
+    </message>
+    <message>
+      <location line="-216"/>
+      <source>Lock status</source>
+      <translation>Kilit durumu</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+381"/>
+      <location line="+1026"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <source>Network</source>
+      <translation>Ağ</translation>
+    </message>
+    <message>
+      <location line="-1445"/>
+      <location line="+1550"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <source>Notifications</source>
+      <translation>Bildirimler</translation>
+    </message>
+    <message>
+      <location line="-1564"/>
+      <source>Peripheral battery</source>
+      <translation>Çevre birimi pili</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Tray menu</source>
+      <translation>Tepsi menüsü</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wireless password</source>
+      <translation>Kablosuz ağ parolası</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+2139"/>
+      <location line="+203"/>
+      <source>Now playing</source>
+      <translation>Şimdi çalıyor</translation>
+    </message>
+    <message>
+      <location line="-2336"/>
+      <source>Show screenshot buttons</source>
+      <translation>Ekran görüntüsü düğmelerini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show region/window/screen capture buttons</source>
+      <translation>Bölge/pencere/ekran yakalama düğmelerini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+2509"/>
+      <source>Screen Capture</source>
+      <translation>Ekran Yakalama</translation>
+    </message>
+    <message>
+      <location line="-2518"/>
+      <source>Show recording buttons</source>
+      <translation>Kayıt düğmelerini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show region/screen recording buttons</source>
+      <translation>Bölge/ekran kaydı düğmelerini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show folder shortcuts</source>
+      <translation>Klasör kısayollarını göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show buttons to open screenshots/recordings folders</source>
+      <translation>Ekran görüntüleri/kayıt klasörlerini açmak için düğmeleri göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Toggle &amp; rearrange</source>
+      <translation>Aç/kapat ve yeniden sırala</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Rearranging moved to Toggle &amp; rearrange</source>
+      <translation>Yeniden düzenleme, Değiştir &amp; yeniden düzenle&apos;ye taşındı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+2075"/>
+      <source>Status icons</source>
+      <translation>Durum simgeleri</translation>
+    </message>
+    <message>
+      <location line="-2077"/>
+      <location line="+1342"/>
+      <source>Wi-Fi</source>
+      <translation>Kablosuz ağ</translation>
+    </message>
+    <message>
+      <location line="-1341"/>
+      <source>Show the Wi-Fi icon alongside the network icon</source>
+      <translation>Ağ simgesinin yanına kablosuz ağ simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Tray style</source>
+      <translation>Tepsi stili</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Choose between the overflow box and expanding inline on the bar</source>
+      <translation>Taşınabilir kutu ile çubukta satır satır genişletme arasında seçim yap</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+2036"/>
+      <source>Tray</source>
+      <translation>Tepsi</translation>
+    </message>
+    <message>
+      <location line="-2050"/>
+      <location line="+569"/>
+      <source>Recolor icons</source>
+      <translation>Simgeleri yeniden renklendir</translation>
+    </message>
+    <message>
+      <location line="-563"/>
+      <source>Compact</source>
+      <translation>Sıkışık</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Popout on hover</source>
+      <translation>Üzerine gelince açılır pencere</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the tray menu popout when hovering</source>
+      <translation>Üzerine gelindiğinde tepsi menüsü açılır penceresini gösterir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show update indicator</source>
+      <translation>Güncelleme göstergesini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+2079"/>
+      <location line="+313"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <source>Updates</source>
+      <translation>Güncellemeler</translation>
+    </message>
+    <message>
+      <location line="-2413"/>
+      <source>Turn on update checking</source>
+      <translation>Güncelleme kontrolünü aç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Periodic checks and the indicator are off</source>
+      <translation>Periyodik kontroller ve gösterge kapalı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+932"/>
+      <source>Temperature</source>
+      <translation>Sıcaklık</translation>
+    </message>
+    <message>
+      <location line="-931"/>
+      <location line="+932"/>
+      <source>Units for weather temperatures</source>
+      <translation>Hava durumu sıcaklıklarının birimi</translation>
+    </message>
+    <message>
+      <location line="-931"/>
+      <location line="+7"/>
+      <location line="+262"/>
+      <location line="+1789"/>
+      <source>Weather</source>
+      <translation>Hava durumu</translation>
+    </message>
+    <message>
+      <location line="-2053"/>
+      <source>Location</source>
+      <translation>Konum</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Set the weather location</source>
+      <translation>Hava durumu konumunu ayarla</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Shown</source>
+      <translation>Gösterilen</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Number of workspaces displayed</source>
+      <translation>Gösterilen çalışma alanı sayısı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+1923"/>
+      <location line="+195"/>
+      <source>Workspaces</source>
+      <translation>Çalışma alanları</translation>
+    </message>
+    <message>
+      <location line="-2171"/>
+      <source>Active indicator</source>
+      <translation>Etkin göstergesi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Active trail</source>
+      <translation>Etkin izi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Occupied background</source>
+      <translation>Dolu arka planı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Indicator style</source>
+      <translation>Gösterge stili</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Draw each workspace as a material shape or as its number</source>
+      <translation>Her çalışma alanını bir malzeme şekli veya numarası olarak çiz</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show windows</source>
+      <translation>Pencereleri göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show icons of open windows on each workspace</source>
+      <translation>Her çalışma alanındaki açık pencerelerin simgelerini gösterir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show unoccupied</source>
+      <translation>Boş olanları göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show workspaces that are inactive and empty</source>
+      <translation>İnaktif ve boş çalışma alanlarını göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Windows on special workspaces</source>
+      <translation>Özel çalışma alanlarındaki pencereler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Max window icons</source>
+      <translation>En fazla pencere simgesi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Per monitor</source>
+      <translation>Monitöre göre</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hide workspaces not on the current monitor</source>
+      <translation>Geçerli monitörde olmayan çalışma alanlarını gizle</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <location line="+1595"/>
+      <source>Discoverable</source>
+      <translation>Keşfedilebilir</translation>
+    </message>
+    <message>
+      <location line="-1594"/>
+      <source>Allow nearby devices to find this one</source>
+      <translation>Yakındaki aygıtların bunu bulmasına izin ver</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Pairable</source>
+      <translation>Eşleştirilebilir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Allow nearby devices to pair with this one</source>
+      <translation>Yakındaki aygıtların bununla eşleşmesine izin ver</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+607"/>
+      <source>Name</source>
+      <translation>Ad</translation>
+    </message>
+    <message>
+      <location line="-606"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <source>Calendar</source>
+      <translation>Takvim</translation>
+    </message>
+    <message>
+      <location line="-8"/>
+      <source>iCal address</source>
+      <translation>iCal adresi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Look ahead</source>
+      <translation>Önce bak</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How far the agenda and the calendar popout look for events</source>
+      <translation>Ajanda ve takvim açılırının etkinlikleri ne kadar ileriye bakacağını belirler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Default clipboard</source>
+      <translation>Varsayılan panoya</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Which clipboard panel Meta+V opens</source>
+      <translation>Meta+V&apos;nin açtığı panoya paneli</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Clipboard</source>
+      <translation>Panoya Kopyala</translation>
+    </message>
+    <message>
+      <location line="-16"/>
+      <source>Bar status icon</source>
+      <translation>Çubuk durum simgesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the clipboard icon in the bar status pill</source>
+      <translation>Çubuk durum pillinde panoya simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Max clipboard entries</source>
+      <translation>Maksimum panoya girişleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Number of copied items kept in history</source>
+      <translation>Tarihçede saklanan kopyalanan öğe sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Confirm clear</source>
+      <translation>Temizlemeyi onayla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Ask before clearing the clipboard history</source>
+      <translation>Panoya geçmişini temizlemeden önce sor</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+272"/>
+      <location line="+542"/>
+      <location line="+519"/>
+      <location line="+328"/>
+      <location line="+21"/>
+      <location line="+583"/>
+      <source>Enabled</source>
+      <translation>Etkin</translation>
+    </message>
+    <message>
+      <location line="-2264"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>Dashboard</source>
+      <translation>Panel</translation>
+    </message>
+    <message>
+      <location line="-132"/>
+      <location line="+873"/>
+      <location line="+503"/>
+      <location line="+27"/>
+      <location line="+280"/>
+      <location line="+294"/>
+      <location line="+288"/>
+      <source>Show on hover</source>
+      <translation>Üzerine gelince göster</translation>
+    </message>
+    <message>
+      <location line="-2264"/>
+      <location line="+873"/>
+      <location line="+1392"/>
+      <source>Reveal when the cursor reaches the screen edge</source>
+      <translation>İmleç ekran kenarına ulaşınca göster</translation>
+    </message>
+    <message>
+      <location line="-2259"/>
+      <location line="+920"/>
+      <location line="+1345"/>
+      <source>Hover trigger depth</source>
+      <translation>Üzerine gelme tetikleyici derinliği</translation>
+    </message>
+    <message>
+      <location line="-2264"/>
+      <source>Distance in from the screen edge that opens the dashboard</source>
+      <translation>Paneli açan, ekran kenarından itibaren uzaklık</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+920"/>
+      <location line="+1345"/>
+      <source>Hover trigger width</source>
+      <translation>Üzerine gelme tetikleyici genişliği</translation>
+    </message>
+    <message>
+      <location line="-2264"/>
+      <source>How much of the top edge opens the dashboard, as a percentage of its width</source>
+      <translation>Üst kenarın ne kadarının paneli açacağı, genişliğinin yüzdesi olarak</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+456"/>
+      <location line="+464"/>
+      <location line="+476"/>
+      <location line="+280"/>
+      <location line="+589"/>
+      <source>Drag threshold</source>
+      <translation>Sürükleme eşiği</translation>
+    </message>
+    <message>
+      <location line="-2264"/>
+      <source>Pixels dragged before the dashboard opens</source>
+      <translation>Panel açılmadan önce sürüklenecek piksel miktarı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable Tab</source>
+      <translation>Sekmeyi etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1027"/>
+      <source>Profile picture shape</source>
+      <translation>Profil fotoğrafı şekli</translation>
+    </message>
+    <message>
+      <location line="-1021"/>
+      <source>Show clock seconds</source>
+      <translation>Saat saniyelerini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Media player flair</source>
+      <translation>Medya oynatıcı şıklığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Recolor custom media</source>
+      <translation>Özel medyayı yeniden boyutlandır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Media file</source>
+      <translation>Medya dosyası</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Welcome message</source>
+      <translation>Karşılama mesajı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Glow opacity</source>
+      <translation>Işıltı opaklığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Update interval</source>
+      <translation>Güncelleme aralığı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Milliseconds</source>
+      <translation>Milisaniye</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <location line="+1523"/>
+      <source>GPU</source>
+      <translation>Ekran kartı</translation>
+    </message>
+    <message>
+      <location line="-1517"/>
+      <source>CPU</source>
+      <translation>İşlemci</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Memory</source>
+      <translation>Bellek</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1679"/>
+      <source>Storage</source>
+      <translation>Depolama</translation>
+    </message>
+    <message>
+      <location line="-1661"/>
+      <source>Notes</source>
+      <translation>Notlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Terminal</source>
+      <translation>Uçbirim</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Invert colors</source>
+      <translation>Renkleri ters çevir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Desktop Addons</source>
+      <translation>Masaüstü Eklentileri</translation>
+    </message>
+    <message>
+      <location line="-69"/>
+      <location line="+292"/>
+      <source>Alignment</source>
+      <translation>Hizalama</translation>
+    </message>
+    <message>
+      <location line="-286"/>
+      <source>Auto-hide lyrics</source>
+      <translation>Şarkı sözlerini otomatik gizle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hide lyrics when a window is open</source>
+      <translation>Bir pencere açıkken şarkı sözlerini gizler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable Visualizer</source>
+      <translation>Görselleştiriciyi etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Music visualizer style</source>
+      <translation>Müzik görselleştirici stili</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Center gap</source>
+      <translation>Merkez boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Space left between the two halves of the visualizer</source>
+      <translation>Görselleştiricinin iki yarısı arasındaki boşluk</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Engine</source>
+      <translation>Motor</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Choose which visualizer renderer to use</source>
+      <translation>Hangi görselleştirici rendercisinin kullanılacağını seç</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Profile</source>
+      <translation>Profil</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Visualizer layout and style preset</source>
+      <translation>Görselleştirici düzeni ve stil önayar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Auto-hide visualizer</source>
+      <translation>Görselleştiriciyi otomatik gizle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hide visualizer when a window is maximized on active workspace</source>
+      <translation>Aktif çalışma alanında bir pencere büyütüldüğünde görselleştiriciyi gizle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Hide on all monitors</source>
+      <translation>Tüm ekranlarda gizle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Also hide on all other monitors if disabled by a window</source>
+      <translation>Bir pencere tarafından kapatıldığında diğer tüm ekranlarda da gizler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable music snowfall</source>
+      <translation>Müzik kar tanelerini etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show falling particles on the desktop while music is playing</source>
+      <translation>Müzik çalarken masaüstünde düşen parçacıkları göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Auto-hide media shapes</source>
+      <translation>Medya şekillerini otomatik gizle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hide media shapes when a window is open</source>
+      <translation>Bir pencere açıkken medya şekillerini gizle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable Quickshell desktop</source>
+      <translation>Quickshell masaüstünü devre dışı bırak</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Turn off desktop icons, widgets and the wallpaper so Plasma&apos;s own desktop takes over</source>
+      <translation>Masaüstü simgelerini, widget&apos;ları ve duvar kağıdını kapat, böylece Plasma&apos;nın kendi masaüstü devralır</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Desktop</source>
+      <translation>Masaüstü</translation>
+    </message>
+    <message>
+      <location line="-37"/>
+      <source>Show desktop icons</source>
+      <translation>Masaüstü simgelerini göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Enable icons for Caelestia desktop</source>
+      <translation>Caelestia masaüstü için simgeleri etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Material You icons</source>
+      <translation>Material You simgeleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Override the KDE icon theme for desktop icons only</source>
+      <translation>Masaüstü simgeleri için KDE simge temasını geçersiz kıl</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Vibrant Icons</source>
+      <translation>Canlı Simgeler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Sets icon saturation to the Icon Vibrancy slider below</source>
+      <translation>Simgelerin doygunluğunu aşağıdaki Simge Canlılığı kaydırıcısına ayarlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Icon Vibrancy</source>
+      <translation>Simge Canlılığı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Saturation level of vibrant Material You icons</source>
+      <translation>Canlı Material You simgelerinin doygunluk seviyesi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Desktop icon size</source>
+      <translation>Masaüstü simgesi boyutu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Ctrl+scroll on the desktop also changes it</source>
+      <translation>Masaüstünde Ctrl+kaydırma da değiştirir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Arrange icons automatically</source>
+      <translation>Simgeleri otomatik olarak düzenle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep desktop icons packed; dragging one reorders the rest</source>
+      <translation>Masaüstü simgelerini sıkıştırılmış tut; birini sürüklemek diğerlerini yeniden sıralar</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Displays</source>
+      <translation>Ekranlar</translation>
+    </message>
+    <message>
+      <location line="-36"/>
+      <source>Resolution &amp; refresh rate</source>
+      <translation>Çözünürlük ve yenileme hızı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Scale</source>
+      <translation>Ölçek</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How large everything is drawn</source>
+      <translation>Her şeyin boyutu nasıl çiziliyor</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Rotation</source>
+      <translation>Döndürme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Turn the picture to match how the screen stands</source>
+      <translation>Ekranın duruşuna uymak için resmi döndür</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>HDR</source>
+      <translation>HDR</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>High dynamic range, and the wide color gamut that goes with it</source>
+      <translation>Yüksek dinamik aralık ve buna eşlik eden geniş renk gamı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Mouse &amp; touchpad</source>
+      <translation>Fare &amp; dokunmatik panel</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Speed, tap to click, natural scrolling</source>
+      <translation>Hız, tıklamak için dokun, doğal kaydırma</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Keyboard</source>
+      <translation>Klavye</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Repeat rate, layouts, advanced settings</source>
+      <translation>Tekrar hızı, düzenler, gelişmiş ayarlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Window grouping</source>
+      <translation>Pencere gruplaması</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1491"/>
+      <source>Filter by current desktop</source>
+      <translation>Mevcut masaüstüne göre filtrele</translation>
+    </message>
+    <message>
+      <location line="-1485"/>
+      <source>Show apps from all monitors</source>
+      <translation>Tüm monitörlerden uygulamaları göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Preview on hover</source>
+      <translation>Fare üzerine geldiğinde önizleme</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1480"/>
+      <source>Preview window on desktop</source>
+      <translation>Masaüstünde pencere önizlemesi</translation>
+    </message>
+    <message>
+      <location line="-1474"/>
+      <source>Icon size</source>
+      <translation>Simge boyutu</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show app launcher icon</source>
+      <translation>Uygulama başlatıcı simgesini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Icon magnification on hover</source>
+      <translation>Fare üzerine geldiğinde simge büyütme</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Maximum magnification</source>
+      <translation>Maksimum büyütme</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Launch animation style</source>
+      <translation>Başlatma animasyonu stili</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Running indicator style</source>
+      <translation>Çalışan gösterge stili</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show unread badges</source>
+      <translation>Okunmamış rozetleri göster</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Show labels</source>
+      <translation>Etiketleri göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Label size</source>
+      <translation>Etiket boyutu</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Fixed label width</source>
+      <translation>Sabit etiket genişliği</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Label width</source>
+      <translation>Etiket genişliği</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Maximum label width</source>
+      <translation>Maksimum etiket genişliği</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Sync pinned apps</source>
+      <translation>Sabitlenmiş uygulamaları senkronize et</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Share the same pinned applications list between Dock Panel and Bar Dock</source>
+      <translation>Dock Panel ve Bar Dock arasında aynı sabitlenmiş uygulama listesini paylaş</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1542"/>
+      <source>Screen edge</source>
+      <translation>Ekran kenarı</translation>
+    </message>
+    <message>
+      <location line="-1541"/>
+      <source>Position of the floating dock on the screen</source>
+      <translation>Ekranda kayan dock&apos;un konumu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Dock panel settings</source>
+      <translation>Dock panel ayarları</translation>
+    </message>
+    <message>
+      <location line="-99"/>
+      <source>Placement along the chosen screen edge</source>
+      <translation>Seçilen ekran kenarı boyunca yerleşim</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Always visible</source>
+      <translation>Her zaman görünür</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep the dock visible on screen at all times instead of auto-hiding</source>
+      <translation>Dock&apos;u otomatik gizleme yerine her zaman ekran üzerinde görünür tut</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Intelligent auto-hide</source>
+      <translation>Akıllı otomatik gizleme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Only hide the dock when an open window overlaps its area</source>
+      <translation>Sadece bir açık pencere alanını kapladığında dock&apos;u gizle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1507"/>
+      <source>Dodge focused window only</source>
+      <translation>Yalnızca odaklı pencereden kaç</translation>
+    </message>
+    <message>
+      <location line="-1506"/>
+      <source>Only hide when the focused window overlaps the dock</source>
+      <translation>Odaklanmış pencere dock&apos;u kapladığında gizle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Reveal on mouse hover</source>
+      <translation>Fareyle üzerine gelince göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the auto-hidden dock when hovering over the screen edge</source>
+      <translation>Ekran kenarının üzerine gelindiğinde otomatik gizlenmiş dock&apos;u göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Hover reveal delay</source>
+      <translation>Fareyle üzerine gelince gösterme gecikmesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Milliseconds to wait before revealing the hidden dock on mouse hover</source>
+      <translation>Fareyle üzerine gelince gizli dock&apos;u göstermek için bekleme milisaniye</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Pixels dragged across the edge before the dock reveals or hides</source>
+      <translation>Dock&apos;un gösterilmesi veya gizlenmesi öncesinde kenardan sürüklenen piksel sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Reserve screen space</source>
+      <translation>Ekran alanı ayır</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep maximized windows out of the dock&apos;s area</source>
+      <translation>Maksimize edilmiş pencereleri dock alanının dışında tut</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1445"/>
+      <source>Island mode</source>
+      <translation>Ada modu</translation>
+    </message>
+    <message>
+      <location line="-1444"/>
+      <source>Detach the dock from screen edges into a floating island pill</source>
+      <translation>Dock&apos;u ekran kenarlarından ayrıştırarak kayan ada tabletine dönüştür</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Fixed length</source>
+      <translation>Sabit uzunluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Set a fixed panel length instead of sizing automatically to content</source>
+      <translation>Panel uzunluğunu otomatik olarak değil, sabit bir uzunlukta ayarla</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Length percentage</source>
+      <translation>Uzunluk yüzdesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Length of the dock as a percentage of the screen edge</source>
+      <translation>Dock uzunluğu, ekran kenarının yüzdesi olarak</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Dock size</source>
+      <translation>Dock boyutu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Thickness of the dock</source>
+      <translation>Dock kalınlığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Floating distance</source>
+      <translation>Yüzen mesafe</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Gap between the dock pill and the screen edge</source>
+      <translation>Dock pill ile ekran kenarı arasındaki boşluk</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Inner padding</source>
+      <translation>İç dolgu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Padding around icons inside the dock container</source>
+      <translation>Dock kapsayıcısı içindeki simgeler etrafındaki dolgu</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Item spacing</source>
+      <translation>Öğeler arası boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Distance between adjacent icons</source>
+      <translation>Komşu simgeler arasındaki mesafe</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Focus sessions</source>
+      <translation>Odak oturumları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Turn notifications off by themselves on a schedule</source>
+      <translation>Bildirimleri kendi kendine bir takvimde kapat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+752"/>
+      <source>Focus Sessions</source>
+      <translation>Odak Oturumları</translation>
+    </message>
+    <message>
+      <location line="-760"/>
+      <source>Follow the calendar</source>
+      <translation>Takvimi izle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Start a session while a calendar event is running</source>
+      <translation>Takvim etkinliği çalışırken bir oturum başlat</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Enable automatically</source>
+      <translation>Otomatik olarak etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Turn on game mode when a target window is focused or running</source>
+      <translation>Bir hedef pencere odaklandığında veya çalışırken oyun kipini açar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>Game Mode</source>
+      <translation>Oyun Modu</translation>
+    </message>
+    <message>
+      <location line="-56"/>
+      <source>Target windows</source>
+      <translation>Hedef pencereler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Add or remove auto-enable targets</source>
+      <translation>Otomatik etkinleştirme hedeflerini ekleyin veya kaldırın</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable animations</source>
+      <translation>Animasyonları kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable blur</source>
+      <translation>Bulanıklığı kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable gaps and rounding</source>
+      <translation>Boşlukları ve yuvarlatmayı kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable shadows</source>
+      <translation>Gölgeleri kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable window transparency</source>
+      <translation>Pencere şeffaflığını kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable shell transparency</source>
+      <translation>Kabuk şeffaflığını kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable toast notifications transparency</source>
+      <translation>Bildirim balonu şeffaflığını kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable desktop lyrics</source>
+      <translation>Masaüstü şarkı sözlerini kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable visualizer</source>
+      <translation>Görselleştiriciyi kapat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1"/>
+      <location line="+533"/>
+      <source>Hotspot</source>
+      <translation>Hotspot</translation>
+    </message>
+    <message>
+      <location line="-528"/>
+      <location line="+2"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Window Tiling</source>
+      <translation>Pencere Döşeme</translation>
+    </message>
+    <message>
+      <location line="-134"/>
+      <source>Automatically tile windows using Krohnkite</source>
+      <translation>Pencereleri Krohnkite ile otomatik olarak döşe</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Switch Layout</source>
+      <translation>Düzeni Değiştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Triggers the KWin shortcut to switch layout</source>
+      <translation>Düzen değiştirmek için KWin kısayolunu tetikler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Magic lamp minimize</source>
+      <translation>Büyülü lamba simgeleme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Enable the magic lamp effect when minimizing windows</source>
+      <translation>Pencereleri küçültürken büyülü lamba etkisini etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Gap between windows</source>
+      <translation>Pencereler arasındaki boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Space between tiled windows</source>
+      <translation>Döşenmiş pencereler arasındaki boşluk</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Top Gap</source>
+      <translation>Üst Boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Distance from the top screen edge</source>
+      <translation>Ekranın üst kenarına olan uzaklık</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Bottom Gap</source>
+      <translation>Alt Boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Distance from the bottom screen edge</source>
+      <translation>Ekranın alt kenarına olan uzaklık</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Left Gap</source>
+      <translation>Sol Boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Distance from the left screen edge</source>
+      <translation>Ekranın sol kenarına olan uzaklık</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Right Gap</source>
+      <translation>Sağ Boşluk</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Distance from the right screen edge</source>
+      <translation>Ekranın sağ kenarına olan uzaklık</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Binary Tree</source>
+      <translation>İkili Ağaç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Splits the screen in half recursively</source>
+      <translation>Ekranı özyinelemeli olarak ikiye böler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Floating</source>
+      <translation>Yüzen</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Windows are placed freely, without tiling</source>
+      <translation>Pencereler döşenmeden serbestçe yerleştirilir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Monocle</source>
+      <translation>Monocle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Displays one window maximized at a time</source>
+      <translation>Aynı anda tek bir pencereyi ekranı kaplamış olarak gösterir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Quarter</source>
+      <translation>Dörtlü</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Tiles windows into four equal quarters</source>
+      <translation>Pencereleri eşit dört çeyreğe döşer</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Spiral</source>
+      <translation>Spiral</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Tiles windows in an inward-spiraling pattern</source>
+      <translation>Pencereleri içe doğru sarmal bir düzende döşer</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Spread</source>
+      <translation>Yayıl</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Evenly spreads all windows across the screen</source>
+      <translation>Tüm pencereleri ekrana eşit olarak yayar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Stacked</source>
+      <translation>Yığılmış</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>One main window with the rest stacked below or beside</source>
+      <translation>Bir ana pencere, geri kalanlar altında veya yanında yığılı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Stair</source>
+      <translation>Merdiven</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Tiles windows descending like a staircase</source>
+      <translation>Pencereleri merdiven gibi aşağı doğru döşer</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Three Column</source>
+      <translation>Üç Sütun</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Splits the screen into three vertical columns</source>
+      <translation>Ekranı üç dikey sütuna böler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Tile</source>
+      <translation>Tahta</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Standard master and stack tiling layout</source>
+      <translation>Standart ana pencere ve yığın döşeme düzeni</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Cascade</source>
+      <translation>Şelale</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Windows overlap sequentially like a waterfall</source>
+      <translation>Pencereler şelale gibi sırayla üst üste biner</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Columns</source>
+      <translation>Sütunlar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Splits the screen into equal vertical columns</source>
+      <translation>Ekranı eşit dikey sütunlara böler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Shell language</source>
+      <translation>Kabuk dili</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Language &amp; Region</source>
+      <translation>Dil &amp; Bölge</translation>
+    </message>
+    <message>
+      <location line="-16"/>
+      <source>System temperatures</source>
+      <translation>Sistem sıcaklıkları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Units for CPU and GPU temperatures</source>
+      <translation>İşlemci ve ekran kartı sıcaklıklarının birimi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Data sizes</source>
+      <translation>Veri boyutları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Units for data sizes and network speeds</source>
+      <translation>Veri boyutları ve ağ hızları için birimler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Clock format</source>
+      <translation>Saat biçimi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How times are shown across the shell</source>
+      <translation>Kabuk genelinde saatlerin nasıl gösterileceği</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>Launcher</source>
+      <translation>Başlatıcı</translation>
+    </message>
+    <message>
+      <location line="-173"/>
+      <source>Open at OS logo</source>
+      <translation>OS logosunda aç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Open the launcher anchored to the OS logo button position</source>
+      <translation>OS logosu düğmesi konumuna sabitlenmiş başlatıcıyı aç</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Launcher style</source>
+      <translation>Başlatıcı stili</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Modern adds an avatar header, sort controls and a power menu at the top</source>
+      <translation>Modern, bir avatar başlığı, sıralama kontrolleri ve üstte bir güç menüsü ekler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Custom avatar</source>
+      <translation>Özel avatar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Reset custom avatar</source>
+      <translation>Özel avatarı sıfırla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Go back to your profile picture</source>
+      <translation>Profil resminize geri dön</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Alternative logo</source>
+      <translation>Alternatif logo</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Use the Caelestia logo or a custom image instead of your distribution&apos;s logo</source>
+      <translation>Dağıtımınızın logosu yerine Caelestia logosunu veya özel bir görseli kullanır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Pick custom logo</source>
+      <translation>Özel logo seç</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>KDE icon</source>
+      <translation>KDE simgesi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Tint custom logo</source>
+      <translation>Özel logoyu renklendir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Apply the Material You accent color to your custom logo</source>
+      <translation>Özel logonuza Material You vurgu rengini uygular</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Logo size</source>
+      <translation>Logo boyutu</translation>
+    </message>
+    <message>
+      <location line="+13"/>
+      <source>Browse apps when search is empty</source>
+      <translation>Arama boşken uygulamalara göz at</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the categorized app grid in the launcher when the search field is empty</source>
+      <translation>Arama alanı boşken başlatıcıda kategorize edilmiş uygulama ızgarasını göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Search the system with KRunner</source>
+      <translation>KRunner ile sistemi ara</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>See system-wide results without typing &gt;search.</source>
+      <translation>&gt;search yazmadan sistem genelinde sonuçları gör</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>App browser layout</source>
+      <translation>Uygulama tarayıcı düzeni</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Default groups apps by category, Simple shows one flat grid, and Compact lists them in rows</source>
+      <translation>Varsayılan, uygulamaları kategoriye göre gruplar, Basit tek düz ızgara gösterir, Compact ise satırlarda listeler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Truncated app names</source>
+      <translation>Kısaltılmış uygulama adları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Tooltip shows the full name on hover, Shrink icon makes room for more lines, and Flip icon turns the tile over</source>
+      <translation>İpucu tam adı gösterir, küçültme simgesi daha fazla satır için yer açar, ve çevirme simgesi döşemeyi ters çevirir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show power menu</source>
+      <translation>Güç menüsünü göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Shutdown, sleep, logout, and restart from the launcher</source>
+      <translation>Çalıştırıcıdan kapanma, uyku, oturumu kapatma ve yeniden başlatma</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Max items shown</source>
+      <translation>Gösterilecek en fazla öge</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Max wallpapers</source>
+      <translation>En fazla duvar kâğıdı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Distance in from the screen edge that opens the launcher</source>
+      <translation>Başlatıcıyı açan, ekran kenarından itibaren uzaklık</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>How much of the bottom edge opens the launcher, as a percentage of its width</source>
+      <translation>Alt kenarın ne kadarının başlatıcıyı açacağı, genişliğinin yüzdesi olarak</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Pixels dragged before the launcher opens</source>
+      <translation>Başlatıcı açılmadan önce sürüklenecek piksel miktarı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+714"/>
+      <source>Vim keybinds</source>
+      <translation>Vim tuş atamaları</translation>
+    </message>
+    <message>
+      <location line="-713"/>
+      <source>Navigate results with Ctrl+hjkl</source>
+      <translation>Sonuçlar arasında Ctrl+hjkl ile gezinin</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable dangerous actions</source>
+      <translation>Tehlikeli eylemleri etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Allow actions that shut down or log out</source>
+      <translation>Bilgisayarı kapatan veya oturumu kapatan eylemlere izin verir</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Actions</source>
+      <translation>Eylemler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Schemes</source>
+      <translation>Şemalar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Variants</source>
+      <translation>Türevler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wallpapers</source>
+      <translation>Duvar kâğıtları</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wallhaven</source>
+      <translation>Wallhaven</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Download wallpapers from Wallhaven</source>
+      <translation>Wallhaven&apos;dan duvar kağıtları indir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Library &amp; Components</source>
+      <translation>Kütüphane &amp; Bileşenler</translation>
+    </message>
+    <message>
+      <location line="-16"/>
+      <source>Online Wallpapers</source>
+      <translation>Çevrimiçi Duvar Kağıtları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Browse and download community wallpapers</source>
+      <translation>Topluluk duvar kağıtlarını gözden geçir ve indir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Tags &amp; Filters</source>
+      <translation>Etiketler &amp; Filtreler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Organize library with custom tags</source>
+      <translation>Özel etiketlerle kütüphaneyi düzenle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Open skwd-wall</source>
+      <translation>skwd-wall&apos;ı aç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Launch the main wallpaper picker interface</source>
+      <translation>Ana duvar kağıdı seçici arayüzünü başlat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Sync with desktop wallpaper</source>
+      <translation>Masaüstü duvar kâğıdıyla eşitle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep the lock screen wallpaper in sync with the desktop wallpaper</source>
+      <translation>Kilit ekranı duvar kâğıdını masaüstü duvar kâğıdıyla eşitlenmiş tutar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Lock Screen</source>
+      <translation>Kilit Ekranı</translation>
+    </message>
+    <message>
+      <location line="-106"/>
+      <source>Lock screen wallpaper</source>
+      <translation>Kilit ekranı duvar kağıdı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Blur wallpaper</source>
+      <translation>Duvar kağıdını bulanıklaştır</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Blur the whole wallpaper instead of only the area behind the widgets</source>
+      <translation>Sadece widgetlerin arkasındaki alanı değil, tüm duvar kağıdını bulanıklaştır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Fingerprint unlock</source>
+      <translation>Parmak iziyle kilit açma</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Allow fingerprint authentication on the lock screen</source>
+      <translation>Kilit ekranında parmak izi doğrulamasına izin verir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Fingerprint attempts</source>
+      <translation>Parmak izi denemesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Tries before falling back to password</source>
+      <translation>Parolaya dönmeden önceki deneme sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Lock screen transitions</source>
+      <translation>Kilit ekranı geçişleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Animate when locking and unlocking</source>
+      <translation>Kilitlenirken ve kilit açılırken animasyon</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Choose the shape of the profile picture on the lock screen</source>
+      <translation>Kilit ekranındaki profil resminin biçimini seçin</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Rotate profile picture shape</source>
+      <translation>Profil resim şekli döndür</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Continuously rotate the profile picture shape</source>
+      <translation>Profil resim şekli sürekli döndür</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Lock on startup</source>
+      <translation>Açılışta kilitle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Lock the session shortly after logging in</source>
+      <translation>Oturum açıldıktan kısa süre sonra kilitler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Hide notifications</source>
+      <translation>Bildirimleri gizle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hide notification previews until you unlock</source>
+      <translation>Kilidi açana dek bildirim önizlemelerini gizler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Recolor logo</source>
+      <translation>Logoyu yeniden renklendir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Tint the lock screen artwork to match the palette</source>
+      <translation>Kilit ekranı görselini palete uyacak şekilde renklendirir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Sleep</source>
+      <translation>Uyku</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show sleep action on the lock screen</source>
+      <translation>Kilit ekranında uyku eylemini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Hibernate</source>
+      <translation>Hazırda beklet</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show hibernate action on the lock screen</source>
+      <translation>Kilit ekranında hibernasyon eylemini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Switch user</source>
+      <translation>Kullanıcı değiştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show switch user action on the lock screen</source>
+      <translation>Kilit ekranında kullanıcı değiştir eylemini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Log out</source>
+      <translation>Çıkış yap</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show log out action on the lock screen</source>
+      <translation>Kilit ekranında oturumu kapat eylemini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Restart</source>
+      <translation>Yeniden Başlat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show restart action on the lock screen</source>
+      <translation>Kilit ekranında yeniden başlat eylemini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Shut down</source>
+      <translation>Kapat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show shut down action on the lock screen</source>
+      <translation>Kilit ekranında kapanış eylemini göster</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Show all networks</source>
+      <translation>Tüm ağları göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Saved networks</source>
+      <translation>Kayıtlı ağlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Add network</source>
+      <translation>Ağ ekle</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>VPN providers</source>
+      <translation>VPN sağlayıcıları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>WireGuard, WARP, NetBird, and Tailscale</source>
+      <translation>WireGuard, WARP, NetBird ve Tailscale</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wi-Fi rescan</source>
+      <translation>Wi‑Fi yeniden tarama</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How often available networks are rescanned (seconds)</source>
+      <translation>Kullanılabilir ağların ne sıklıkta yeniden tarandığını belirtin (saniye)</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Proxy</source>
+      <translation>Proxy</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show popups in fullscreen</source>
+      <translation>Tam ekran pop-up&apos;ları göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Allow notifications over fullscreen apps</source>
+      <translation>Tam ekran uygulamaların üzerinde bildirimlere izin verir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+5"/>
+      <source>Notification Behavior</source>
+      <translation>Bildirim Davranışı</translation>
+    </message>
+    <message>
+      <location line="-91"/>
+      <source>Display on screen</source>
+      <translation>Ekranda göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Which screens show notification popups</source>
+      <translation>Bildirim pop-up&apos;larının gösterileceği ekranlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Popup corner</source>
+      <translation>Pop-up köşesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Where notification popups appear</source>
+      <translation>Bildirim açılır pencerelerinin nerede görüneceği</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Expire automatically</source>
+      <translation>Otomatik olarak kapansın</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Dismiss notifications after their timeout</source>
+      <translation>Bildirimleri zaman aşımından sonra kapatır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Open notifications expanded</source>
+      <translation>Bildirimleri genişletilmiş olarak aç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show notifications expanded by default</source>
+      <translation>Bildirimleri varsayılan olarak genişletilmiş gösterir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Do not disturb while sharing</source>
+      <translation>Paylaşırken rahatsız etmeyin</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Mute notifications while the screen is being shared or recorded</source>
+      <translation>Ekran paylaşıldığında veya kaydedildiğinde bildirimleri sessize al</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Default timeout</source>
+      <translation>Varsayılan zaman aşımı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Seconds before a notification dismisses</source>
+      <translation>Bir bildirim kapanmadan önceki saniye sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Group preview count</source>
+      <translation>Grup önizleme sayısı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Notifications shown before a group collapses</source>
+      <translation>Bir grup katlanmadan önce gösterilen bildirim sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Max popup notifications</source>
+      <translation>En fazla açılır bildirim</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Only the newest popups are shown; the rest stay in the sidebar</source>
+      <translation>Yalnızca en yeni açılır bildirimler gösterilir; geri kalanı kenar çubuğunda kalır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Max stored notifications</source>
+      <translation>En fazla saklanan bildirim</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Older notifications are dropped when the limit is reached</source>
+      <translation>Sınıra ulaşıldığında eski bildirimler silinir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Click to activate</source>
+      <translation>Tıklayınca etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Run the notification action or open its app on click</source>
+      <translation>Tıklamada bildirim eylemini çalıştır veya uygulamasını aç</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Expand threshold</source>
+      <translation>Genişletme eşiği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hover pixels before a docked notification expands</source>
+      <translation>Yerleşik bildirim genişlemeden önce üzerinde gezinilecek piksel</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Fullscreen timeout</source>
+      <translation>Tam ekran zaman aşımı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Milliseconds a notification stays over a fullscreen app</source>
+      <translation>Bildirimin tam ekran uygulamanın üzerinde kalacağı milisaniye</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Clear threshold</source>
+      <translation>Temizleme eşiği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Swipe distance before a notification is dismissed</source>
+      <translation>Bildirim kapatılmadan önce kaydırılacak uzaklık</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Position, timeout, and display behavior</source>
+      <translation>Konum, zaman aşımı ve görüntüleme davranışı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+861"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <source>System toasts</source>
+      <translation>Sistem bildirimleri</translation>
+    </message>
+    <message>
+      <location line="-894"/>
+      <source>Fullscreen behavior, appearance, and sound</source>
+      <translation>Tam ekran davranışı, görünüm ve ses</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+769"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>System toast events</source>
+      <translation>Sistem bildirim olayları</translation>
+    </message>
+    <message>
+      <location line="-846"/>
+      <source>Choose which system changes show a toast</source>
+      <translation>Hangi sistem değişikliklerinin balon göstereceğini seçin</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Design</source>
+      <translation>Tasarım</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Visual style for hardware buttons (volume, brightness)</source>
+      <translation>Donanım düğmeleri için görsel stil (ses, parlaklık)</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>OSD</source>
+      <translation>OSD</translation>
+    </message>
+    <message>
+      <location line="-72"/>
+      <source>Screen placement</source>
+      <translation>Ekran yerleşimi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Where the floating indicator appears</source>
+      <translation>Yüzen göstergenin nerede görüneceği</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Enable on-screen display popups</source>
+      <translation>Ekran görüntüsü açılır pencerelerini etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+713"/>
+      <source>Volume</source>
+      <translation>Ses düzeyi</translation>
+    </message>
+    <message>
+      <location line="-712"/>
+      <source>Show indicator on speaker volume changes</source>
+      <translation>Hoparlör ses seviyesi değişikliklerinde göstergeyi göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Microphone</source>
+      <translation>Mikrofon</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show indicator on microphone volume changes</source>
+      <translation>Mikrofon ses seviyesi değişikliklerinde göstergeyi göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+706"/>
+      <source>Brightness</source>
+      <translation>Parlaklık</translation>
+    </message>
+    <message>
+      <location line="-705"/>
+      <source>Show indicator on display brightness changes</source>
+      <translation>Ekran parlaklığı değişikliklerinde göstergeyi göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show over fullscreen apps</source>
+      <translation>Tam ekran uygulamalar üzerinde göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Display indicator over fullscreen applications</source>
+      <translation>Tam ekran uygulamalar üzerinde gösterge göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Hide delay</source>
+      <translation>Gizleme gecikmesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Seconds before the indicator hides</source>
+      <translation>Göstergenin gizlenmesinden önceki saniye sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Slider animation</source>
+      <translation>Kaydırıcı animasyonu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Animation speed for volume/mic/brightness sliders</source>
+      <translation>Ses/mikrofon/parlaklık kaydırıcıları için animasyon hızı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Reveal the edge drawer when the cursor reaches the screen edge</source>
+      <translation>İmleç ekran kenarına ulaştığında kenar çekmecesini göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Depth</source>
+      <translation>Derinlik</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Distance from the screen edge to trigger the drawer</source>
+      <translation>Çekmeceyi tetiklemek için ekran kenarından mesafe</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Height</source>
+      <translation>Yükseklik</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Portion of the edge that responds to hover</source>
+      <translation>Fareyle üzerine gelindiğinde tepki veren kenar bölümü</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable overview</source>
+      <translation>Genel bakışı etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Overview</source>
+      <translation>Genel bakış</translation>
+    </message>
+    <message>
+      <location line="-107"/>
+      <source>Open overview by hovering a corner instead of dragging</source>
+      <translation>Genel bakışı sürükleyerek değil bir köşeye gelerek açar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Trigger area size</source>
+      <translation>Tetikleyici alan boyutu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Size of the corner activation areas in pixels</source>
+      <translation>Köşe etkinleştirme alanlarının piksel cinsinden boyutu</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Distance to drag from corner to open overview</source>
+      <translation>Genel bakışı açmak için köşeden sürüklenecek uzaklık</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Top-Left corner</source>
+      <translation>Sol üst köşe</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Top-Right corner</source>
+      <translation>Sağ üst köşe</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Bottom-Left corner</source>
+      <translation>Sol alt köşe</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Bottom-Right corner</source>
+      <translation>Sağ alt köşe</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Window layout style</source>
+      <translation>Pencere düzeni biçimi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How window previews are arranged</source>
+      <translation>Pencere önizlemelerinin nasıl düzenleneceği</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Disable wallpaper blur</source>
+      <translation>Duvar kâğıdı bulanıklığını kapat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Do not blur the background wallpaper when opening overview</source>
+      <translation>Genel bakış açılırken arka plan duvar kâğıdını bulanıklaştırmaz</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable overview blur</source>
+      <translation>Genel bakış bulanıklığını etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Blur the overview wallpaper</source>
+      <translation>Genel bakış duvar kağıdını bulanıklaştır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Ambient color mode</source>
+      <translation>Ortam renk modu</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Ambient glow opacity</source>
+      <translation>Ortam ışıltısı opaklığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Animation easing type</source>
+      <translation>Animasyon yumuşatma türü</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Choose the easing curve for overview animations</source>
+      <translation>Genel bakış animasyonları için yumuşatma eğrisini seçin</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Base duration</source>
+      <translation>Temel süre</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Base duration for overview opening/closing in milliseconds</source>
+      <translation>Genel bakışın açılma/kapanma temel süresi (milisaniye)</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Blob scale speed</source>
+      <translation>Damla ölçek hızı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Scaling speed modifier for background blobs</source>
+      <translation>Arka plan damlaları için ölçekleme hızı çarpanı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wallpaper fade speed</source>
+      <translation>Duvar kâğıdı solma hızı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Fade speed modifier for the wallpaper</source>
+      <translation>Duvar kâğıdı için solma hızı çarpanı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Grid fade speed</source>
+      <translation>Izgara solma hızı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How fast the window grid fades</source>
+      <translation>Pencere ızgarasının ne kadar hızlı solacağı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Git URL</source>
+      <translation>Git URL</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+770"/>
+      <source>Quick Share</source>
+      <translation>Hızlı Paylaşım</translation>
+    </message>
+    <message>
+      <location line="-778"/>
+      <source>Advertise this machine so nearby devices can send to it</source>
+      <translation>Bu makineyi tanıt, yakın cihazların ona göndermesini sağla</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Start automatically</source>
+      <translation>Otomatik başlat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Turn Quick Share on when the shell starts</source>
+      <translation>Kabuk başlatıldığında Quick Share&apos;i aç</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Lyrics backend</source>
+      <translation>Şarkı sözü arka ucu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Source used to fetch synced lyrics</source>
+      <translation>Eşzamanlı şarkı sözlerini almak için kullanılan kaynak</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>System Services</source>
+      <translation>Sistem Hizmetleri</translation>
+    </message>
+    <message>
+      <location line="-101"/>
+      <source>Romanize lyrics</source>
+      <translation>Şarkı sözlerini Roma harflerine çevir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Use Latin letters for Hindi lyrics (approximate; requires ICU)</source>
+      <translation>Hint şarkı sözleri için Latin harfleri kullan (yaklaşık; ICU gerektirir)</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Default player</source>
+      <translation>Varsayılan oynatıcı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Preferred media player when several are open</source>
+      <translation>Birden çok oynatıcı açıkken yeğlenen ortam oynatıcı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Volume step</source>
+      <translation>Ses düzeyi adımı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Amount the volume changes per scroll (%)</source>
+      <translation>Her kaydırmada ses düzeyinin değişme miktarı (%)</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Brightness step</source>
+      <translation>Parlaklık adımı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Amount the brightness changes per scroll (%)</source>
+      <translation>Her kaydırmada parlaklığın değişme miktarı (%)</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Max volume</source>
+      <translation>En yüksek ses düzeyi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Upper limit for output volume (%)</source>
+      <translation>Çıkış ses düzeyinin üst sınırı (%)</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Alarm sound</source>
+      <translation>Alarm sesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Played when a timer or focus phase ends</source>
+      <translation>Bir zamanlayıcı veya odak aşaması bittiğinde çalınır</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Broadcast your status to Vesktop</source>
+      <translation>Durumunuzu Vesktop&apos;a yayınlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Visualizer bars</source>
+      <translation>Görselleştirici çubukları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Number of bars in the audio visualizers</source>
+      <translation>Ses görselleştiricilerindeki çubuk sayısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Visualizer input</source>
+      <translation>Görselleştirici girişi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Audio the visualizers react to</source>
+      <translation>Görselleştiricilerin tepki verdiği ses</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Calendars &amp; agenda</source>
+      <translation>Takvimler ve ajanda</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Printers</source>
+      <translation>Yazıcılar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>On-screen keyboard</source>
+      <translation>Ekran klavyesi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>System accessibility</source>
+      <translation>Sistem erişilebilirliği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Screen reader, sticky keys, bounce keys</source>
+      <translation>Ekran okuyucu, yapışkan tuşlar, zıplayan tuşlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>System proxy</source>
+      <translation>Sistem vekili</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Startup applications</source>
+      <translation>Başlangıç uygulamaları</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Show the session (power) menu</source>
+      <translation>Oturum (güç) menüsünü gösterir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Session</source>
+      <translation>Oturum</translation>
+    </message>
+    <message>
+      <location line="-8"/>
+      <source>Navigate the session menu with hjkl</source>
+      <translation>Oturum menüsünde hjkl ile gezinin</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Media speed</source>
+      <translation>Medya hızı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Playback speed multiplier for animated session media</source>
+      <translation>Animasyonlu oturum medyası için oynatma hızı çarpanı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Show the sidebar at the edge of the screen</source>
+      <translation>Kenar ekranında yan paneli göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Sidebar</source>
+      <translation>Kenar çubuğu</translation>
+    </message>
+    <message>
+      <location line="-29"/>
+      <source>Reveal when the pointer reaches the screen edge</source>
+      <translation>İmleç ekran kenarına ulaştığında ortaya çıkar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Hover threshold</source>
+      <translation>Üzerine gelme eşik değeri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Span of the screen edge that opens the sidebar</source>
+      <translation>Yan paneli açan ekran kenarı genişliği</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Pixels dragged before the sidebar opens</source>
+      <translation>Kenar çubuğu açılmadan önce sürüklenecek piksel miktarı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Grab width</source>
+      <translation>Yakalama genişliği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pixels of screen edge reserved for grabbing the sidebar</source>
+      <translation>Kenar çubuğunu yakalamak için ayrılan ekran kenarı pikseli</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Open on</source>
+      <translation>Aç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Tab shown when the sidebar opens</source>
+      <translation>Yan panel açıldığında gösterilen sekme</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Notification volume</source>
+      <translation>Bildirim ses seviyesi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Notification sound</source>
+      <translation>Bildirim sesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Sound played for incoming toasts and alerts</source>
+      <translation>Gelen bildirimler ve uyarılar için çalınan ses</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable sound effects</source>
+      <translation>Ses efektlerini etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Sound effect volume</source>
+      <translation>Ses efekti düzeyi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Camera click</source>
+      <translation>Deklanşör sesi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Volume tick</source>
+      <translation>Ses düzeyi tıkırtısı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Charging started</source>
+      <translation>Şarj başladı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Screen lock</source>
+      <translation>Ekran kilidi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Screen unlock</source>
+      <translation>Ekran kilidi açma</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Low battery</source>
+      <translation>Düşük pil</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Screen recording</source>
+      <translation>Ekran kaydı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Eject</source>
+      <translation>Çıkart</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Window switcher</source>
+      <translation>Pencere değiştirici</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Use Caelestia&apos;s window switcher for Alt+Tab</source>
+      <translation>Alt+Tab için Caelestia&apos;nın pencere değiştiricisini kullan</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Window Switcher</source>
+      <translation>Pencere Değiştirici</translation>
+    </message>
+    <message>
+      <location line="-42"/>
+      <source>Forward</source>
+      <translation>İleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Backward</source>
+      <translation>Geri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Only show windows belonging to the active virtual desktop</source>
+      <translation>Sadece aktif sanal masaüstüne ait pencereleri göster</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Highlight and show the window itself on the workspace while cycling Alt+Tab</source>
+      <translation>Alt+Tab geçişi sırasında pencereyi vurgula ve çalışma alanında göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Layout</source>
+      <translation>Düzen</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Carousel scrolls the previews in one row. Grid arranges them like the overview, so each window keeps its shape and position</source>
+      <translation>Karusel tek satırda önizlemeleri kaydırır. Izgara, her pencereyi şekli ve konumu koruyacak şekilde düzenler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show minimized windows</source>
+      <translation>Küçükleştirilmiş pencereleri göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Include minimized windows in the window switcher</source>
+      <translation>Küçükleştirilmiş pencereleri pencere değiştiricide dahil et</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show windows from all screens</source>
+      <translation>Tüm ekranlardaki pencereleri göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Include windows from all connected monitors</source>
+      <translation>Bağlı tüm monitörlerden pencereleri dahil et</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Indicators, window icons</source>
+      <translation>Göstergeler, pencere simgeleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+109"/>
+      <source>Elements &amp; Modules</source>
+      <translation>Ögeler ve Modüller</translation>
+    </message>
+    <message>
+      <location line="-180"/>
+      <source>Icon, title, popout</source>
+      <translation>Simge, başlık, açılır</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Greeting display, popout</source>
+      <translation>Selamlaşma görüntüsü, açılır</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>System tray icons</source>
+      <translation>Sistem tepsisi simgeleri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Visible indicators</source>
+      <translation>Görünür göstergeler</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Date, icon, background</source>
+      <translation>Tarih, simge, arka plan</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Positioning, recoloring</source>
+      <translation>Konumlandırma, yeniden renklendirme</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Contributions, token setup</source>
+      <translation>Katkılar, belirteç kurulumu</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Media widget, visualizer, volume</source>
+      <translation>Medya bileşeni, görselleştirici, ses seviyesi</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Widget units</source>
+      <translation>Bileşen birimleri</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Widget pill</source>
+      <translation>Bileşen kapsülü</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Indicator visibility, automatic checks</source>
+      <translation>Gösterge görünürlüğü, otomatik denetimler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Persistent</source>
+      <translation>Kalıcı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep the bar visible at all times</source>
+      <translation>Çubuğu her zaman görünür tutar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Taskbar</source>
+      <translation>Görev çubuğu</translation>
+    </message>
+    <message>
+      <location line="-126"/>
+      <source>Detach the bar from screen edges into a floating island pill</source>
+      <translation>Çubuğu ekran kenarlarından ayrıştırarak kayan bir ada kapsülü oluştur</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Widget background opacity</source>
+      <translation>Bileşen arka plan saydamlığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Rounded rectangle widgets</source>
+      <translation>Yuvarlatılmış dikdörtgen bileşenler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Use rounded rectangles instead of pill shapes for bar widget containers</source>
+      <translation>Çubuk bileşen kapsayıcıları için kapsül şekli yerine yuvarlatılmış dikdörtgenler kullan</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Dodge windows</source>
+      <translation>Pencerelerden kaç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Retract the bar while a window covers it, and let windows sit underneath</source>
+      <translation>Bir pencere üzerini kapattığında çubuğu geri çeker ve pencerelerin altında kalmasına izin verir</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Ignore background windows over the bar, and dodge only what you are using</source>
+      <translation>Çubuğun üzerindeki arka plan pencerelerini yok sayar, yalnızca kullandığınızdan kaçar</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Screen edge to place the bar on</source>
+      <translation>Çubuğun yerleştirileceği ekran kenarı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Reveal the bar when the cursor reaches the screen edge</source>
+      <translation>İmleç ekran kenarına ulaştığında çubuğu gösterir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Bar scale</source>
+      <translation>Çubuk ölçeği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Scales taskbar thickness and component sizing</source>
+      <translation>Görev çubuğu kalınlığını ve bileşen boyutlarını ölçekler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Preview scale</source>
+      <translation>Önizleme ölçeği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Scales taskbar hover previews</source>
+      <translation>Görev çubuğu önizlemelerini ölçekler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Live window previews</source>
+      <translation>Canlı pencere önizlemeleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Live thumbnails in hover, overview, and Alt+Tab. Turn this off if screen sharing or the camera in other apps freezes</source>
+      <translation>Canlı küçük resimler, fare üstü, genel görünüm ve Alt+Tab. Ekran paylaşımı veya diğer uygulamalardaki kamera donduruyorsa kapatın</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Scale with bar size</source>
+      <translation>Çubuk boyutuyla ölçekle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Multiply the preview scale with the bar scale</source>
+      <translation>Önizleme ölçeğini çubuk ölçeğiyle çarpar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Font scaling offset</source>
+      <translation>Yazı tipi ölçek kaydırması</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Scales the text size across taskbar popouts</source>
+      <translation>Görev çubuğu açılır pencerelerindeki metin boyutunu ölçekler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Per-element scaling offsets</source>
+      <translation>Öge başına ölçek kaydırmaları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Customize scale and font for each popout type</source>
+      <translation>Her açılır pencere türü için ölçeği ve yazı tipini özelleştirin</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Toggle &amp; Rearrange</source>
+      <translation>Aç/Kapat ve Yeniden Sırala</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Add, remove or reorder components</source>
+      <translation>Bileşen ekleyin, kaldırın veya yeniden sıralayın</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Workspaces, tray, status icons, clock, dock and more</source>
+      <translation>Çalışma alanları, tepsi, durum simgeleri, saat, rıhtım ve daha fazlası</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Scroll over the workspace indicator to switch workspaces</source>
+      <translation>Çalışma alanları arasında geçiş için çalışma alanı göstergesi üzerinde kaydırın</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Scroll on the half of the bar that adjusts volume</source>
+      <translation>Ses ayarlayan çubuğun yarısında kaydır</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Scroll on the half of the bar that adjusts brightness</source>
+      <translation>Parlaklık ayarlayan çubuğun yarısında kaydır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Swap volume and brightness sides</source>
+      <translation>Ses ve parlaklık taraflarını değiştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Put brightness where volume normally scrolls, and volume on the other half</source>
+      <translation>Parlaklığı sesin normalde kaydırdığı yere, sesi diğer yarıya koy</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Charging changes</source>
+      <translation>Şarj değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Game mode changes</source>
+      <translation>Oyun kipi değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Night light changes</source>
+      <translation>Gece ışığı değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Configuration loaded</source>
+      <translation>Yapılandırma yüklendi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Audio output changes</source>
+      <translation>Ses çıkışı değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Audio input changes</source>
+      <translation>Ses girişi değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Caps lock changes</source>
+      <translation>Caps Lock değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Num lock changes</source>
+      <translation>Num Lock değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Keyboard layout changes</source>
+      <translation>Klavye düzeni değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Keyboard layout limit</source>
+      <translation>Klavye düzeni sınırı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Do not disturb changes</source>
+      <translation>Rahatsız etmeyin değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>VPN changes</source>
+      <translation>VPN değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Clipboard changes</source>
+      <translation>Pano değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Show toasts in fullscreen</source>
+      <translation>Tam ekran toastları göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Allow toasts over fullscreen apps</source>
+      <translation>Tam ekran uygulamaların üzerinde bildirim balonlarına izin verir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Visible toasts</source>
+      <translation>Görünür bildirim balonları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Maximum number shown at once</source>
+      <translation>Aynı anda gösterilecek en fazla sayı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Corner</source>
+      <translation>Köşe</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Where the stack grows from. Automatic keeps the current corner</source>
+      <translation>Yığın hangi köşeden büyüyor. Otomatik mevcut köşeyi korur</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Apply transparency and blur</source>
+      <translation>Şeffaflık ve bulanıklık uygula</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Base transparency</source>
+      <translation>Taban şeffaflığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Notification sounds</source>
+      <translation>Bildirim sesleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Volume and sound selector</source>
+      <translation>Ses ve ses seçici</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Font</source>
+      <translation>Yazı tipi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Used by every text style in the shell</source>
+      <translation>Kabukta kullanılan her metin stilinde kullanılır</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <source>Typography</source>
+      <translation>Tipografi</translation>
+    </message>
+    <message>
+      <location line="-28"/>
+      <source>Monospace font</source>
+      <translation>Eş aralıklı yazı tipi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Used by code, terminal previews and fixed width labels</source>
+      <translation>Kod, terminal önizlemeleri ve sabit genişlik etiketlerinde kullanılır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Follow system text size</source>
+      <translation>Sistem metin boyutunu izle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Match the text size set in KDE&apos;s settings</source>
+      <translation>KDE ayarlarında belirlenen metin boyutuyla eşleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Font scale</source>
+      <translation>Yazı tipi ölçeği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Multiplies every text size in the shell</source>
+      <translation>Kabukta her metin boyutunu çarpan</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Spacing scale</source>
+      <translation>Boşluk ölçeği</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Padding scale</source>
+      <translation>İç boşluk ölçeği</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Automatic Updates</source>
+      <translation>Otomatik Güncellemeler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Checked every 30 minutes, and once when the shell starts</source>
+      <translation>Her 30 dakikada bir kontrol edilir, ve kabuk başlatıldığında bir kez</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Update channel</source>
+      <translation>Güncelleme kanalı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>System packages</source>
+      <translation>Sistem paketleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Also notify about distribution and Flatpak updates. Turn off if your system already does</source>
+      <translation>Dağıtım ve Flatpak güncellemeleri hakkında da bildirim gönder. Sisteminiz zaten yapıyorsa kapatın</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Backup folder</source>
+      <translation>Yedek klasörü</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Quick toggle panel</source>
+      <translation>Hızlı geçiş paneli</translation>
+    </message>
+    <message>
+      <location line="-57"/>
+      <source>Distance in from the screen edge that opens the quick toggles</source>
+      <translation>Hızlı anahtarları açan, ekran kenarından itibaren uzaklık</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>How much of that edge opens the quick toggles, as a percentage of their width</source>
+      <translation>O kenarın ne kadarının hızlı anahtarları açacağı, genişliklerinin yüzdesi olarak</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Pixels dragged before the quick toggle opens</source>
+      <translation>Hızlı anahtar açılmadan önce sürüklenecek piksel miktarı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Show the screen capture card</source>
+      <translation>Ekran yakalama kartını göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>GIF Recorder</source>
+      <translation>GIF Kaydedici</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the Record GIF option in the recorder menu</source>
+      <translation>Kaydedici menüsünde GIF Kaydet seçeneğini göster</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Show the Quick Share card while it is enabled</source>
+      <translation>Hızlı Paylaş kartını etkinken göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Quick Toggles</source>
+      <translation>Hızlı Anahtarlar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Show the Quick Toggles card</source>
+      <translation>Hızlı Değiştiriciler kartını göster</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Custom order</source>
+      <translation>Özel sıralama</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Rearrange toggles with drag handles</source>
+      <translation>Sürükle tutma ile değiştiricileri yeniden düzenle</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Toggles per page</source>
+      <translation>Sayfa başına değiştiriciler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Entries shown on each page of the drawer</source>
+      <translation>Çekmece sayfasında gösterilen girişler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wallpaper engine</source>
+      <translation>Duvar kağıdı motoru</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Select which engine renders the desktop wallpaper</source>
+      <translation>Masaüstü duvar kağıdını hangi motorun çizeceğini seçin</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+6"/>
+      <location line="+7"/>
+      <location line="+7"/>
+      <source>Wallpaper Settings</source>
+      <translation>Duvar Kâğıdı Ayarları</translation>
+    </message>
+    <message>
+      <location line="-145"/>
+      <source>General Settings</source>
+      <translation>Genel Ayarlar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Configure wallpaper engine and display options</source>
+      <translation>Duvar kağıdı motorunu ve görüntüleme seçeneklerini yapılandır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wallpaper Mixer</source>
+      <translation>Duvar Kağıdı Karıştırıcı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Blend and layer multiple wallpapers</source>
+      <translation>Birden çok duvar kağıdını karıştır ve katmanla</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Shaders &amp; Effects</source>
+      <translation>Şaderler &amp; Efektler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Post-processing, blur, and visual filters</source>
+      <translation>Post-işleme, bulanıklaştırma ve görsel filtreler</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wallpaper scaling</source>
+      <translation>Duvar kağıdı ölçeklendirme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How the wallpaper image fits the screen</source>
+      <translation>Duvar kağıdı görüntüsünün ekrana nasıl uyduğunu gösterir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Span across screens</source>
+      <translation>Ekranlar arasında yay</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Draw one picture over the whole desktop instead of the same crop on every screen</source>
+      <translation>Her ekranda aynı kesim yerine tüm masaüstü üzerinde tek bir resim çiz</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable per-screen wallpapers</source>
+      <translation>Ekran başına duvar kağıdı etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Give any monitor its own picture and scaling; the others keep the shared wallpaper</source>
+      <translation>Her monitöre kendi resmi ve ölçeklendirmesini ver; diğerleri paylaşılan duvar kağıdını korur</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Scaling</source>
+      <translation>Ölçekleme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How this monitor&apos;s picture fits its screen</source>
+      <translation>Bu monitörün resmi ekrana nasıl uyduğunu gösterir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Reset per-screen wallpapers</source>
+      <translation>Her ekran için duvar kağıdını sıfırla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Use the shared wallpaper on every monitor again</source>
+      <translation>Her monitörde paylaşılan duvar kağıdını tekrar kullan</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Recolor wallpaper</source>
+      <translation>Duvar kağıdını yeniden boyan</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Recolor strength</source>
+      <translation>Boyama gücü</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Pause video wallpapers</source>
+      <translation>Video duvar kağıtlarını duraklat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Enable video audio</source>
+      <translation>Video sesini etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Pause video on fullscreen</source>
+      <translation>Tam ekran olduğunda videoyu duraklat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Pause video on tiled windows</source>
+      <translation>Döşenmiş pencerelerde videoyu duraklat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Pause video on all displays</source>
+      <translation>Tüm ekranlarda videoyu duraklat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Mute video when media plays</source>
+      <translation>Medya çalarken videoyu sessize al</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Playlists &amp; Slideshows</source>
+      <translation>Çalma listeleri ve slayt gösterileri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Manage wallpaper playlists and transition intervals</source>
+      <translation>Duvar kağıdı çalma listelerini ve geçiş aralıklarını yönet</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Schedule &amp; Timers</source>
+      <translation>Planlama ve Zamanlayıcılar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Time-based wallpaper rules and schedules</source>
+      <translation>Zaman tabanlı duvar kağıdı kuralları ve planlamalar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Wallpaper slideshow</source>
+      <translation>Duvar kağıdı slayt gösterisi</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Slideshow interval</source>
+      <translation>Slayt gösterisi aralığı</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Random order</source>
+      <translation>Rastgele sıralama</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>skwd-wall</source>
+      <translation>skwd-wall</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Launch skwd-wall wallpaper changer</source>
+      <translation>skwd-wall duvar kağıdı değiştiriciyi başlat</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Caelestia</source>
+      <translation>Caelestia</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Launch Caelestia wallpaper changer</source>
+      <translation>Caelestia duvar kağıdı değiştiriciyi başlat</translation>
     </message>
   </context>
   <context>
     <name>PasswordPill</name>
     <message>
-      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/PasswordPill.qml" line="+81"/>
-      <source>Loading...</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
+      <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/PasswordPill.qml" line="+95"/>
       <source>Please wait...</source>
-      <translation type="unfinished"/>
+      <translation>Lütfen bekleyin...</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Enter your password</source>
-      <translation type="unfinished"/>
+      <translation>Parolanızı girin</translation>
     </message>
   </context>
   <context>
@@ -11368,7 +17826,7 @@ Now go touch grass</source>
   <context>
     <name>Performance</name>
     <message>
-      <location filename="../modules/dashboard/Performance.qml" line="+42"/>
+      <location filename="../modules/dashboard/Performance.qml" line="+49"/>
       <source>No widgets enabled</source>
       <translation>Etkin bileşen yok</translation>
     </message>
@@ -11378,14 +17836,151 @@ Now go touch grass</source>
       <translation>Bileşenleri panel ayarlarından etkinleştirin</translation>
     </message>
     <message>
-      <location line="+33"/>
+      <location line="+30"/>
+      <source>Overview</source>
+      <translation>Genel bakış</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Processes</source>
+      <translation>Süreçler</translation>
+    </message>
+    <message>
+      <location line="+22"/>
+      <location line="+42"/>
       <source>CPU</source>
       <translation>İşlemci</translation>
     </message>
     <message>
-      <location line="+20"/>
+      <location line="-34"/>
+      <source>Memory</source>
+      <translation>Bellek</translation>
+    </message>
+    <message>
+      <location line="+55"/>
       <source>GPU</source>
       <translation>Ekran kartı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Detecting GPU...</source>
+      <translation>GPU algılanıyor...</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>None</source>
+      <translation>Yok</translation>
+    </message>
+  </context>
+  <context>
+    <name>PerformancePage</name>
+    <message>
+      <location filename="../modules/nexus/pages/wallandstyle/PerformancePage.qml" line="+24"/>
+      <source>Performance</source>
+      <translation>Başarım</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Pick how much of the shell&apos;s visual work stays on. The first preset you apply saves the values you have now, and Restore my settings brings them back.</source>
+      <translation>Kabuk görsel işlerinin ne kadarının kalacağını seçin. Uyguladığınız ilk ön ayar, şu anki değerlerinizi kaydeder ve Ayarlarımı Geri Yükle onları geri getirir.</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Game Mode is on and already controls the compositor&apos;s blur and animations. Turn it off before applying a preset.</source>
+      <translation>Oyun Modu açıktır ve zaten kompozitörün bulanıklığını ve animasyonlarını kontrol eder. Ön ayarı uygulamadan önce kapatın.</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Presets</source>
+      <translation>Ön ayarlar</translation>
+    </message>
+    <message>
+      <location line="+26"/>
+      <source>Your settings</source>
+      <translation>Ayarlarınız</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Restore my settings</source>
+      <translation>Ayarlarımı Geri Yükle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Put back the values from before the preset</source>
+      <translation>Önceden ayar dosyasından önceki değerleri geri koy</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>The values to restore are saved the first time you apply a preset.</source>
+      <translation>Geri yüklenmesi gereken değerler, bir ayar dosyası uyguladığınız ilk kez kaydedilir.</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Apply %1?</source>
+      <translation>Uygula %1?</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1 Your current values are saved first, and Restore my settings brings them back.</source>
+      <translation>%1 Önce mevcut değerleriniz kaydedilir, ve Ayarlarımı Geri Yükle onları geri getirir.</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Apply</source>
+      <translation>Uygula</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Restore my settings?</source>
+      <translation>Ayarlarımı geri yükle?</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>This puts back every effect value from before you applied a preset, including the compositor&apos;s blur and animations.</source>
+      <translation>Bu, bir ayar dosyası uygulamadan önceki her efekt değerini, kompozitörün bulanıklığı ve animasyonları dahil olmak üzere geri koyar.</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Restore</source>
+      <translation>Geri yükle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Cancel</source>
+      <translation>İptal</translation>
+    </message>
+  </context>
+  <context>
+    <name>PerformancePresets</name>
+    <message>
+      <location filename="../services/PerformancePresets.qml" line="+134"/>
+      <source>Quality</source>
+      <translation>Kalite</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Every effect on: transparency, animations, visualizer and the compositor&apos;s blur</source>
+      <translation>Her efekt açık: şeffaflık, animasyonlar, görselleştirici ve kompozitörün bulanıklığı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>This turns on the shell&apos;s transparency, animations, visualizer and the compositor&apos;s blur and animations.</source>
+      <translation>Bu, kabuğun şeffaflığını, animasyonlarını, görselleştiricisini ve kompozitörün bulanıklığını ve animasyonlarını açar.</translation>
+    </message>
+    <message>
+      <location line="+20"/>
+      <source>Performance</source>
+      <translation>Başarım</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Transparency, blur, animations, visualizer and overlay effects off</source>
+      <translation>Şeffaflık, bulanıklık, animasyonlar, görselleştirici ve üst katman efektleri kapalı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>This turns off transparency, blur, animations, the visualizer and the compositor&apos;s effects.</source>
+      <translation>Bu, şeffaflığı, bulanıklığı, animasyonları, görselleştiriciyi ve kompozitörün efektlerini kapatır.</translation>
     </message>
   </context>
   <context>
@@ -11393,55 +17988,55 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/osd/floating/PillOsd.qml" line="+101"/>
       <source>Muted</source>
-      <translation type="unfinished"/>
+      <translation>Sessiz</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>0%</source>
-      <translation type="unfinished"/>
+      <translation>0%</translation>
     </message>
   </context>
   <context>
     <name>Players</name>
     <message>
-      <location filename="../services/Players.qml" line="+252"/>
+      <location filename="../services/Players.qml" line="+298"/>
       <source>Now Playing</source>
       <translation>Şimdi Çalıyor</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>%1 - %2</source>
-      <translation type="unfinished"/>
+      <translation>%1 - %2</translation>
     </message>
     <message>
-      <location line="+37"/>
+      <location line="+71"/>
       <source>Toggle media playback</source>
-      <translation type="unfinished"/>
+      <translation>Medya oynatmayı aç/kapat</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Previous track</source>
-      <translation type="unfinished"/>
+      <translation>Önceki parça</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Next track</source>
-      <translation type="unfinished"/>
+      <translation>Sonraki parça</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Stop media playback</source>
-      <translation type="unfinished"/>
+      <translation>Medya oynatmayı durdur</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Invalid property</source>
-      <translation type="unfinished"/>
+      <translation>Geçersiz özellik</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>No active player</source>
-      <translation type="unfinished"/>
+      <translation>Etkin oynatıcı yok</translation>
     </message>
   </context>
   <context>
@@ -11452,7 +18047,7 @@ Now go touch grass</source>
       <translation>Ayarlar</translation>
     </message>
     <message>
-      <location line="+71"/>
+      <location line="+72"/>
       <source>Done</source>
       <translation>Bitti</translation>
     </message>
@@ -11460,67 +18055,87 @@ Now go touch grass</source>
   <context>
     <name>PluginStore</name>
     <message>
-      <location filename="../services/PluginStore.qml" line="+67"/>
+      <location filename="../services/PluginStore.qml" line="+82"/>
       <source>Plugin update available</source>
-      <translation type="unfinished"/>
+      <translation>Eklenti güncellemesi mevcut</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>1 plugin can be updated</source>
-      <translation type="unfinished"/>
+      <translation>1 eklenti güncellenebilir</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Plugin updates available</source>
-      <translation type="unfinished"/>
+      <translation>Eklenti güncellemeleri mevcut</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>%1 plugins can be updated</source>
-      <translation type="unfinished"/>
+      <translation>%1 eklenti güncellenebilir</translation>
     </message>
     <message>
-      <location line="+153"/>
+      <location line="+245"/>
       <source>Enter a valid git URL</source>
-      <translation type="unfinished"/>
+      <translation>Geçerli bir git URL&apos;si girin</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Cloning plugin...</source>
-      <translation type="unfinished"/>
+      <translation>Eklenti klonlanıyor...</translation>
     </message>
     <message>
       <location line="+27"/>
       <location line="+5"/>
       <source>Install failed</source>
-      <translation type="unfinished"/>
+      <translation>Kurulum başarısız</translation>
     </message>
   </context>
   <context>
     <name>PluginsPage</name>
     <message>
-      <location filename="../modules/nexus/pages/PluginsPage.qml" line="+87"/>
+      <location filename="../modules/nexus/pages/PluginsPage.qml" line="+86"/>
       <source>Plugins</source>
       <translation>Eklentiler</translation>
     </message>
     <message>
-      <location line="+4"/>
+      <location line="+6"/>
+      <source>Updating %1 of %2</source>
+      <translation>%2&apos;nin %1&apos;i güncelleniyor</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Update all (%1)</source>
+      <translation>Tümünü güncelle (%1)</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>Refresh</source>
       <translation>Yenile</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+9"/>
       <source>Restart Shell</source>
       <translation>Kabuğu Yeniden Başlat</translation>
     </message>
     <message>
-      <location line="+43"/>
-      <location line="+369"/>
+      <location line="+42"/>
+      <source>Plugin safe mode is active</source>
+      <translation>Eklenti güvenli modu etkin</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Plugins are not loaded. Disable a problematic plugin, then run caelestia safe-mode off to restore normal operation.</source>
+      <translation>Eklentiler yüklenmemiş. Sorunlu bir eklentiyi devre dışı bırakın, ardından normal çalışmayı geri yüklemek için caelestia safe-mode off çalıştırın.</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <location line="+367"/>
       <source>Installed</source>
       <translation>Kurulu</translation>
     </message>
     <message>
-      <location line="-360"/>
+      <location line="-358"/>
       <source>Store</source>
       <translation>Mağaza</translation>
     </message>
@@ -11530,48 +18145,48 @@ Now go touch grass</source>
       <translation>Değişikliklerin uygulanması için kabuğun yeniden başlatılması gerekir</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+13"/>
       <source>Shell Plugins</source>
       <translation>Kabuk Eklentileri</translation>
     </message>
     <message>
-      <location line="+72"/>
+      <location line="+73"/>
       <source>User Installed</source>
       <translation>Kullanıcı Kurulumu</translation>
     </message>
     <message>
-      <location line="+105"/>
+      <location line="+103"/>
       <source>No plugins installed</source>
       <translation>Kurulu eklenti yok</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+9"/>
       <source>Install from source</source>
-      <translation type="unfinished"/>
+      <translation>Kaynaktan kur</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+5"/>
       <source>Git URL</source>
-      <translation type="unfinished"/>
+      <translation>Git URL</translation>
     </message>
     <message>
-      <location line="+21"/>
-      <source>The repository root must contain metadata.json</source>
-      <translation type="unfinished"/>
+      <location line="+24"/>
+      <source>The repository root must contain metadata.json. A plugin runs inside the shell with the same access as this session.</source>
+      <translation>Depo kökü metadata.json içermelidir. Bir eklenti, bu oturumla aynı erişime sahip kabuk içinde çalışır.</translation>
     </message>
     <message>
       <location line="+7"/>
-      <location line="+91"/>
+      <location line="+90"/>
       <source>Install</source>
       <translation>Kur</translation>
     </message>
     <message>
-      <location line="-52"/>
+      <location line="-50"/>
       <source>Loading store...</source>
       <translation>Mağaza yükleniyor...</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Available Plugins</source>
       <translation>Kullanılabilir Eklentiler</translation>
     </message>
@@ -11607,22 +18222,30 @@ Now go touch grass</source>
     <message>
       <location filename="../modules/bar/popouts/Privacy.qml" line="+26"/>
       <source>Privacy</source>
-      <translation type="unfinished"/>
+      <translation>Gizlilik</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofon</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Video capture</source>
-      <translation type="unfinished"/>
+      <translation>Video yakalama</translation>
     </message>
     <message>
       <location line="+66"/>
       <source>Nothing is using the microphone or capturing the screen.</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofon kullanılıyor veya ekran yakalanmıyor.</translation>
+    </message>
+  </context>
+  <context>
+    <name>ProcessCard</name>
+    <message>
+      <location filename="../modules/dashboard/performance/ProcessCard.qml" line="+56"/>
+      <source>Collecting data...</source>
+      <translation>Veriler toplanıyor...</translation>
     </message>
   </context>
   <context>
@@ -11630,152 +18253,93 @@ Now go touch grass</source>
     <message>
       <location filename="../services/Proxy.qml" line="+21"/>
       <source>Manual, no address set</source>
-      <translation type="unfinished"/>
+      <translation>Manuel, adres ayarlanmadı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Automatic script</source>
-      <translation type="unfinished"/>
+      <translation>Otomatik betik</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Off</source>
-      <translation type="unfinished"/>
+      <translation>Kapalı</translation>
     </message>
     <message>
       <location line="+51"/>
       <source>The proxy settings could not be written.</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>ProxyPage</name>
-    <message>
-      <location filename="../modules/nexus/pages/network/ProxyPage.qml" line="+16"/>
-      <source>No proxy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>Manual</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>Automatic (PAC script)</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>Detect automatically</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>Use environment variables</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>HTTP proxy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>HTTPS proxy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>FTP proxy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>SOCKS proxy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>No proxy for</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Comma separated hosts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Script address</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Proxy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+21"/>
-      <source>Mode</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>How applications decide where to send requests</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+28"/>
-      <source>Stored in kioslaverc, which KDE applications read: Plasma, Dolphin, Konsole and the rest. Programs started from a shell keep whatever their environment says until they are restarted.</source>
-      <translation type="unfinished"/>
+      <translation>Vekil ayarları yazılamadı.</translation>
     </message>
   </context>
   <context>
     <name>QuickShare</name>
     <message>
-      <location filename="../services/QuickShare.qml" line="+96"/>
+      <location filename="../services/QuickShare.qml" line="+111"/>
+      <source>Sending %1 to %2.
+Check that %3 shows the same code before sending: %4</source>
+      <translation>%1 gönderiliyor %2&apos;ye.
+Göndermeden önce %3&apos;ün aynı kodu gösterdiğini kontrol edin: %4</translation>
+    </message>
+    <message>
+      <location line="+20"/>
       <source>%1 wants to send you %2 (%3)</source>
-      <translation type="unfinished"/>
+      <translation>%1 size %2 göndermek istiyor (%3)</translation>
     </message>
     <message>
-      <location line="+2"/>
+      <location line="+5"/>
       <source>
-PIN: %1</source>
-      <translation type="unfinished"/>
+Check that %1 shows this code before accepting: %2</source>
+      <translation>
+Kabul etmeden önce %1&apos;ün bu kodu gösterdiğini kontrol edin: %2</translation>
     </message>
     <message>
-      <location line="+22"/>
-      <location line="+8"/>
       <location line="+23"/>
-      <location line="+24"/>
+      <location line="+8"/>
+      <location line="+28"/>
+      <location line="+28"/>
+      <location line="+21"/>
       <source>Quick Share</source>
-      <translation type="unfinished"/>
+      <translation>Hızlı Paylaşım</translation>
     </message>
     <message>
-      <location line="-54"/>
+      <location line="-84"/>
       <source>Quick Share needs administrator rights to start Avahi and open the transfer port.</source>
-      <translation type="unfinished"/>
+      <translation>Quick Share, Avahi&apos;yi başlatmak ve transfer portunu açmak için yönetici haklarına ihtiyaç duyar.</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Quick Share could not confirm the transfer port is reachable. Allow port %1 in Settings -&gt; Services -&gt; Quick Share.</source>
-      <translation type="unfinished"/>
+      <translation>Quick Share, transfer portunun erişilebilir olduğunu doğrulayamadı. Ayarlar -&gt; Hizmetler -&gt; Quick Share&apos;de port %1&apos;i izin verin.</translation>
     </message>
     <message>
-      <location line="+19"/>
+      <location line="+24"/>
       <source>Incoming file</source>
-      <translation type="unfinished"/>
+      <translation>Gelen dosya</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Decline</source>
-      <translation type="unfinished"/>
+      <translation>Reddet</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Accept</source>
-      <translation type="unfinished"/>
+      <translation>Kabul et</translation>
+    </message>
+    <message>
+      <location line="+22"/>
+      <source>Confirm the code</source>
+      <translation>Kodu onayla</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Cancel</source>
+      <translation>İptal</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Send</source>
+      <translation>Gönder</translation>
     </message>
   </context>
   <context>
@@ -11783,17 +18347,17 @@ PIN: %1</source>
     <message>
       <location filename="../modules/utilities/QuickShareDeleteModal.qml" line="+35"/>
       <source>Delete file?</source>
-      <translation type="unfinished"/>
+      <translation>Dosya silinsin mi?</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>&apos;%1&apos; will be permanently deleted.</source>
-      <translation type="unfinished"/>
+      <translation>&apos;%1&apos; kalıcı olarak silinecek.</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Delete</source>
-      <translation type="unfinished"/>
+      <translation>Sil</translation>
     </message>
   </context>
   <context>
@@ -11801,32 +18365,32 @@ PIN: %1</source>
     <message>
       <location filename="../modules/utilities/QuickShareDeviceSelector.qml" line="+45"/>
       <source>Send a file</source>
-      <translation type="unfinished"/>
+      <translation>Bir dosya gönder</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Looking for nearby devices that have Quick Share open.</source>
-      <translation type="unfinished"/>
+      <translation>Quick Share açık olan yakın cihazları arıyor.</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Choose a nearby device to send the file to.</source>
-      <translation type="unfinished"/>
+      <translation>Dosyayı göndermek için yakın bir cihaz seçin.</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Nearby devices have to be on the same network, which for a phone means the same Wi-Fi</source>
-      <translation type="unfinished"/>
+      <translation>Yakın cihazlar aynı ağa bağlı olmalı, bu bir telefon için aynı Wi‑Fi anlamına gelir</translation>
     </message>
     <message>
       <location line="+58"/>
       <source>Cancel</source>
-      <translation type="unfinished"/>
+      <translation>İptal</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>Select a file to send</source>
-      <translation type="unfinished"/>
+      <translation>Gönderilecek dosya seçin</translation>
     </message>
   </context>
   <context>
@@ -11834,356 +18398,218 @@ PIN: %1</source>
     <message>
       <location filename="../modules/utilities/cards/QuickShareList.qml" line="+90"/>
       <source>Quick Share</source>
-      <translation type="unfinished"/>
+      <translation>Hızlı Paylaşım</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Disabled</source>
-      <translation type="unfinished"/>
+      <translation>Devre dışı</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Visible to nearby devices</source>
-      <translation type="unfinished"/>
+      <translation>Yakın cihazlara görünür</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Hidden</source>
-      <translation type="unfinished"/>
+      <translation>Gizli</translation>
     </message>
     <message>
       <location line="+37"/>
       <source>Incoming file: %1 from %2</source>
-      <translation type="unfinished"/>
+      <translation>Gelen dosya: %1, %2&apos;dan</translation>
     </message>
     <message>
       <location line="+2"/>
       <source> (PIN %1)</source>
-      <translation type="unfinished"/>
+      <translation>(PIN %1)</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Decline</source>
-      <translation type="unfinished"/>
+      <translation>Reddet</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Accept</source>
-      <translation type="unfinished"/>
+      <translation>Kabul et</translation>
     </message>
     <message>
       <location line="+38"/>
       <source>Recent transfers</source>
-      <translation type="unfinished"/>
+      <translation>Yakın transferler</translation>
     </message>
     <message>
       <location line="+45"/>
       <source>%1 at %2</source>
-      <translation type="unfinished"/>
+      <translation>%1, %2&apos;de</translation>
     </message>
     <message>
       <location line="+96"/>
       <source>No recent transfers</source>
-      <translation type="unfinished"/>
+      <translation>Yakın transfer yok</translation>
     </message>
   </context>
   <context>
     <name>QuickSharePage</name>
     <message>
-      <location filename="../modules/nexus/pages/services/QuickSharePage.qml" line="+12"/>
+      <location filename="../modules/nexus/pages/services/QuickSharePage.qml" line="+13"/>
+      <location line="+13"/>
       <source>Quick Share</source>
-      <translation type="unfinished"/>
+      <translation>Hızlı Paylaşım</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="-3"/>
       <source>Status</source>
-      <translation type="unfinished"/>
+      <translation>Durum</translation>
     </message>
     <message>
-      <location line="+5"/>
-      <source>Enable Quick Share</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
+      <location line="+4"/>
       <source>Listening for nearby devices</source>
-      <translation type="unfinished"/>
+      <translation>Yakındaki cihazlar dinleniyor</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Checking this machine can receive</source>
-      <translation type="unfinished"/>
+      <translation>Bu makinenin alım yapıp yapamayacağı kontrol ediliyor</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Disabled</source>
-      <translation type="unfinished"/>
+      <translation>Devre dışı</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Discoverable</source>
-      <translation type="unfinished"/>
+      <translation>Keşfedilebilir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Advertise this machine so nearby devices can send to it</source>
-      <translation type="unfinished"/>
+      <translation>Bu makineyi tanıt, yakın cihazların ona göndermesini sağla</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Same network</source>
-      <translation type="unfinished"/>
+      <translation>Aynı ağ</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Nearby devices have to be on the same network, which for a phone means the same Wi-Fi</source>
-      <translation type="unfinished"/>
+      <translation>Yakın cihazlar aynı ağa bağlı olmalı, bu bir telefon için aynı Wi‑Fi anlamına gelir</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Setup</source>
+      <translation>Kurulum</translation>
     </message>
     <message>
       <location line="+4"/>
-      <source>Setup</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
       <source>Quick Share setup</source>
-      <translation type="unfinished"/>
+      <translation>Quick Share kurulum</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+9"/>
       <source>Startup</source>
-      <translation type="unfinished"/>
+      <translation>Başlangıç</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+3"/>
       <source>Start automatically</source>
-      <translation type="unfinished"/>
+      <translation>Otomatik başlat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Turn Quick Share on when the shell starts</source>
-      <translation type="unfinished"/>
+      <translation>Kabuk başlatıldığında Quick Share&apos;i aç</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Transfers</source>
-      <translation type="unfinished"/>
+      <translation>Aktarımlar</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Received files</source>
-      <translation type="unfinished"/>
+      <translation>Alınan dosyalar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Saved to your Downloads folder</source>
-      <translation type="unfinished"/>
+      <translation>İndirilenler klasörünüze kaydedildi</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+5"/>
       <source>Clear transfer history</source>
-      <translation type="unfinished"/>
+      <translation>Aktarım geçmişini temizle</translation>
     </message>
     <message numerus="yes">
       <location line="+1"/>
       <source>%n transfer(s) recorded</source>
-      <translation type="unfinished"/>
+      <translation>
+        <numerusform>%n aktarım kaydedildi</numerusform>
+        <numerusform>%n aktarım kaydedildi</numerusform>
+      </translation>
     </message>
   </context>
   <context>
     <name>QuickShareSetup</name>
     <message>
-      <location filename="../services/QuickShareSetup.qml" line="+50"/>
+      <location filename="../services/QuickShareSetup.qml" line="+55"/>
       <source>Avahi and the transfer port are ready</source>
-      <translation type="unfinished"/>
+      <translation>Avahi ve aktarım portu hazır</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>The transfer port could not be confirmed</source>
-      <translation type="unfinished"/>
+      <translation>Aktarım portu doğrulanamadı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Asking the system…</source>
-      <translation type="unfinished"/>
+      <translation>Sistem soruluyor…</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Starts the Avahi daemon and opens the transfer port in the firewall</source>
-      <translation type="unfinished"/>
+      <translation>Avahi daemon&apos;u başlatır ve güvenlik duvarında aktarım portunu açar</translation>
     </message>
     <message>
-      <location line="+25"/>
+      <location line="+20"/>
+      <location line="+16"/>
+      <source>Quick Share&apos;s setup helper is missing; reinstall Caelestia to restore it</source>
+      <translation>Quick Share kurulum yardımcı programı eksik; onu geri yüklemek için Caelestia&apos;yı yeniden kurun</translation>
+    </message>
+    <message>
+      <location line="+5"/>
       <source>Waiting for administrator rights…</source>
-      <translation type="unfinished"/>
+      <translation>Yönetici hakları bekleniyor…</translation>
     </message>
     <message>
       <location line="+36"/>
       <source>Quick Share&apos;s system setup helper could not be run</source>
-      <translation type="unfinished"/>
+      <translation>Quick Share sistem kurulum yardımcı programı çalıştırılamadı</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Setup ran, but the port is still blocked</source>
-      <translation type="unfinished"/>
+      <translation>Kurulum çalıştı, ancak port hala engellendi</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Setup ran; the port cannot be checked again without root</source>
-      <translation type="unfinished"/>
+      <translation>Kurulum çalıştı; port root olmadan tekrar kontrol edilemez</translation>
     </message>
     <message>
-      <location line="+23"/>
+      <location line="+26"/>
       <source>Administrator rights were refused</source>
-      <translation type="unfinished"/>
+      <translation>Yönetici hakları reddedildi</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Setup failed (%1)</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>QuickTogglesPage</name>
-    <message>
-      <location filename="../modules/nexus/pages/utilities/QuickTogglesPage.qml" line="+13"/>
-      <source>Wi-Fi</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Hotspot</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Bluetooth</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>VPN</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Quick Share</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Settings</source>
-      <translation>Ayarlar</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Color Picker</source>
-      <translation>Renk Seçici</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Launcher</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Overview</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Dashboard</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Wallpaper</source>
-      <translation>Duvar kâğıdı</translation>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Microphone</source>
-      <translation>Mikrofon</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Do Not Disturb</source>
-      <translation>Rahatsız Etmeyin</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Game Mode</source>
-      <translation>Oyun Kipi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Pause Wallpaper</source>
-      <translation>Duvar Kâğıdını Duraklat</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Audio Visualiser</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Night Light</source>
-      <translation>Gece Işığı</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>EasyEffects</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Keep Awake</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Restart Shell</source>
-      <translation>Kabuğu Yeniden Başlat</translation>
-    </message>
-    <message>
-      <location line="+36"/>
-      <source>Quick toggles</source>
-      <translation>Hızlı anahtarlar</translation>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Custom order</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Rearrange toggles with drag handles</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+16"/>
-      <source>Toggles per page</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Entries shown on each page of the drawer</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+52"/>
-      <source>Connectivity</source>
-      <translation>Bağlantı</translation>
-    </message>
-    <message>
-      <location line="+17"/>
-      <source>Tools</source>
-      <translation>Araçlar</translation>
-    </message>
-    <message>
-      <location line="+17"/>
-      <source>System</source>
-      <translation>Sistem</translation>
+      <translation>Kurulum başarısız (%1)</translation>
     </message>
   </context>
   <context>
@@ -12191,7 +18617,7 @@ PIN: %1</source>
     <message>
       <location filename="../modules/osd/floating/RadialOsd.qml" line="+60"/>
       <source>MUTED</source>
-      <translation type="unfinished"/>
+      <translation>SUSTURULDU</translation>
     </message>
   </context>
   <context>
@@ -12248,7 +18674,7 @@ PIN: %1</source>
       <translation>Kayıtlar</translation>
     </message>
     <message>
-      <location line="+56"/>
+      <location line="+58"/>
       <source>Recording at %1</source>
       <translation>%1 tarihli kayıt</translation>
     </message>
@@ -12261,17 +18687,17 @@ PIN: %1</source>
   <context>
     <name>RegionSelection</name>
     <message>
-      <location filename="../modules/screenshot/regionSelector/RegionSelection.qml" line="+548"/>
+      <location filename="../modules/screenshot/regionSelector/RegionSelection.qml" line="+549"/>
       <source>Full Screen Screenshot</source>
       <translation>Tam Ekran Görüntüsü</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+14"/>
       <source>Snip selected region (Enter)</source>
       <translation>Seçili bölgeyi kes (Enter)</translation>
     </message>
     <message>
-      <location line="+20"/>
+      <location line="+21"/>
       <source>Clear selection</source>
       <translation>Seçimi temizle</translation>
     </message>
@@ -12286,26 +18712,53 @@ PIN: %1</source>
     <message>
       <location filename="../modules/screenshot/regionSelector/RegionSelector.qml" line="+85"/>
       <source>Takes a screenshot of the selected region</source>
-      <translation type="unfinished"/>
+      <translation>Seçilen bölgenin ekran görüntüsünü alır</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Searches the selected region</source>
-      <translation type="unfinished"/>
+      <translation>Seçilen bölgeyi arar</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Recognizes text in the selected region</source>
-      <translation type="unfinished"/>
+      <translation>Seçilen bölgede metni tanır</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Records the selected region</source>
-      <translation type="unfinished"/>
+      <translation>Seçilen bölgeyi kaydeder</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Records the selected region with sound</source>
+      <translation>Sesli olarak seçilen bölgeyi kaydeder</translation>
+    </message>
+  </context>
+  <context>
+    <name>S:</name>
+    <message>
+      <location filename="../modules/bar/popouts/Battery.qml" line="-188"/>
+      <source/>
+      <comment>charger or thermal warning: the battery cannot draw full power</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../modules/dashboard/performance/BatteryTank.qml" line="-27"/>
+      <source/>
+      <comment>%1 = power draw in watts</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source/>
+      <comment>%1 = battery health percentage</comment>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../modules/dashboard/performance/MemoryCard.qml" line="-1"/>
+      <source/>
+      <comment>%1 = swap used / total, e.g. &quot;1.2 / 16 GiB&quot;</comment>
       <translation type="unfinished"/>
     </message>
   </context>
@@ -12313,8 +18766,8 @@ PIN: %1</source>
     <name>SavedNetworksPage</name>
     <message>
       <location filename="../modules/nexus/pages/network/SavedNetworksPage.qml" line="+16"/>
-      <source>Saved networks</source>
-      <translation>Kayıtlı ağlar</translation>
+      <source>Saved Networks</source>
+      <translation>Kaydedilmiş Ağlar</translation>
     </message>
     <message>
       <location line="+18"/>
@@ -12324,7 +18777,7 @@ PIN: %1</source>
     <message>
       <location line="+48"/>
       <source>%1 (%2)</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2)</translation>
     </message>
     <message>
       <location line="+10"/>
@@ -12343,59 +18796,102 @@ PIN: %1</source>
     </message>
   </context>
   <context>
+    <name>ScreenshotAction</name>
+    <message>
+      <location filename="../modules/screenshot/ScreenshotAction.qml" line="+29"/>
+      <source>Screenshot</source>
+      <translation>Ekran görüntüsü</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Screenshot Captured</source>
+      <translation>Ekran görüntüsü yakalandı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Saved to %1</source>
+      <translation>%1&apos;e kaydedildi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Open</source>
+      <translation>Açık</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Open Folder</source>
+      <translation>Klasör Aç</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Text Recognized</source>
+      <translation>Tanınan Metin</translation>
+    </message>
+  </context>
+  <context>
     <name>ScreenshotList</name>
     <message>
       <location filename="../modules/utilities/cards/ScreenshotList.qml" line="+46"/>
       <source>Screenshots</source>
-      <translation type="unfinished"/>
+      <translation>Ekran Görüntüleri</translation>
     </message>
     <message>
-      <location line="+57"/>
+      <location line="+59"/>
       <source>Screenshot at %1</source>
-      <translation type="unfinished"/>
+      <translation>%1 konumunda ekran görüntüsü</translation>
     </message>
     <message>
       <location line="+42"/>
       <source>Delete this screenshot?</source>
-      <translation type="unfinished"/>
+      <translation>Bu ekran görüntüsü silinsin mi?</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Cancel</source>
-      <translation type="unfinished"/>
+      <translation>İptal</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Delete</source>
-      <translation type="unfinished"/>
+      <translation>Sil</translation>
     </message>
     <message>
       <location line="+100"/>
       <source>No screenshots found</source>
-      <translation type="unfinished"/>
+      <translation>Ekran görüntüsü bulunamadı</translation>
     </message>
   </context>
   <context>
     <name>SearchResults</name>
     <message>
-      <location filename="../modules/nexus/navpane/SearchResults.qml" line="+184"/>
-      <source>in </source>
-      <translation>şu bölgede: </translation>
+      <location filename="../modules/nexus/navpane/SearchResults.qml" line="+70"/>
+      <source>No setting matches &quot;%1&quot;</source>
+      <translation>\&quot;%1\&quot; ile eşleşen ayar yok</translation>
+    </message>
+    <message>
+      <location line="+120"/>
+      <source>in %1 › %2</source>
+      <translation>%1 › %2 içinde</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>in %1</source>
+      <translation>%1 içinde</translation>
     </message>
   </context>
   <context>
     <name>ServicesPage</name>
     <message>
-      <location filename="../modules/nexus/pages/ServicesPage.qml" line="+17"/>
+      <location filename="../modules/nexus/pages/ServicesPage.qml" line="+18"/>
       <location line="+15"/>
-      <location line="+120"/>
+      <location line="+108"/>
       <source>Auto</source>
       <translation>Otomatik</translation>
     </message>
     <message>
-      <location line="-132"/>
+      <location line="-120"/>
       <source>Local</source>
-      <translation type="unfinished"/>
+      <translation>Yerel</translation>
     </message>
     <message>
       <location line="+18"/>
@@ -12410,60 +18906,35 @@ PIN: %1</source>
     <message>
       <location line="+9"/>
       <source>Output</source>
-      <translation type="unfinished"/>
+      <translation>Çıkış</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Input</source>
-      <translation type="unfinished"/>
+      <translation>Giriş</translation>
     </message>
     <message>
-      <location line="+16"/>
-      <source>Services</source>
-      <translation>Hizmetler</translation>
+      <location line="+7"/>
+      <source>Shell chime</source>
+      <translation>Kabuk zil sesi</translation>
     </message>
     <message>
-      <location line="+24"/>
-      <source>Polling</source>
-      <translation>Yoklama</translation>
+      <location line="+4"/>
+      <source>%1 · %2</source>
+      <translation>%1 · %2</translation>
     </message>
     <message>
-      <location line="+5"/>
-      <source>Media refresh</source>
-      <translation>Ortam yenileme</translation>
+      <location line="+14"/>
+      <source>System Services</source>
+      <translation>Sistem Hizmetleri</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>How often the media position updates (ms)</source>
-      <translation>Ortam konumunun ne sıklıkta güncelleneceği (ms)</translation>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>System stats refresh</source>
-      <translation>Sistem istatistikleri yenileme</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>CPU, memory and GPU update interval (seconds)</source>
-      <translation>İşlemci, bellek ve ekran kartı güncelleme aralığı (saniye)</translation>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Wi-Fi rescan</source>
-      <translation>Wi-Fi yeniden tarama</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>How often available networks are rescanned (seconds)</source>
-      <translation>Kullanılabilir ağların ne sıklıkta yeniden taranacağı (saniye)</translation>
-    </message>
-    <message>
-      <location line="+10"/>
+      <location line="+23"/>
       <source>Media &amp; lyrics</source>
       <translation>Ortam ve şarkı sözleri</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Lyrics backend</source>
       <translation>Şarkı sözü arka ucu</translation>
     </message>
@@ -12471,6 +18942,31 @@ PIN: %1</source>
       <location line="+1"/>
       <source>Source used to fetch synced lyrics</source>
       <translation>Eşzamanlı şarkı sözlerini almak için kullanılan kaynak</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Romanize lyrics</source>
+      <translation>Şarkı sözlerini Roma harflerine çevir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Use Latin letters for Hindi lyrics (approximate; requires ICU)</source>
+      <translation>Hint şarkı sözleri için Latin harfleri kullan (yaklaşık; ICU gerektirir)</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Urdu lyrics font: %1</source>
+      <translation>Urdu şarkı sözü yazı tipi: %1</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Urdu lyrics font: Automatic</source>
+      <translation>Urdu şarkı sözü yazı tipi: Otomatik</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Choose an installed font</source>
+      <translation>Yüklü bir yazı tipi seçin</translation>
     </message>
     <message>
       <location line="+8"/>
@@ -12483,12 +18979,12 @@ PIN: %1</source>
       <translation>Birden çok oynatıcı açıkken yeğlenen ortam oynatıcı</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+10"/>
       <source>Input increments</source>
       <translation>Giriş artışları</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Volume step</source>
       <translation>Ses düzeyi adımı</translation>
     </message>
@@ -12508,7 +19004,7 @@ PIN: %1</source>
       <translation>Her kaydırmada parlaklığın değişme miktarı (%)</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Max volume</source>
       <translation>En yüksek ses düzeyi</translation>
     </message>
@@ -12518,12 +19014,27 @@ PIN: %1</source>
       <translation>Çıkış ses düzeyinin üst sınırı (%)</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
+      <source>Timers</source>
+      <translation>Zamanlayıcılar</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>Alarm sound</source>
+      <translation>Alarm sesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Played when a timer or focus phase ends</source>
+      <translation>Bir zamanlayıcı veya odak aşaması bittiğinde çalınır</translation>
+    </message>
+    <message>
+      <location line="+13"/>
       <source>Service tuning</source>
       <translation>Hizmet ince ayarı</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Discord Rich Presence</source>
       <translation>Discord Zengin Durumu</translation>
     </message>
@@ -12534,23 +19045,23 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+5"/>
-      <source>Visualiser bars</source>
+      <source>Visualizer bars</source>
       <translation>Görselleştirici çubukları</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Number of bars in the audio visualisers</source>
+      <source>Number of bars in the audio visualizers</source>
       <translation>Ses görselleştiricilerindeki çubuk sayısı</translation>
     </message>
     <message>
       <location line="+10"/>
-      <source>Visualiser input</source>
-      <translation type="unfinished"/>
+      <source>Visualizer input</source>
+      <translation>Görselleştirici girişi</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Audio the visualisers react to</source>
-      <translation type="unfinished"/>
+      <source>Audio the visualizers react to</source>
+      <translation>Görselleştiricilerin tepki verdiği ses</translation>
     </message>
     <message>
       <location line="+8"/>
@@ -12568,69 +19079,99 @@ PIN: %1</source>
       <translation>Ekran kartı türünü geçersiz kıl</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+9"/>
       <source>Calendar</source>
-      <translation type="unfinished"/>
+      <translation>Takvim</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+4"/>
       <source>Calendars &amp; agenda</source>
-      <translation type="unfinished"/>
+      <translation>Takvimler ve ajanda</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 calendar(s)</source>
-      <translation type="unfinished"/>
+      <translation>%1 takvim(ler)</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>No calendar added</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>System</source>
-      <translation type="unfinished"/>
+      <translation>Eklenmiş takvim yok</translation>
     </message>
     <message>
       <location line="+6"/>
+      <source>System</source>
+      <translation>Sistem</translation>
+    </message>
+    <message>
+      <location line="+4"/>
       <source>Printers</source>
-      <translation type="unfinished"/>
+      <translation>Yazıcılar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Add and manage printers</source>
-      <translation type="unfinished"/>
+      <translation>Yazıcı ekle ve yönet</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Install print-manager to enable printing</source>
-      <translation type="unfinished"/>
+      <translation>Yazdırmayı etkinleştirmek için print-manager kurun</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>On-screen keyboard</source>
-      <translation type="unfinished"/>
+      <translation>Ekran klavyesi</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Touch keyboard, activation and layout</source>
-      <translation type="unfinished"/>
+      <translation>Dokunmatik klavye, etkinleştirme ve düzen</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Install plasma-desktop to configure it</source>
-      <translation type="unfinished"/>
+      <translation>Bunu yapılandırmak için plasma-desktop kurun</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>System accessibility</source>
-      <translation type="unfinished"/>
+      <translation>Sistem erişilebilirliği</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Screen reader, sticky keys, bounce keys</source>
-      <translation type="unfinished"/>
+      <translation>Ekran okuyucu, yapışkan tuşlar, zıplayan tuşlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>System proxy</source>
+      <translation>Sistem vekili</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>HTTP, HTTPS and SOCKS for every KDE application</source>
+      <translation>Her KDE uygulaması için HTTP, HTTPS ve SOCKS</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Install plasma-desktop to set the system proxy</source>
+      <translation>Sistem proxy&apos;sini ayarlamak için plasma-desktop kurun</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Startup applications</source>
+      <translation>Başlangıç uygulamaları</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>What runs when you log in</source>
+      <translation>Giriş yaptığınızda çalışan şeyler</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Install plasma-desktop to manage what starts at log-in</source>
+      <translation>Girişte başlayanları yönetmek için plasma-desktop kurun</translation>
     </message>
   </context>
   <context>
@@ -12638,48 +19179,186 @@ PIN: %1</source>
     <message>
       <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/Session.qml" line="+55"/>
       <source>Sleep</source>
-      <translation type="unfinished"/>
+      <translation>Uyku</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Hibernate</source>
-      <translation type="unfinished"/>
+      <translation>Hazırda beklet</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Switch User</source>
-      <translation type="unfinished"/>
+      <translation>Kullanıcı Değiştir</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Log Out</source>
-      <translation type="unfinished"/>
+      <translation>Oturumu Kapat</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Restart</source>
-      <translation type="unfinished"/>
+      <translation>Yeniden Başlat</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Shut Down</source>
-      <translation type="unfinished"/>
+      <translation>Bilgisayarı Kapat</translation>
+    </message>
+  </context>
+  <context>
+    <name>SessionEntryList</name>
+    <message>
+      <location filename="../modules/nexus/common/SessionEntryList.qml" line="+94"/>
+      <source>dino.gif (Caelestia mode)</source>
+      <translation>dino.gif (Caelestia modu)</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>No media selected</source>
+      <translation>Seçilen medya yok</translation>
+    </message>
+    <message>
+      <location line="+28"/>
+      <source>No session entries configured</source>
+      <translation>Yapılandırılmış oturum girişi yok</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <location line="+280"/>
+      <source>Session media</source>
+      <translation>Oturum medyası</translation>
+    </message>
+    <message>
+      <location line="-280"/>
+      <source>Untitled entry</source>
+      <translation>Başlıksız giriş</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <location line="+250"/>
+      <source>Media</source>
+      <translation>Ortam</translation>
+    </message>
+    <message>
+      <location line="-247"/>
+      <source>Predefined</source>
+      <translation>Önceden tanımlı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Custom</source>
+      <translation>Özel</translation>
+    </message>
+    <message>
+      <location line="+104"/>
+      <source>Label</source>
+      <translation>Etiket</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <location line="+1"/>
+      <source>Button label</source>
+      <translation>Düğme etiketi</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Icon</source>
+      <translation>Simge</translation>
+    </message>
+    <message>
+      <location line="+17"/>
+      <location line="+1"/>
+      <source>Material icon name</source>
+      <translation>Material simge adı</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <location line="+10"/>
+      <source>Command</source>
+      <translation>Komut</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>e.g. systemctl suspend</source>
+      <translation>Örn. systemctl suspend</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Shared with Launcher: %1</source>
+      <translation>Başlatıcı ile paylaşıldı: %1</translation>
+    </message>
+    <message>
+      <location line="+56"/>
+      <source>No media file selected</source>
+      <translation>Medya dosyası seçilmedi</translation>
+    </message>
+    <message>
+      <location line="+20"/>
+      <source>Reset default</source>
+      <translation>Varsayılanı sıfırla</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Images, SVG, GIF, WebP or video</source>
+      <translation>Görüntüler, SVG, GIF, WebP veya video</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Multimedia files (Images, GIFs, Videos)</source>
+      <translation>Çoklu ortam dosyaları (Resimler, GIF&apos;ler, Videolar)</translation>
     </message>
   </context>
   <context>
     <name>SessionPage</name>
     <message>
-      <location filename="../modules/nexus/pages/SessionPage.qml" line="+22"/>
+      <location filename="../modules/nexus/pages/SessionPage.qml" line="+16"/>
+      <source>Log out</source>
+      <translation>Çıkış yap</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Restart</source>
+      <translation>Yeniden Başlat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Shut down</source>
+      <translation>Kapat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Sleep</source>
+      <translation>Uyku</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Hibernate</source>
+      <translation>Hazırda beklet</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Lock</source>
+      <translation>Kilit</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Switch user</source>
+      <translation>Kullanıcı değiştir</translation>
+    </message>
+    <message>
+      <location line="+17"/>
       <source>Session</source>
       <translation>Oturum</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+9"/>
       <source>General</source>
       <translation>Genel</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Enabled</source>
       <translation>Etkin</translation>
     </message>
@@ -12700,55 +19379,59 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+8"/>
-      <source>Drag threshold</source>
-      <translation>Sürükleme eşiği</translation>
+      <source>Media speed</source>
+      <translation>Medya hızı</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Pixels to drag before the menu moves</source>
-      <translation>Menü hareket etmeden önce sürüklenecek piksel</translation>
+      <source>Playback speed multiplier for animated session media</source>
+      <translation>Animasyonlu oturum medyası için oynatma hızı çarpanı</translation>
     </message>
     <message>
-      <location line="+10"/>
-      <source>Icons</source>
-      <translation>Simgeler</translation>
+      <location line="+11"/>
+      <source>Menu entries</source>
+      <translation>Menü girişleri</translation>
     </message>
     <message>
-      <location line="+5"/>
-      <location line="+30"/>
-      <source>Logout</source>
-      <translation>Oturumu kapat</translation>
+      <location line="+1"/>
+      <source>Drag entries to rearrange the session menu. Predefined actions keep their shared Launcher commands; custom entries and media are fully configurable.</source>
+      <translation>Oturum menüsünü yeniden düzenlemek için girişleri sürükleyin. Önceden tanımlı eylemler paylaşılan Launcher komutlarını korur; özel girişler ve medya tamamen yapılandırılabilir.</translation>
     </message>
     <message>
-      <location line="-24"/>
-      <location line="+30"/>
-      <source>Shutdown</source>
-      <translation>Kapat</translation>
+      <location line="+3"/>
+      <source>Reset defaults</source>
+      <translation>Varsayılanları sıfırla</translation>
     </message>
     <message>
-      <location line="-24"/>
-      <location line="+30"/>
-      <source>Hibernate</source>
-      <translation>Hazırda beklet</translation>
+      <location line="+94"/>
+      <source>Reset session entries?</source>
+      <translation>Oturum girişlerini sıfırlamak ister misiniz?</translation>
     </message>
     <message>
-      <location line="-23"/>
-      <location line="+30"/>
-      <source>Reboot</source>
-      <translation>Yeniden başlat</translation>
+      <location line="+1"/>
+      <source>This will restore the default 5 session menu entries and their original order.</source>
+      <translation>Bu, varsayılan 5 oturum menü girişini ve orijinal sırasını geri yükleyecektir.</translation>
     </message>
     <message>
-      <location line="-24"/>
-      <source>Commands</source>
-      <translation>Komutlar</translation>
+      <location line="+1"/>
+      <source>Reset</source>
+      <translation>Sıfırla</translation>
+    </message>
+  </context>
+  <context>
+    <name>SettingResetButton</name>
+    <message>
+      <location filename="../components/controls/SettingResetButton.qml" line="+60"/>
+      <source>Reset to default</source>
+      <translation>Varsayılanlara dön</translation>
     </message>
   </context>
   <context>
     <name>ShortcutManagerPage</name>
     <message>
       <location filename="../modules/nexus/pages/ShortcutManagerPage.qml" line="+82"/>
-      <source>Shortcuts</source>
-      <translation>Kısayollar</translation>
+      <source>Keyboard Shortcuts</source>
+      <translation>Klavye Kısayolları</translation>
     </message>
     <message>
       <location line="+43"/>
@@ -12756,12 +19439,12 @@ PIN: %1</source>
       <translation>Kısayollarda ara</translation>
     </message>
     <message>
-      <location line="+33"/>
+      <location line="+32"/>
       <source>Shell UI</source>
       <translation>Kabuk Arayüzü</translation>
     </message>
     <message>
-      <location line="+26"/>
+      <location line="+25"/>
       <source>Applications</source>
       <translation>Uygulamalar</translation>
     </message>
@@ -12772,8 +19455,8 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+25"/>
-      <source>Window Tiling (Krohnkite)</source>
-      <translation>Pencere Döşeme (Krohnkite)</translation>
+      <source>Window tiling</source>
+      <translation>Pencere yerleştirme</translation>
     </message>
     <message>
       <location line="+31"/>
@@ -12784,9 +19467,9 @@ PIN: %1</source>
   <context>
     <name>ShortcutRow</name>
     <message>
-      <location filename="../modules/nexus/common/ShortcutRow.qml" line="+234"/>
-      <source>Collides with: </source>
-      <translation>Şununla çakışıyor: </translation>
+      <location filename="../modules/nexus/common/ShortcutRow.qml" line="+235"/>
+      <source>Collides with %1</source>
+      <translation>%1 ile çakışıyor</translation>
     </message>
   </context>
   <context>
@@ -12794,322 +19477,322 @@ PIN: %1</source>
     <message>
       <location filename="../modules/Shortcuts.qml" line="+32"/>
       <source>Focus the window above</source>
-      <translation type="unfinished"/>
+      <translation>Üstteki pencereyi odakla</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Focus the window below</source>
-      <translation type="unfinished"/>
+      <translation>Alttaki pencereyi odakla</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Focus the window to the left</source>
-      <translation type="unfinished"/>
+      <translation>Solundaki pencereyi odakla</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Focus the window to the right</source>
-      <translation type="unfinished"/>
+      <translation>Sağdaki pencereyi odakla</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Move window up</source>
-      <translation type="unfinished"/>
+      <translation>Pencereyi yukarı taşı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Move window down</source>
-      <translation type="unfinished"/>
+      <translation>Pencereyi aşağı taşı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Move window left</source>
-      <translation type="unfinished"/>
+      <translation>Pencereyi sola taşı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Move window right</source>
-      <translation type="unfinished"/>
+      <translation>Pencereyi sağa taşı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Close current window</source>
-      <translation type="unfinished"/>
+      <translation>Mevcut pencereyi kapat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Focus next window</source>
-      <translation type="unfinished"/>
+      <translation>Sonraki pencereyi odakla</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Focus previous window</source>
-      <translation type="unfinished"/>
+      <translation>Önceki pencereyi odakla</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Set active window as Master</source>
-      <translation type="unfinished"/>
+      <translation>Aktif pencereyi Usta olarak ayarla</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to next layout</source>
-      <translation type="unfinished"/>
+      <translation>Sonraki düzene geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to previous layout</source>
-      <translation type="unfinished"/>
+      <translation>Önceki düzene geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to BTree layout</source>
-      <translation type="unfinished"/>
+      <translation>BTree düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Monocle layout</source>
-      <translation type="unfinished"/>
+      <translation>Monocle düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Floating layout</source>
-      <translation type="unfinished"/>
+      <translation>Yüzen düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Quarter layout</source>
-      <translation type="unfinished"/>
+      <translation>Dörtlü düzene geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Spread layout</source>
-      <translation type="unfinished"/>
+      <translation>Yayılma düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Stacked layout</source>
-      <translation type="unfinished"/>
+      <translation>Yığılmış düzene geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Stair layout</source>
-      <translation type="unfinished"/>
+      <translation>Merdiven düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Columns layout</source>
-      <translation type="unfinished"/>
+      <translation>Sütun düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Three Column layout</source>
-      <translation type="unfinished"/>
+      <translation>Üç sütun düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Spiral layout</source>
-      <translation type="unfinished"/>
+      <translation>Spiral düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Switch to Tile layout</source>
-      <translation type="unfinished"/>
+      <translation>Kare düzenine geç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Increase window height</source>
-      <translation type="unfinished"/>
+      <translation>Pencere yüksekliğini artır</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Decrease window height</source>
-      <translation type="unfinished"/>
+      <translation>Pencere yüksekliğini azalt</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Increase window width</source>
-      <translation type="unfinished"/>
+      <translation>Pencere genişliğini artır</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Decrease window width</source>
-      <translation type="unfinished"/>
+      <translation>Pencere genişliğini azalt</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Increase master area size</source>
-      <translation type="unfinished"/>
+      <translation>Ana alan boyutunu artır</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Decrease master area size</source>
-      <translation type="unfinished"/>
+      <translation>Ana alan boyutunu azalt</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Toggle floating state</source>
-      <translation type="unfinished"/>
+      <translation>Yüzen durumu değiştir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Toggle floating state for all</source>
-      <translation type="unfinished"/>
+      <translation>Tüm pencereler için yüzen durumu değiştir</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Rotate the window layout</source>
-      <translation type="unfinished"/>
+      <translation>Pencere düzenini döndür</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Rotate windows within a part</source>
-      <translation type="unfinished"/>
+      <translation>Bir bölüm içinde pencereleri döndür</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Toggle dock support</source>
-      <translation type="unfinished"/>
+      <translation>Dock desteğini değiştir</translation>
     </message>
     <message>
-      <location line="+51"/>
+      <location line="+13"/>
       <source>Open nexus</source>
-      <translation type="unfinished"/>
+      <translation>Nexus&apos;u aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Go back in nexus</source>
-      <translation type="unfinished"/>
+      <translation>Nexus&apos;ta geri git</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Toggle launcher, dashboard and osd</source>
-      <translation type="unfinished"/>
+      <translation>Başlatıcı, pano ve osd&apos;yi değiştir</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Toggle dashboard</source>
-      <translation type="unfinished"/>
+      <translation>Pano&apos;yu değiştir</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Toggle overview</source>
-      <translation type="unfinished"/>
+      <translation>Genel bakışı değiştir</translation>
     </message>
     <message>
       <location line="+19"/>
       <source>Toggle screenshot overlay</source>
-      <translation type="unfinished"/>
+      <translation>Ekran görüntüsü katmanını değiştir</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Toggle Google Lens search</source>
-      <translation type="unfinished"/>
+      <translation>Google Lens aramasını değiştir</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Recognize text on screen</source>
-      <translation type="unfinished"/>
+      <translation>Ekrandaki metni tanı</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Toggle screen recording</source>
-      <translation type="unfinished"/>
+      <translation>Ekran kaydını değiştir</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>Toggle session menu</source>
-      <translation type="unfinished"/>
+      <translation>Oturum menüsünü değiştir</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Toggle launcher</source>
-      <translation type="unfinished"/>
+      <translation>Başlatıcıyı aç/kapat</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Interrupt launcher keybind</source>
-      <translation type="unfinished"/>
+      <translation>Başlatıcı kısayolunu kes</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Toggle sidebar</source>
-      <translation type="unfinished"/>
+      <translation>Kenar çubuğunu aç/kapat</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Toggle AI Assistant</source>
-      <translation type="unfinished"/>
+      <translation>AI Asistanı aç/kapat</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Toggle utilities</source>
-      <translation type="unfinished"/>
+      <translation>Yardımcı araçları aç/kapat</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Open emoji picker</source>
-      <translation type="unfinished"/>
+      <translation>Emoji seçiciyi aç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Open clipboard history</source>
-      <translation type="unfinished"/>
+      <translation>Panoya geçmişi aç</translation>
     </message>
     <message>
       <location line="+23"/>
       <source>Open window switcher</source>
-      <translation type="unfinished"/>
+      <translation>Pencere değiştiriciyi aç</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>Open window switcher (reverse)</source>
-      <translation type="unfinished"/>
+      <translation>Pencere değiştiriciyi ters aç</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>Open wallpaper picker</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı seçiciyi aç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Wallpaper (skwd-wall)</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı (skwd-wall)</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Random wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Rastgele duvar kağıdı</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Open keybinds list</source>
-      <translation type="unfinished"/>
+      <translation>Kısayol listesi aç</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Launch Terminal</source>
-      <translation type="unfinished"/>
+      <translation>Terminali başlat</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Launch Browser</source>
-      <translation type="unfinished"/>
+      <translation>Tarayıcıyı başlat</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+8"/>
       <source>Launch Editor</source>
-      <translation type="unfinished"/>
+      <translation>Düzenleyiciyi başlat</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Launch GitHub Desktop</source>
-      <translation type="unfinished"/>
+      <translation>GitHub Desktop&apos;ı başlat</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Launch File Manager</source>
-      <translation type="unfinished"/>
+      <translation>Dosya yöneticisini başlat</translation>
     </message>
     <message>
       <location line="+5"/>
@@ -13119,161 +19802,161 @@ PIN: %1</source>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 1</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 1&apos;e geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 2</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 2&apos;ye geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 3</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 3&apos;e geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 4</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 4&apos;e geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 5</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 5&apos;e geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 6</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 6&apos;ya geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 7</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 7&apos;ye geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 8</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 8&apos;e geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 9</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 9&apos;a geç</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Switch to workspace 10</source>
-      <translation type="unfinished"/>
+      <translation>Çalışma alanı 10&apos;a geç</translation>
     </message>
     <message>
-      <location line="+105"/>
+      <location line="+104"/>
       <source>Open dock entry 1</source>
-      <translation type="unfinished"/>
+      <translation>Dock giriş 1&apos;i aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open dock entry 2</source>
-      <translation type="unfinished"/>
+      <translation>2. dock girişini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open dock entry 3</source>
-      <translation type="unfinished"/>
+      <translation>3. dock girişini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open dock entry 4</source>
-      <translation type="unfinished"/>
+      <translation>4. dock girişini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open dock entry 5</source>
-      <translation type="unfinished"/>
+      <translation>5. dock girişini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open dock entry 6</source>
-      <translation type="unfinished"/>
+      <translation>6. dock girişini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open dock entry 7</source>
-      <translation type="unfinished"/>
+      <translation>7. dock girişini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open dock entry 8</source>
-      <translation type="unfinished"/>
+      <translation>8. dock girişini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open dock entry 9</source>
-      <translation type="unfinished"/>
+      <translation>9. dock girişini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 1</source>
-      <translation type="unfinished"/>
+      <translation>1. dock girişinin yeni penceresini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 2</source>
-      <translation type="unfinished"/>
+      <translation>2. dock girişinin yeni penceresini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 3</source>
-      <translation type="unfinished"/>
+      <translation>3. dock girişinin yeni penceresini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 4</source>
-      <translation type="unfinished"/>
+      <translation>4. dock girişinin yeni penceresini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 5</source>
-      <translation type="unfinished"/>
+      <translation>5. dock girişinin yeni penceresini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 6</source>
-      <translation type="unfinished"/>
+      <translation>6. dock girişinin yeni penceresini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 7</source>
-      <translation type="unfinished"/>
+      <translation>7. dock girişinin yeni penceresini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 8</source>
-      <translation type="unfinished"/>
+      <translation>8. dock girişinin yeni penceresini aç</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Open new window of dock entry 9</source>
-      <translation type="unfinished"/>
+      <translation>9. dock girişinin yeni penceresini aç</translation>
     </message>
   </context>
   <context>
     <name>ShowDesktop</name>
     <message>
-      <location filename="../modules/bar/components/ShowDesktop.qml" line="+23"/>
+      <location filename="../modules/bar/components/ShowDesktop.qml" line="+61"/>
       <source>Show desktop</source>
       <translation>Masaüstünü göster</translation>
     </message>
     <message>
-      <location line="+2"/>
-      <source>Minimize all windows to show the desktop</source>
-      <translation>Masaüstünü göstermek için tüm pencereleri küçültür</translation>
+      <location line="+1"/>
+      <source>Minimize every window to show the desktop</source>
+      <translation>Her pencereyi küçültüp masaüstünü göster</translation>
     </message>
   </context>
   <context>
     <name>Sidebar</name>
     <message>
-      <location filename="../components/filedialog/Sidebar.qml" line="+33"/>
+      <location filename="../components/filedialog/Sidebar.qml" line="+71"/>
       <source>Files</source>
       <translation>Dosyalar</translation>
     </message>
@@ -13283,22 +19966,22 @@ PIN: %1</source>
     <message>
       <location filename="../modules/nexus/pages/panels/SidebarPanel.qml" line="+16"/>
       <source>Last used</source>
-      <translation type="unfinished"/>
+      <translation>Son kullanılan</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Notifications</source>
-      <translation type="unfinished"/>
+      <translation>Bildirimler</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>AI Assistant</source>
-      <translation type="unfinished"/>
+      <translation>Yapay Zekâ Asistanı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>News</source>
-      <translation type="unfinished"/>
+      <translation>Haberler</translation>
     </message>
     <message>
       <location line="+4"/>
@@ -13306,17 +19989,42 @@ PIN: %1</source>
       <translation>Kenar çubuğu</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>General</source>
       <translation>Genel</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Enabled</source>
       <translation>Etkin</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+1"/>
+      <source>Show the sidebar at the edge of the screen</source>
+      <translation>Kenar ekranında yan paneli göster</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Show on hover</source>
+      <translation>Üzerine gelince göster</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Reveal when the pointer reaches the screen edge</source>
+      <translation>İmleç ekran kenarına ulaştığında ortaya çıkar</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Hover threshold</source>
+      <translation>Üzerine gelme eşik değeri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Span of the screen edge that opens the sidebar</source>
+      <translation>Yan paneli açan ekran kenarı genişliği</translation>
+    </message>
+    <message>
+      <location line="+11"/>
       <source>Drag threshold</source>
       <translation>Sürükleme eşiği</translation>
     </message>
@@ -13326,7 +20034,7 @@ PIN: %1</source>
       <translation>Kenar çubuğu açılmadan önce sürüklenecek piksel miktarı</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+11"/>
       <source>Grab width</source>
       <translation>Yakalama genişliği</translation>
     </message>
@@ -13336,85 +20044,95 @@ PIN: %1</source>
       <translation>Kenar çubuğunu yakalamak için ayrılan ekran kenarı pikseli</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>Sidebar Tabs</source>
       <translation>Kenar Çubuğu Sekmeleri</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Open on</source>
-      <translation type="unfinished"/>
+      <translation>Aç</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Tab shown when the sidebar opens</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+13"/>
-      <source>Show News tab</source>
-      <translation>Haberler sekmesini göster</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Show the News tab in the sidebar</source>
-      <translation>Kenar çubuğunda Haberler sekmesini gösterir</translation>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Show Caelestia Mode</source>
-      <translation>Caelestia Kipini göster</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Show the Caelestia Mode toggle at the bottom of notifications</source>
-      <translation>Bildirimlerin altında Caelestia Kipi anahtarını gösterir</translation>
+      <translation>Yan panel açıldığında gösterilen sekme</translation>
     </message>
   </context>
   <context>
     <name>SoundEffectsPage</name>
     <message>
-      <location filename="../modules/nexus/pages/audio/SoundEffectsPage.qml" line="+10"/>
-      <source>Sound effects</source>
-      <translation>Ses efektleri</translation>
+      <location filename="../modules/nexus/pages/audio/SoundEffectsPage.qml" line="+91"/>
+      <source>Default</source>
+      <translation>Varsayılan</translation>
     </message>
     <message>
-      <location line="+11"/>
-      <source>General</source>
-      <translation>Genel</translation>
+      <location line="+3"/>
+      <source>%1 (default)</source>
+      <translation>%1 (varsayılan)</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+4"/>
+      <source>Sounds</source>
+      <translation>Sesler</translation>
+    </message>
+    <message>
+      <location line="+37"/>
+      <source>Notifications</source>
+      <translation>Bildirimler</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Notification volume</source>
+      <translation>Bildirim ses seviyesi</translation>
+    </message>
+    <message>
+      <location line="+14"/>
+      <source>Notification sound</source>
+      <translation>Bildirim sesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Sound played for incoming toasts and alerts</source>
+      <translation>Gelen bildirimler ve uyarılar için çalınan ses</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Preview sound</source>
+      <translation>Ses önizlemesi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Play current notification sound</source>
+      <translation>Mevcut bildirim sesini çal</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Interface</source>
+      <translation>Arayüz</translation>
+    </message>
+    <message>
+      <location line="+3"/>
       <source>Enable sound effects</source>
       <translation>Ses efektlerini etkinleştir</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+7"/>
       <source>Sound effect volume</source>
       <translation>Ses efekti düzeyi</translation>
     </message>
     <message>
-      <location line="+9"/>
-      <source>Feedback</source>
-      <translation>Geri bildirim</translation>
-    </message>
-    <message>
-      <location line="+5"/>
+      <location line="+16"/>
       <source>Camera click</source>
       <translation>Deklanşör sesi</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Volume tick</source>
       <translation>Ses düzeyi tıkırtısı</translation>
     </message>
     <message>
       <location line="+8"/>
-      <source>System</source>
-      <translation>Sistem</translation>
-    </message>
-    <message>
-      <location line="+5"/>
       <source>Charging started</source>
       <translation>Şarj başladı</translation>
     </message>
@@ -13434,9 +20152,87 @@ PIN: %1</source>
       <translation>Düşük pil</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Screen recording</source>
       <translation>Ekran kaydı</translation>
+    </message>
+  </context>
+  <context>
+    <name>StatsPage</name>
+    <message>
+      <location filename="../modules/bar/popouts/clock/StatsPage.qml" line="+35"/>
+      <source>%1h %2m</source>
+      <translation>%1h %2m</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1h</source>
+      <translation>%1h</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1m</source>
+      <translation>%1m</translation>
+    </message>
+    <message>
+      <location line="+44"/>
+      <source>Focus stats</source>
+      <translation>Odak istatistikleri</translation>
+    </message>
+    <message>
+      <location line="+50"/>
+      <source>day streak</source>
+      <translation>Günlük ardışıklık</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>days streak</source>
+      <translation>Günlük ardışıklıklar</translation>
+    </message>
+    <message>
+      <location line="+22"/>
+      <source>session today · %1</source>
+      <translation>Bugün oturum · %1</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>sessions today · %1</source>
+      <translation>Bugün oturumlar · %1</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>day best streak</source>
+      <translation>En iyi günlük ardışıklık</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>days best streak</source>
+      <translation>Günün en iyi serisi</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Focused</source>
+      <translation>Odaklanmış</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Sessions</source>
+      <translation>Oturumlar</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Cycles</source>
+      <translation>Döngüler</translation>
+    </message>
+    <message>
+      <location line="+30"/>
+      <source>Last 7 days</source>
+      <translation>Son 7 gün</translation>
+    </message>
+    <message>
+      <location line="+81"/>
+      <source>Finish a focus session to start your stats</source>
+      <translation>İstatistiklerinizi başlatmak için bir odaklanma oturumunu tamamlayın</translation>
     </message>
   </context>
   <context>
@@ -13444,17 +20240,40 @@ PIN: %1</source>
     <message>
       <location filename="../modules/background/desktopicons/widgets/StickerWidget.qml" line="+29"/>
       <source>Double click to choose an image</source>
-      <translation type="unfinished"/>
+      <translation>Görüntüyü seçmek için çift tıklayın</translation>
     </message>
     <message>
-      <location line="+33"/>
+      <location line="+38"/>
       <source>Choose an image</source>
-      <translation type="unfinished"/>
+      <translation>Bir görüntü seçin</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Images</source>
-      <translation type="unfinished"/>
+      <translation>Görseller</translation>
+    </message>
+  </context>
+  <context>
+    <name>StopwatchPage</name>
+    <message>
+      <location filename="../modules/bar/popouts/clock/StopwatchPage.qml" line="+131"/>
+      <source>Lap %1  %2</source>
+      <translation>Tur %1  %2</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Paused</source>
+      <translation>Duraklatıldı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Ready</source>
+      <translation>Hazır</translation>
+    </message>
+    <message>
+      <location line="+132"/>
+      <source>Lap %1</source>
+      <translation>Tur %1</translation>
     </message>
   </context>
   <context>
@@ -13465,12 +20284,12 @@ PIN: %1</source>
       <translation>Kullanılan</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+19"/>
       <source>Storage</source>
       <translation>Depolama</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+9"/>
       <source>No disks detected</source>
       <translation>Disk algılanmadı</translation>
     </message>
@@ -13483,651 +20302,44 @@ PIN: %1</source>
   <context>
     <name>StoragePage</name>
     <message>
-      <location filename="../modules/nexus/pages/StoragePage.qml" line="+14"/>
+      <location filename="../modules/nexus/pages/StoragePage.qml" line="+15"/>
       <source>%1 (removable)</source>
-      <translation type="unfinished"/>
+      <translation>%1 (çıkarılabilir)</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>%1 used</source>
-      <translation type="unfinished"/>
+      <translation>%1 kullanıldı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>read-only</source>
-      <translation type="unfinished"/>
+      <translation>salt okunur</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Storage</source>
-      <translation type="unfinished"/>
+      <translation>Depolama</translation>
     </message>
     <message>
       <location line="+24"/>
       <source>No disks were reported by lsblk.</source>
-      <translation type="unfinished"/>
+      <translation>lsblk tarafından rapor edilen disk yok</translation>
     </message>
     <message>
-      <location line="+60"/>
+      <location line="+53"/>
       <source>Eject</source>
-      <translation type="unfinished"/>
+      <translation>Çıkart</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Unmount everything on this disk first</source>
-      <translation type="unfinished"/>
+      <translation>Önce bu diskteki her şeyi çıkarın</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Power the disk off before unplugging it</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>SubcategoryPane</name>
-    <message>
-      <location filename="../modules/nexus/SubcategoryPane.qml" line="+225"/>
-      <source>Wallpapers</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Browse and select wallpapers</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Library &amp; Components</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Wallhaven, online wallpapers, tags and filters</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Wallpaper Settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Configure wallpaper engine, mixer, and effects</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Configure scaling, recoloring, video playback, and slideshows</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Lock screen</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Wallpaper sync and lock screen settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Colors</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Caelestia owns color management and not skwd-wall.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Theme &amp; Effects</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Islands, Pitch Black, Transparency</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Desktop</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Disabled (Plasma)</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Icons enabled</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Icons disabled</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Desktop Addons</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Visualiser, auto-hide, styling</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Right click menu</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Configure desktop right click menu</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Windows Tiling</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Enabled (Krohnkite)</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <location line="+12"/>
-      <location line="+12"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+7"/>
-      <location line="+21"/>
-      <location line="+30"/>
-      <source>Disabled</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="-95"/>
-      <source>Dashboard</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <location line="+12"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+6"/>
-      <location line="+64"/>
-      <source>Enabled</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="-89"/>
-      <source>Taskbar</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Always visible</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Reveal on hover</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Reveal on drag</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Launcher</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Sidebar</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Quick toggle</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Overview</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Window Switcher</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Current desktop only</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>All desktops</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>OSD</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
-      <source>Pill</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Compact</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Radial</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Card</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Minimal Bar</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Default (Edge)</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+13"/>
-      <source>Wi-Fi &amp; Connection</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Disconnected</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>All Networks</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>%1 available</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Saved Networks</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Manage known connections</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Hotspot</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Active</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Inactive</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Proxy</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Network proxy settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Bluetooth</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Pair New Device</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Search for nearby Bluetooth devices</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Layout &amp; Scale</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>%1 display(s) connected</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Output &amp; Input</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Muted</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>%1%</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>App Volumes</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>No apps playing audio</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>1 app playing audio</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>%1 apps playing audio</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Sound Effects</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Feedback sounds and volume</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Notification Silence</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Applications that send without sound</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Preferences</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Position, timeout, and display behavior</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Toasts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Fullscreen behavior, appearance, and sound</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Toasts Events</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Choose which system changes show a toast</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Focus Sessions</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Running until %1</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Do Not Disturb on a schedule</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Utilities panel</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Choose the cards shown in the panel</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Quick toggles</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Choose the controls shown in Quick Toggles</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Game Mode</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Auto-enable rules and performance overrides</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Quick share</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Send files to nearby devices</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>AI Configuration</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Models, providers, and parameters</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Default Applications</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Configure system default openers</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Installed Applications</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Browse and manage desktop apps</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Keyboard Shortcuts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>View and configure shell keybindings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>Session settings</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Power, lock, and logout options</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>System Services</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Lyrics, GPU, and system integration</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Remote IPC</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Local and network remote procedure calls</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Calendar Integration</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Sync calendar events and accounts</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Language &amp; Format</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>System locale, spellcheck, and formats</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Accessibility</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Vision, hearing, and interaction aids</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Startup Applications</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Manage apps launched upon login</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Disk &amp; Storage</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Mount points, free space, and drives</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Caelestia Plugins</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Manage installed extensions and add-ons</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Updates</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Check for package and system updates</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>About System</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Hardware, OS version, and shell info</source>
-      <translation type="unfinished"/>
+      <translation>Çıkarılmadan önce diski kapatın</translation>
     </message>
   </context>
   <context>
@@ -14135,148 +20347,168 @@ PIN: %1</source>
     <message>
       <location filename="../modules/nexus/pages/desktop/SubmenuOrderDialog.qml" line="+87"/>
       <source>Order the submenu</source>
-      <translation type="unfinished"/>
+      <translation>Alt menüyü sıralayın</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Drag the rows to change the order they unfold in.</source>
-      <translation type="unfinished"/>
+      <translation>Satırları sürükleyerek açılma sırasını değiştirin.</translation>
     </message>
     <message>
       <location line="+126"/>
       <source>Cancel</source>
-      <translation type="unfinished"/>
+      <translation>İptal</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Save</source>
-      <translation type="unfinished"/>
+      <translation>Kaydet</translation>
     </message>
   </context>
   <context>
     <name>SystemWidget</name>
     <message>
-      <location filename="../modules/background/desktopicons/widgets/SystemWidget.qml" line="+67"/>
+      <location filename="../modules/background/desktopicons/widgets/SystemWidget.qml" line="+71"/>
       <location line="+39"/>
       <source>CPU</source>
-      <translation type="unfinished"/>
+      <translation>İşlemci</translation>
     </message>
     <message>
       <location line="-33"/>
       <location line="+43"/>
       <source>GPU</source>
-      <translation type="unfinished"/>
+      <translation>Ekran kartı</translation>
     </message>
     <message>
       <location line="-38"/>
       <location line="+48"/>
       <source>Memory</source>
-      <translation type="unfinished"/>
+      <translation>Bellek</translation>
     </message>
     <message>
       <location line="-43"/>
       <location line="+53"/>
       <source>Disk</source>
-      <translation type="unfinished"/>
+      <translation>Disk</translation>
     </message>
   </context>
   <context>
     <name>TabSwitcherPanel</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/TabSwitcherPanel.qml" line="+31"/>
-      <source>Window Switcher</source>
-      <translation type="unfinished"/>
+      <location filename="../modules/nexus/pages/panels/TabSwitcherPanel.qml" line="+27"/>
+      <source>Carousel</source>
+      <translation>Döngü</translation>
     </message>
     <message>
-      <location line="+37"/>
+      <location line="+5"/>
+      <source>Grid</source>
+      <translation>Izgara</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Window Switcher</source>
+      <translation>Pencere Değiştirici</translation>
+    </message>
+    <message>
+      <location line="+36"/>
       <source>General</source>
       <translation>Genel</translation>
     </message>
     <message>
-      <location line="+6"/>
-      <source>Enable Window Switcher</source>
-      <translation type="unfinished"/>
+      <location line="+4"/>
+      <source>Window switcher</source>
+      <translation>Pencere değiştirici</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Use Caelestia&apos;s window switcher for Alt+Tab</source>
-      <translation type="unfinished"/>
+      <translation>Alt+Tab için Caelestia&apos;nın pencere değiştiricisini kullan</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Forward</source>
-      <translation type="unfinished"/>
+      <translation>İleri</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+12"/>
       <source>Backward</source>
-      <translation type="unfinished"/>
+      <translation>Geri</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+11"/>
       <source>Behavior</source>
       <translation>Davranış</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Filter by current desktop</source>
-      <translation type="unfinished"/>
+      <translation>Mevcut masaüstüne göre filtrele</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Only show windows belonging to the active virtual desktop</source>
-      <translation type="unfinished"/>
+      <translation>Sadece aktif sanal masaüstüne ait pencereleri göster</translation>
     </message>
     <message>
-      <location line="+15"/>
+      <location line="+14"/>
       <source>Preview window on desktop</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstünde pencere önizlemesi</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Highlight and show the window itself on the workspace while cycling Alt+Tab</source>
-      <translation type="unfinished"/>
+      <translation>Alt+Tab geçişi sırasında pencereyi vurgula ve çalışma alanında göster</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+15"/>
       <source>Display</source>
       <translation>Görünüm</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
+      <source>Layout</source>
+      <translation>Düzen</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Carousel scrolls the previews in one row. Grid arranges them like the overview, so each window keeps its shape and position</source>
+      <translation>Karusel tek satırda önizlemeleri kaydırır. Izgara, her pencereyi şekli ve konumu koruyacak şekilde düzenler</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>Show minimized windows</source>
-      <translation type="unfinished"/>
+      <translation>Küçükleştirilmiş pencereleri göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Include minimized windows in the window switcher</source>
-      <translation type="unfinished"/>
+      <translation>Küçükleştirilmiş pencereleri pencere değiştiricide dahil et</translation>
     </message>
     <message>
-      <location line="+15"/>
+      <location line="+14"/>
       <source>Show windows from all screens</source>
-      <translation type="unfinished"/>
+      <translation>Tüm ekranlardaki pencereleri göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Include windows from all connected monitors</source>
-      <translation type="unfinished"/>
+      <translation>Bağlı tüm monitörlerden pencereleri dahil et</translation>
     </message>
   </context>
   <context>
     <name>TaskbarElements</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/taskbar/TaskbarElements.qml" line="+12"/>
+      <location filename="../modules/nexus/pages/panels/taskbar/TaskbarElements.qml" line="+13"/>
       <source>Elements &amp; Modules</source>
-      <translation type="unfinished"/>
+      <translation>Ögeler ve Modüller</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Main sections</source>
       <translation>Ana bölümler</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Workspaces</source>
       <translation>Çalışma alanları</translation>
     </message>
@@ -14287,13 +20519,23 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+6"/>
+      <source>App menu</source>
+      <translation>Uygulama menüsü</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Icon, title, popout</source>
+      <translation>Simge, başlık, açılır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
       <source>Greeter</source>
-      <translation type="unfinished"/>
+      <translation>Karşılama</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Greeting display, popout</source>
-      <translation type="unfinished"/>
+      <translation>Selamlaşma görüntüsü, açılır</translation>
     </message>
     <message>
       <location line="+6"/>
@@ -14338,7 +20580,7 @@ PIN: %1</source>
     <message>
       <location line="+6"/>
       <source>GitHub</source>
-      <translation type="unfinished"/>
+      <translation>GitHub</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -14348,35 +20590,35 @@ PIN: %1</source>
     <message>
       <location line="+6"/>
       <source>Now playing</source>
-      <translation type="unfinished"/>
+      <translation>Şimdi çalıyor</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Media widget, visualiser, volume</source>
-      <translation type="unfinished"/>
+      <source>Media widget, visualizer, volume</source>
+      <translation>Medya bileşeni, görselleştirici, ses seviyesi</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Weather</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Widget units</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen birimleri</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Performance</source>
-      <translation type="unfinished"/>
+      <translation>Başarım</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Widget pill</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen kapsülü</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Updates</source>
       <translation>Güncellemeler</translation>
     </message>
@@ -14410,8 +20652,8 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+6"/>
-      <source>Use global position</source>
-      <translation type="unfinished"/>
+      <source>Global position</source>
+      <translation>Küresel konum</translation>
     </message>
     <message>
       <location line="+24"/>
@@ -14419,12 +20661,12 @@ PIN: %1</source>
       <translation>Görev çubuğu</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Behavior</source>
       <translation>Davranış</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Persistent</source>
       <translation>Kalıcı</translation>
     </message>
@@ -14432,6 +20674,31 @@ PIN: %1</source>
       <location line="+1"/>
       <source>Keep the bar visible at all times</source>
       <translation>Çubuğu her zaman görünür tutar</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Island mode</source>
+      <translation>Ada modu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Detach the bar from screen edges into a floating island pill</source>
+      <translation>Çubuğu ekran kenarlarından ayrıştırarak kayan bir ada kapsülü oluştur</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Widget background opacity</source>
+      <translation>Bileşen arka plan saydamlığı</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Rounded rectangle widgets</source>
+      <translation>Yuvarlatılmış dikdörtgen bileşenler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Use rounded rectangles instead of pill shapes for bar widget containers</source>
+      <translation>Çubuk bileşen kapsayıcıları için kapsül şekli yerine yuvarlatılmış dikdörtgenler kullan</translation>
     </message>
     <message>
       <location line="+7"/>
@@ -14455,8 +20722,8 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+9"/>
-      <source>Position</source>
-      <translation>Konum</translation>
+      <source>Screen edge</source>
+      <translation>Ekran kenarı</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -14475,36 +20742,26 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+8"/>
-      <source>Drag threshold</source>
-      <translation>Sürükleme eşiği</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Pixels dragged before the bar reveals</source>
-      <translation>Çubuk görünmeden önce sürüklenecek piksel miktarı</translation>
-    </message>
-    <message>
-      <location line="+11"/>
       <source>Per-monitor position</source>
-      <translation type="unfinished"/>
+      <translation>İzleme başına konum</translation>
     </message>
     <message>
       <location line="+19"/>
       <source>Overridden for this monitor</source>
-      <translation type="unfinished"/>
+      <translation>Bu monitör için geçersiz kılınmış</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Using global position</source>
-      <translation type="unfinished"/>
+      <translation>Küresel konum kullanılıyor</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+14"/>
       <source>Scaling</source>
       <translation>Ölçekleme</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Bar scale</source>
       <translation>Çubuk ölçeği</translation>
     </message>
@@ -14530,8 +20787,8 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+1"/>
-      <source>Live thumbnails in hover/overview/alt-tab. Disable if screen sharing or camera in other apps (e.g. Vesktop) freezes</source>
-      <translation>Üzerine gelme/genel bakış/alt-tab için canlı küçük resimler. Diğer uygulamalarda (örn. Vesktop) ekran paylaşımı veya kamera donuyorsa kapatın</translation>
+      <source>Live thumbnails in hover, overview, and Alt+Tab. Turn this off if screen sharing or the camera in other apps freezes</source>
+      <translation>Canlı küçük resimler, fare üstü, genel görünüm ve Alt+Tab. Ekran paylaşımı veya diğer uygulamalardaki kamera donduruyorsa kapatın</translation>
     </message>
     <message>
       <location line="+7"/>
@@ -14554,7 +20811,7 @@ PIN: %1</source>
       <translation>Görev çubuğu açılır pencerelerindeki metin boyutunu ölçekler</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+9"/>
       <source>Per-element scaling offsets</source>
       <translation>Öge başına ölçek kaydırmaları</translation>
     </message>
@@ -14564,12 +20821,12 @@ PIN: %1</source>
       <translation>Her açılır pencere türü için ölçeği ve yazı tipini özelleştirin</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+6"/>
       <source>Components</source>
       <translation>Bileşenler</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+4"/>
       <source>Toggle &amp; Rearrange</source>
       <translation>Aç/Kapat ve Yeniden Sırala</translation>
     </message>
@@ -14579,7 +20836,7 @@ PIN: %1</source>
       <translation>Bileşen ekleyin, kaldırın veya yeniden sıralayın</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Elements &amp; Modules</source>
       <translation>Ögeler ve Modüller</translation>
     </message>
@@ -14589,12 +20846,12 @@ PIN: %1</source>
       <translation>Çalışma alanları, tepsi, durum simgeleri, saat, rıhtım ve daha fazlası</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+6"/>
       <source>Scroll actions</source>
       <translation>Kaydırma eylemleri</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Workspaces</source>
       <translation>Çalışma alanları</translation>
     </message>
@@ -14610,115 +20867,155 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+1"/>
-      <source>Scroll on the left half of a horizontal bar (top half if vertical) to adjust volume</source>
-      <translation type="unfinished"/>
+      <source>Scroll on the half of the bar that adjusts volume</source>
+      <translation>Ses ayarlayan çubuğun yarısında kaydır</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Brightness</source>
       <translation>Parlaklık</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Scroll on the right half of a horizontal bar (bottom half if vertical) to adjust brightness</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>Timers</name>
-    <message>
-      <location filename="../services/Timers.qml" line="+35"/>
-      <source>Timers</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+53"/>
-      <source>Timer finished</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Time is up.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+102"/>
-      <source>%1 timers finished while the shell was not running.</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>TimersCard</name>
-    <message>
-      <location filename="../modules/utilities/cards/TimersCard.qml" line="+100"/>
-      <source>Timers</source>
-      <translation type="unfinished"/>
+      <source>Scroll on the half of the bar that adjusts brightness</source>
+      <translation>Parlaklık ayarlayan çubuğun yarısında kaydır</translation>
     </message>
     <message>
       <location line="+7"/>
-      <source>Nothing running</source>
-      <translation type="unfinished"/>
+      <source>Swap volume and brightness sides</source>
+      <translation>Ses ve parlaklık taraflarını değiştir</translation>
     </message>
     <message>
-      <location line="+0"/>
-      <source>%1 running</source>
-      <translation type="unfinished"/>
+      <location line="+1"/>
+      <source>Put brightness where volume normally scrolls, and volume on the other half</source>
+      <translation>Parlaklığı sesin normalde kaydırdığı yere, sesi diğer yarıya koy</translation>
+    </message>
+  </context>
+  <context>
+    <name>Time</name>
+    <message>
+      <location filename="../services/Time.qml" line="+24"/>
+      <source>dddd, MMMM d</source>
+      <extracomment>Qt date pattern with the full weekday and month names, e.g. &quot;Tuesday, December 8&quot;. Reorder the fields for your language; keep the letters (dddd, MMMM, d).</extracomment>
+      <translation>dddd, MMMM d</translation>
     </message>
     <message>
-      <location line="+64"/>
+      <location line="+3"/>
+      <source>ddd, MMM d</source>
+      <extracomment>Qt date pattern with the short weekday and month names, e.g. &quot;Tue, Dec 8&quot;. Reorder the fields for your language; keep the letters (ddd, MMM, d).</extracomment>
+      <translation>ddd, MMM d</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>MMM d</source>
+      <extracomment>Qt date pattern with the short month name and the day, e.g. &quot;Dec 8&quot;. Reorder the fields for your language; keep the letters (MMM, d).</extracomment>
+      <translation>MMM d</translation>
+    </message>
+  </context>
+  <context>
+    <name>TimerPage</name>
+    <message>
+      <location filename="../modules/bar/popouts/clock/TimerPage.qml" line="+66"/>
       <source>Timer</source>
-      <translation type="unfinished"/>
+      <translation>Zamanlayıcı</translation>
     </message>
     <message>
-      <location line="+16"/>
-      <source>Unpin this timer</source>
-      <translation type="unfinished"/>
+      <location line="+4"/>
+      <location line="+330"/>
+      <source>Focus</source>
+      <translation>Odaklan</translation>
+    </message>
+    <message>
+      <location line="-125"/>
+      <source>Time&apos;s up</source>
+      <translation>Zaman doldu</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>%1 · %2</source>
+      <translation>%1 · %2</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1 · paused</source>
+      <translation>%1 · duraklatıldı</translation>
     </message>
     <message>
       <location line="+0"/>
-      <source>Pin this timer</source>
-      <translation type="unfinished"/>
+      <source>Up next: %1</source>
+      <translation>Sonraki: %1</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Focus session</source>
+      <translation>Odak oturumu</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Paused</source>
+      <translation>Duraklatıldı</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Ends at %1</source>
+      <translation>%1&apos;de sona eriyor</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Ready</source>
+      <translation>Hazır</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Scroll minutes or seconds</source>
+      <translation>Dakika veya saniye kaydır</translation>
+    </message>
+    <message>
+      <location line="+54"/>
+      <source>%1h</source>
+      <translation>%1h</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <location line="+214"/>
+      <source>%1m</source>
+      <translation>%1m</translation>
+    </message>
+    <message>
+      <location line="-151"/>
+      <source>Break</source>
+      <translation>Ara</translation>
     </message>
     <message>
       <location line="+6"/>
-      <source>Cancel this timer</source>
-      <translation type="unfinished"/>
+      <source>Long</source>
+      <translation>Uzun</translation>
     </message>
     <message>
-      <location line="+16"/>
-      <source>25m</source>
-      <translation type="unfinished"/>
+      <location line="+52"/>
+      <source>Do Not Disturb while focusing</source>
+      <translation>Odaklanırken rahatsız edilme</translation>
     </message>
     <message>
-      <location line="+9"/>
-      <source>What is it for?</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Start the timer</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+14"/>
-      <source>%1m</source>
-      <translation type="unfinished"/>
+      <location line="+20"/>
+      <source>Start the next phase automatically</source>
+      <translation>Bir sonraki aşamayı otomatik başlat</translation>
     </message>
   </context>
   <context>
     <name>ToastEventsPage</name>
     <message>
-      <location filename="../modules/nexus/pages/services/ToastEventsPage.qml" line="+9"/>
-      <source>Toast events</source>
-      <translation>Bildirim balonu olayları</translation>
+      <location filename="../modules/nexus/pages/services/ToastEventsPage.qml" line="+10"/>
+      <source>System toast events</source>
+      <translation>Sistem bildirim olayları</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>System</source>
       <translation>Sistem</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Charging changes</source>
       <translation>Şarj değişiklikleri</translation>
     </message>
@@ -14733,17 +21030,17 @@ PIN: %1</source>
       <translation>Gece ışığı değişiklikleri</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Configuration loaded</source>
       <translation>Yapılandırma yüklendi</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Audio</source>
       <translation>Ses</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Audio output changes</source>
       <translation>Ses çıkışı değişiklikleri</translation>
     </message>
@@ -14753,17 +21050,17 @@ PIN: %1</source>
       <translation>Ses girişi değişiklikleri</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Now playing</source>
       <translation>Şimdi çalıyor</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Input</source>
       <translation>Giriş</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Caps lock changes</source>
       <translation>Caps Lock değişiklikleri</translation>
     </message>
@@ -14778,17 +21075,17 @@ PIN: %1</source>
       <translation>Klavye düzeni değişiklikleri</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Keyboard layout limit</source>
       <translation>Klavye düzeni sınırı</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>Other</source>
       <translation>Diğer</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+3"/>
       <source>Do not disturb changes</source>
       <translation>Rahatsız etmeyin değişiklikleri</translation>
     </message>
@@ -14798,7 +21095,7 @@ PIN: %1</source>
       <translation>VPN değişiklikleri</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Clipboard changes</source>
       <translation>Pano değişiklikleri</translation>
     </message>
@@ -14823,42 +21120,42 @@ PIN: %1</source>
     <message>
       <location line="+8"/>
       <source>Automatic</source>
-      <translation type="unfinished"/>
+      <translation>Otomatik</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Top left</source>
-      <translation type="unfinished"/>
+      <translation>Sol üst</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Top right</source>
-      <translation type="unfinished"/>
+      <translation>Sağ üst</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Bottom left</source>
-      <translation type="unfinished"/>
+      <translation>Sol alt</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Bottom right</source>
-      <translation type="unfinished"/>
+      <translation>Sağ alt</translation>
     </message>
     <message>
       <location line="+8"/>
-      <source>Toasts</source>
-      <translation>Bildirim balonları</translation>
+      <source>System toasts</source>
+      <translation>Sistem bildirimleri</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+10"/>
       <source>Appearance</source>
       <translation>Görünüm</translation>
     </message>
     <message>
-      <location line="+5"/>
-      <source>Show in fullscreen</source>
-      <translation>Tam ekranda göster</translation>
+      <location line="+3"/>
+      <source>Show toasts in fullscreen</source>
+      <translation>Tam ekran toastları göster</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -14878,12 +21175,12 @@ PIN: %1</source>
     <message>
       <location line="+9"/>
       <source>Corner</source>
-      <translation type="unfinished"/>
+      <translation>Köşe</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Where the stack grows from. Automatic keeps the corner the shell has always used</source>
-      <translation type="unfinished"/>
+      <source>Where the stack grows from. Automatic keeps the current corner</source>
+      <translation>Yığın hangi köşeden büyüyor. Otomatik mevcut köşeyi korur</translation>
     </message>
     <message>
       <location line="+7"/>
@@ -14896,125 +21193,138 @@ PIN: %1</source>
       <translation>Şeffaflık ve bulanıklık uygula</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Base transparency</source>
       <translation>Taban şeffaflığı</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+9"/>
       <source>Sound</source>
       <translation>Ses</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <source>Notification volume</source>
-      <translation>Bildirim ses düzeyi</translation>
+      <location line="+4"/>
+      <source>Notification sounds</source>
+      <translation>Bildirim sesleri</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Volume and sound selector</source>
+      <translation>Ses ve ses seçici</translation>
+    </message>
+  </context>
+  <context>
+    <name>ToggleRow</name>
+    <message>
+      <location filename="../modules/nexus/common/ToggleRow.qml" line="+30"/>
+      <source>Beta</source>
+      <translation>Beta</translation>
     </message>
   </context>
   <context>
     <name>Toggles</name>
     <message>
-      <location filename="../modules/utilities/cards/Toggles.qml" line="+132"/>
+      <location filename="../modules/utilities/cards/Toggles.qml" line="+140"/>
       <source>Wi-Fi</source>
-      <translation type="unfinished"/>
+      <translation>Kablosuz ağ</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hotspot</source>
-      <translation type="unfinished"/>
+      <translation>Hotspot</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Bluetooth</source>
-      <translation type="unfinished"/>
+      <translation>Bluetooth</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofon</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Settings</source>
-      <translation type="unfinished"/>
+      <translation>Ayarlar</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Colour picker</source>
-      <translation type="unfinished"/>
+      <source>Color picker</source>
+      <translation>Renk seçici</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Launcher</source>
-      <translation type="unfinished"/>
+      <translation>Başlatıcı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Overview</source>
-      <translation type="unfinished"/>
+      <translation>Genel bakış</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Dashboard</source>
-      <translation type="unfinished"/>
+      <translation>Panel</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kâğıdı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Game mode</source>
-      <translation type="unfinished"/>
+      <translation>Oyun modu</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Pause wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdını duraklat</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Audio visualiser</source>
-      <translation type="unfinished"/>
+      <source>Audio visualizer</source>
+      <translation>Ses görselleştirici</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Night light</source>
-      <translation type="unfinished"/>
+      <translation>Gece ışığı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>EasyEffects</source>
-      <translation type="unfinished"/>
+      <translation>EasyEffects</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Keep awake</source>
-      <translation type="unfinished"/>
+      <translation>Uyanık tut</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Restart shell</source>
-      <translation type="unfinished"/>
+      <translation>Kabuk yeniden başlat</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Do not disturb</source>
-      <translation type="unfinished"/>
+      <translation>Rahatsız etmeyin</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>VPN</source>
-      <translation type="unfinished"/>
+      <translation>VPN</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Quick share</source>
-      <translation type="unfinished"/>
+      <translation>Hızlı paylaş</translation>
     </message>
     <message>
-      <location line="+169"/>
+      <location line="+186"/>
       <source>Quick Toggles</source>
       <translation>Hızlı Anahtarlar</translation>
     </message>
@@ -15024,20 +21334,38 @@ PIN: %1</source>
     <message>
       <location filename="../modules/sidebar/ai/ToolCard.qml" line="+169"/>
       <source>+%1 earlier steps</source>
-      <translation type="unfinished"/>
+      <translation>+%1 önceki adımlar</translation>
+    </message>
+  </context>
+  <context>
+    <name>TrayIcons</name>
+    <message>
+      <location filename="../modules/bar/popouts/TrayIcons.qml" line="+126"/>
+      <source>Show icons</source>
+      <translation>Simgeleri göster</translation>
+    </message>
+    <message>
+      <location line="+91"/>
+      <source>Nothing to place yet</source>
+      <translation>Henüz yerleştirilecek bir şey yok</translation>
+    </message>
+    <message>
+      <location line="+48"/>
+      <source>Tray settings</source>
+      <translation>Tepsi ayarları</translation>
     </message>
   </context>
   <context>
     <name>TrayItem</name>
     <message>
-      <location filename="../modules/bar/components/TrayItem.qml" line="+35"/>
+      <location filename="../modules/bar/components/TrayItem.qml" line="+28"/>
       <source>Left-click activates, right-click opens the menu, middle-click runs the secondary action.</source>
-      <translation type="unfinished"/>
+      <translation>Sol tıklama etkinleştirir, sağ tıklama menüyü açar, orta tıklama ikincil eylemi çalıştırır.</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Left-click activates, middle- or right-click runs the secondary action.</source>
-      <translation type="unfinished"/>
+      <translation>Sol tıklama etkinleştirir, orta veya sağ tıklama ikincil eylemi çalıştırır.</translation>
     </message>
   </context>
   <context>
@@ -15051,59 +21379,157 @@ PIN: %1</source>
   <context>
     <name>TrayRegistry</name>
     <message>
-      <location filename="../services/TrayRegistry.qml" line="+20"/>
+      <location filename="../services/TrayRegistry.qml" line="+17"/>
       <source>Always visible</source>
-      <translation type="unfinished"/>
+      <translation>Her zaman görünür</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Collapse</source>
-      <translation type="unfinished"/>
+      <translation>Daralt</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hidden</source>
-      <translation type="unfinished"/>
+      <translation>Gizli</translation>
+    </message>
+  </context>
+  <context>
+    <name>TypographyPage</name>
+    <message>
+      <location filename="../modules/nexus/pages/wallandstyle/TypographyPage.qml" line="+18"/>
+      <location line="+6"/>
+      <location line="+22"/>
+      <source>Follow system</source>
+      <translation>Sistemi takip et</translation>
+    </message>
+    <message>
+      <location line="-6"/>
+      <source>Choose system font</source>
+      <translation>Sistem fontunu seç</translation>
+    </message>
+    <message>
+      <location line="+21"/>
+      <source>Typography</source>
+      <translation>Tipografi</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Reset typography</source>
+      <translation>Tipografiyi sıfırla</translation>
+    </message>
+    <message>
+      <location line="+23"/>
+      <location line="+17"/>
+      <source>Font</source>
+      <translation>Yazı tipi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Used by every text style in the shell</source>
+      <translation>Kabukta kullanılan her metin stilinde kullanılır</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>System font</source>
+      <translation>Sistem yazı tipi</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Monospace</source>
+      <translation>Monospace</translation>
+    </message>
+    <message>
+      <location line="+17"/>
+      <location line="+18"/>
+      <source>Monospace font</source>
+      <translation>Eş aralıklı yazı tipi</translation>
+    </message>
+    <message>
+      <location line="-17"/>
+      <source>Used by code, terminal previews and fixed width labels</source>
+      <translation>Kod, terminal önizlemeleri ve sabit genişlik etiketlerinde kullanılır</translation>
+    </message>
+    <message>
+      <location line="+24"/>
+      <source>Scale</source>
+      <translation>Ölçek</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Multipliers applied on top of the built-in type sizes.</source>
+      <translation>Çarpanlar, yerleşik tip boyutlarının üzerine uygulanır.</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Follow system text size</source>
+      <translation>Sistem metin boyutunu izle</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Match the text size set in KDE&apos;s settings</source>
+      <translation>KDE ayarlarında belirlenen metin boyutuyla eşleştir</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Font scale</source>
+      <translation>Yazı tipi ölçeği</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Multiplies every text size in the shell</source>
+      <translation>Kabukta her metin boyutunu çarpan</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Spacing scale</source>
+      <translation>Boşluk ölçeği</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Padding scale</source>
+      <translation>İç boşluk ölçeği</translation>
     </message>
   </context>
   <context>
     <name>UninstallDialog</name>
     <message>
-      <location filename="../modules/nexus/common/UninstallDialog.qml" line="+71"/>
+      <location filename="../modules/nexus/common/UninstallDialog.qml" line="+18"/>
       <source>Uninstall Caelestia?</source>
-      <translation type="unfinished"/>
+      <translation>Caelestia&apos;ı kaldır?</translation>
     </message>
     <message>
-      <location line="+10"/>
+      <location line="+3"/>
       <source>Still looking for the uninstaller. Try again in a moment.</source>
-      <translation type="unfinished"/>
+      <translation>Kaldırıcı hala aranıyor. Bir an sonra tekrar deneyin.</translation>
     </message>
     <message>
       <location line="+2"/>
-      <source>This opens the uninstaller in a terminal, where it asks for confirmation of its own. It removes the shell, its config files and its services, and can restore your pre-install configuration from a backup.</source>
-      <translation type="unfinished"/>
+      <source>This opens the uninstaller in a terminal, where it asks for confirmation of its own. It removes the shell, its config files and its services, and can restore your pre-install configuration from a backup.
+
+The bar disappears while it runs: Plasma&apos;s own desktop and panel come back first, so the session stays usable, and a log out afterwards finishes the job.</source>
+      <translation>Bu, kaldırıcıyı bir terminalde açar, burada kendi onayını ister. Kabuk, yapılandırma dosyaları ve hizmetleri kaldırır ve yedekten ön kurulum yapılandırmanızı geri yükleyebilir.
+
+Çalışırken çubuk kaybolur: Plasma&apos;nın kendi masaüstü ve paneli önce geri gelir, böylece oturum kullanılabilir kalır ve ardından oturumu kapatma işi tamamlar.</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>This install belongs to a package, so the package manager owns its files. Remove it with:
 
 %1</source>
-      <translation type="unfinished"/>
+      <translation>Bu kurulum bir pakete ait, bu yüzden paket yöneticisi dosyalarını kontrol eder. Şununla kaldırın:
+
+%1</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>No uninstaller script was found and no known package manager owns this install. Remove it the same way you installed it.</source>
-      <translation type="unfinished"/>
+      <translation>Kaldırıcı betiği bulunamadı ve bilinen bir paket yöneticisi bu kurulumu kontrol etmiyor. Kurulumunuzu yaptığınız aynı şekilde kaldırın.</translation>
     </message>
     <message>
-      <location line="+15"/>
-      <source>Cancel</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
+      <location line="+2"/>
       <source>Uninstall</source>
-      <translation type="unfinished"/>
+      <translation>Kaldır</translation>
     </message>
   </context>
   <context>
@@ -15112,367 +21538,652 @@ PIN: %1</source>
       <location filename="../services/Units.qml" line="+22"/>
       <source>%1°</source>
       <comment>temperature</comment>
-      <translation type="unfinished"/>
+      <translation>%1°</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>%1°F</source>
       <comment>temperature</comment>
-      <translation type="unfinished"/>
+      <translation>%1°F</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>%1 K</source>
       <comment>temperature</comment>
-      <translation type="unfinished"/>
+      <translation>%1 K</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1°C</source>
       <comment>temperature</comment>
-      <translation type="unfinished"/>
+      <translation>%1°C</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>%1 B</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 B</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 KB</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 KB</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 MB</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 MB</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 GB</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 GB</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 TB</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 TB</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 KiB</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 KiB</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 MiB</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 MiB</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 GiB</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 GiB</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 TiB</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 TiB</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 B/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 B/s</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 KB/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 KB/s</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 MB/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 MB/s</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 GB/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 GB/s</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 TB/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 TB/s</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 KiB/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 KiB/s</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 MiB/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 MiB/s</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 GiB/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 GiB/s</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 TiB/s</source>
       <comment>data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 TiB/s</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>%1 %2</source>
       <comment>value and data unit</comment>
-      <translation type="unfinished"/>
+      <translation>%1 %2</translation>
     </message>
     <message>
       <location line="+34"/>
       <source>%1 / %2</source>
       <comment>used / total amount</comment>
-      <translation type="unfinished"/>
+      <translation>%1 / %2</translation>
     </message>
     <message>
       <location line="+30"/>
       <source>%1d</source>
-      <translation type="unfinished"/>
+      <translation>%1d</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>%1h</source>
-      <translation type="unfinished"/>
+      <translation>%1h</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>%1m</source>
-      <translation type="unfinished"/>
+      <translation>%1m</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>%1 day</source>
-      <translation type="unfinished"/>
+      <translation>%1 gün</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>%1 days</source>
-      <translation type="unfinished"/>
+      <translation>%1 gün</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>%1 hour</source>
-      <translation type="unfinished"/>
+      <translation>%1 saat</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>%1 hours</source>
-      <translation type="unfinished"/>
+      <translation>%1 saat</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>%1 minute</source>
-      <translation type="unfinished"/>
+      <translation>%1 dakika</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>%1 minutes</source>
-      <translation type="unfinished"/>
+      <translation>%1 dakika</translation>
     </message>
   </context>
   <context>
     <name>UpdateChecker</name>
     <message>
-      <location filename="../services/UpdateChecker.qml" line="+365"/>
-      <source>Done!</source>
-      <translation>Bitti!</translation>
+      <location filename="../services/UpdateChecker.qml" line="+528"/>
+      <location line="+23"/>
+      <source>The update check failed</source>
+      <translation>Güncelleme kontrolü başarısız oldu</translation>
     </message>
     <message>
-      <location line="+18"/>
-      <source>Preparing shell build...</source>
-      <translation>Kabuk derlemesi hazırlanıyor...</translation>
-    </message>
-    <message>
-      <location line="+31"/>
-      <source>Starting…</source>
-      <translation>Başlatılıyor…</translation>
-    </message>
-    <message>
-      <location line="+15"/>
-      <source>Canceled</source>
-      <translation>İptal edildi</translation>
-    </message>
-    <message>
-      <location line="+103"/>
-      <location line="+21"/>
+      <location line="+39"/>
+      <location line="+20"/>
       <source>Release</source>
       <translation>Sürüm</translation>
     </message>
     <message>
-      <location line="-19"/>
+      <location line="-18"/>
       <source>GitHub release</source>
       <translation>GitHub sürümü</translation>
     </message>
     <message>
-      <location line="+21"/>
+      <location line="+20"/>
       <source>Tag</source>
       <translation>Etiket</translation>
     </message>
   </context>
   <context>
-    <name>UpdateIndicator</name>
+    <name>UpdateConfirmDialog</name>
     <message>
-      <location filename="../modules/bar/components/UpdateIndicator.qml" line="+47"/>
-      <source>Caelestia updates</source>
-      <translation>Caelestia güncellemeleri</translation>
+      <location filename="../modules/nexus/common/UpdateConfirmDialog.qml" line="+16"/>
+      <source>Restore %1?</source>
+      <translation>%1 geri yüklesin mi?</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>This reinstalls an older version over the one installed now. Your settings are backed up first, and the shell restarts when it finishes.</source>
+      <translation>Bu, şu anda kurulu olanın üzerine eski bir sürümü yeniden kurar. Ayarlarınız önce yedeklenir ve kabuk bitince yeniden başlatılır.</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>This replaces %1 with %2. Your settings are backed up first, and the shell restarts when it finishes.</source>
+      <translation>Bu, %1 yerine %2 koyar. Ayarlarınız önce yedeklenir ve kabuk bitince yeniden başlatılır.</translation>
     </message>
     <message>
       <location line="+2"/>
-      <source>Left-click to open the Updates page. Right-click to check for updates</source>
-      <translation>Güncellemeler sayfasını açmak için sol tıklayın. Güncellemeleri denetlemek için sağ tıklayın</translation>
+      <source>Restore</source>
+      <translation>Geri yükle</translation>
+    </message>
+  </context>
+  <context>
+    <name>UpdateIndicator</name>
+    <message>
+      <location filename="../modules/bar/components/UpdateIndicator.qml" line="+21"/>
+      <source>Caelestia updates: %1</source>
+      <translation>Caelestia güncellemeleri: %1</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Left-click to open the Updates page. Right-click for the icon&apos;s menu, where updates can be checked now</source>
+      <translation>Güncellemeler sayfasını açmak için sol tıklayın. İkonun menüsünü açmak için sağ tıklayın, burada güncellemeler şimdi kontrol edilebilir</translation>
+    </message>
+  </context>
+  <context>
+    <name>UpdateStatus</name>
+    <message>
+      <location filename="../services/UpdateStatus.qml" line="+48"/>
+      <source>less than a minute</source>
+      <translation>bir dakikadan az</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>%1 min</source>
+      <translation>%1 dk</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>%1 h</source>
+      <translation>%1 h</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1 d</source>
+      <translation>%1 d</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>checking now</source>
+      <translation>şu anda kontrol ediliyor</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>not checked yet</source>
+      <translation>henüz kontrol edilmedi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>checked %1 ago</source>
+      <translation>%1 önce kontrol edildi</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>next in %1</source>
+      <translation>%1 içinde bir sonraki</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>last success %1 ago</source>
+      <translation>%1 önceki başarı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>never checked successfully</source>
+      <translation>hiç başarıyla kontrol edilmedi</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Restore %1?</source>
+      <translation>%1 geri yüklesin mi?</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Reinstall %1?</source>
+      <translation>%1 yeniden kurulsun mu?</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Update to %1?</source>
+      <translation>%1&apos;e güncellensin mi?</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Restore %1</source>
+      <translation>%1 geri yüklesin</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Reinstall %1</source>
+      <translation>%1 yeniden kurulsun</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+121"/>
+      <source>Update to %1</source>
+      <translation>%1&apos;e güncellensin</translation>
+    </message>
+    <message>
+      <location line="-115"/>
+      <source>Log out and back in when it finishes</source>
+      <translation>bitince oturumu kapatıp tekrar giriş yapın</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>The shell restarts when it finishes</source>
+      <translation>bitince kabuk yeniden başlatılır</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>also upgrades system packages</source>
+      <translation>ayrıca sistem paketlerini yükseltir</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>the shell restarts</source>
+      <translation>kabuk yeniden başlatılır</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>%1 downloaded</source>
+      <translation>%1 indirildi</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1 · %2</source>
+      <translation>%1 · %2</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>From %1</source>
+      <translation>%1&apos;dan</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>older version</source>
+      <translation>eski sürüm</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>settings are backed up</source>
+      <translation>ayarlar yedeklendi</translation>
+    </message>
+    <message>
+      <location line="+22"/>
+      <source>Couldn&apos;t start the update</source>
+      <translation>güncelleme başlatılamadı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Run %1 in a terminal instead</source>
+      <translation>bunun yerine bir terminalde %1 çalıştırın</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <location line="+20"/>
+      <location line="+7"/>
+      <source>Copy command</source>
+      <translation>Komutu kopyala</translation>
+    </message>
+    <message>
+      <location line="-27"/>
+      <location line="+11"/>
+      <location line="+9"/>
+      <location line="+7"/>
+      <source>Run in terminal</source>
+      <translation>Terminalde çalıştır</translation>
+    </message>
+    <message>
+      <location line="-17"/>
+      <source>Step %1 of %2</source>
+      <translation>%1 / %2 adımı</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Updating in the terminal</source>
+      <translation>Terminalde güncelleniyor</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Starting the update…</source>
+      <translation>Güncelleme başlatılıyor…</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Running %1</source>
+      <translation>%1 çalıştırılıyor</translation>
+    </message>
+    <message>
+      <location line="+12"/>
+      <source>Dismiss</source>
+      <translation>Kapat</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>The last update did not finish</source>
+      <translation>Son güncelleme tamamlanmadı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Run the update again to see why</source>
+      <translation>Nedenini görmek için güncellemeyi tekrar çalıştırın</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1 did not finish</source>
+      <translation>%1 tamamlanmadı</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Updated to %1</source>
+      <translation>%1&apos;e güncellendi</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Update finished</source>
+      <translation>Güncelleme tamamlandı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Log out and back in to load it</source>
+      <translation>Yüklemek için çıkış yapıp tekrar giriş yapın</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>The %1 channel was updated</source>
+      <translation>%1 kanalı güncellendi</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Clear selection</source>
+      <translation>Seçimi temizle</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Checking for updates…</source>
+      <translation>Güncellemeler kontrol ediliyor…</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Couldn&apos;t check for updates</source>
+      <translation>Güncellemeler kontrol edilemedi</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Try again</source>
+      <translation>Tekrar dene</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Caelestia %1 is available</source>
+      <translation>Caelestia %1 kullanılabilir</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>An update is available</source>
+      <translation>Güncelleme mevcut</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1 new commits on %2</source>
+      <translation>%2 üzerinde %1 yeni commit</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Restart &amp; Update</source>
+      <translation>Yeniden başlat &amp; Güncelle</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Update now</source>
+      <translation>Şimdi güncelle</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <location line="+11"/>
+      <location line="+3"/>
+      <source>Check again</source>
+      <translation>Tekrar kontrol et</translation>
+    </message>
+    <message>
+      <location line="-14"/>
+      <source>Download first</source>
+      <translation>Önce indir</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Update checking is off</source>
+      <translation>Güncelleme kontrolü kapalı</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Turn on</source>
+      <translation>Aç</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Installed version unknown</source>
+      <translation>Yüklenmiş sürüm bilinmiyor</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>You&apos;re up to date</source>
+      <translation>Güncel</translation>
     </message>
   </context>
   <context>
     <name>UpdateTimeline</name>
     <message>
-      <location filename="../modules/nexus/common/UpdateTimeline.qml" line="+27"/>
-      <source>feat</source>
-      <translation type="unfinished"/>
+      <location filename="../modules/nexus/common/UpdateTimeline.qml" line="+30"/>
+      <source>New</source>
+      <translation>Yeni</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>fix</source>
-      <translation type="unfinished"/>
+      <source>Fixed</source>
+      <translation>Düzeltildi</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>perf</source>
-      <translation type="unfinished"/>
+      <source>Faster</source>
+      <translation>Daha hızlı</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>refactor</source>
-      <translation type="unfinished"/>
+      <source>Refactor</source>
+      <translation>Yeniden yapılandır</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>style</source>
-      <translation type="unfinished"/>
+      <source>Style</source>
+      <translation>Stil</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>docs</source>
-      <translation type="unfinished"/>
+      <source>Docs</source>
+      <translation>Belgeler</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>test</source>
-      <translation type="unfinished"/>
+      <source>Tests</source>
+      <translation>Testler</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>build</source>
-      <translation type="unfinished"/>
+      <source>Build</source>
+      <translation>Derleme</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>ci</source>
-      <translation type="unfinished"/>
+      <source>CI</source>
+      <translation>CI</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>chore</source>
-      <translation type="unfinished"/>
+      <source>Chore</source>
+      <translation>Çalışma</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>revert</source>
-      <translation type="unfinished"/>
+      <source>Reverted</source>
+      <translation>Geri döndürüldü</translation>
     </message>
     <message>
-      <location line="+230"/>
-      <source>merge</source>
-      <translation type="unfinished"/>
+      <location line="+11"/>
+      <location line="+49"/>
+      <source>Available</source>
+      <translation>Kullanılabilir</translation>
+    </message>
+    <message>
+      <location line="-44"/>
+      <source>Your version</source>
+      <translation>Sürümünüz</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Earlier</source>
+      <translation>Önceki</translation>
+    </message>
+    <message>
+      <location line="+45"/>
+      <source>Current</source>
+      <translation>Şu anki</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Past</source>
+      <translation>Geçmiş</translation>
+    </message>
+    <message>
+      <location line="+273"/>
+      <source>Clear</source>
+      <translation>Temizle</translation>
     </message>
   </context>
   <context>
     <name>Updates</name>
     <message>
-      <location filename="../modules/bar/popouts/Updates.qml" line="+33"/>
-      <source>Checking for updates…</source>
-      <translation>Güncellemeler denetleniyor…</translation>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>New version available on %1</source>
-      <translation>%1 üzerinde yeni sürüm var</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>%1 new commits on %2 branch</source>
-      <translation>%2 dalında %1 yeni işleme</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>System is up to date</source>
-      <translation>Sistem güncel</translation>
-    </message>
-    <message>
-      <location line="+11"/>
-      <source>%1m %2s</source>
-      <translation>%1d %2sn</translation>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>%1s</source>
-      <translation>%1sn</translation>
-    </message>
-    <message>
-      <location line="+64"/>
-      <location line="+78"/>
+      <location filename="../modules/bar/popouts/Updates.qml" line="+32"/>
       <source>Checking…</source>
       <translation>Denetleniyor…</translation>
     </message>
     <message>
-      <location line="-76"/>
-      <source>Last check: not yet</source>
-      <translation>Son denetim: henüz yok</translation>
+      <location line="+2"/>
+      <source>Try again</source>
+      <translation>Tekrar dene</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Last check %1 ago</source>
-      <translation>Son denetim %1 önce</translation>
-    </message>
-    <message>
-      <location line="+20"/>
-      <source>Next check in %1</source>
-      <translation>Sonraki denetim %1 içinde</translation>
-    </message>
-    <message>
-      <location line="+55"/>
       <source>Check for updates</source>
       <translation>Güncellemeleri denetle</translation>
     </message>
     <message>
-      <location line="+40"/>
+      <location line="+147"/>
       <source>Open Updates</source>
       <translation>Güncellemeleri Aç</translation>
     </message>
@@ -15485,159 +22196,129 @@ PIN: %1</source>
   <context>
     <name>UpdatesPage</name>
     <message>
-      <location filename="../modules/nexus/pages/UpdatesPage.qml" line="+141"/>
+      <location filename="../modules/nexus/pages/UpdatesPage.qml" line="+160"/>
       <source>Updates</source>
       <translation>Güncellemeler</translation>
     </message>
     <message>
-      <location line="+4"/>
-      <source>Help</source>
-      <translation type="unfinished"/>
+      <location line="+143"/>
+      <source>Dismiss</source>
+      <translation>Kapat</translation>
     </message>
     <message>
-      <location line="+95"/>
-      <source>Restore to %1?</source>
-      <translation>%1 sürümüne geri dönülsün mü?</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Reinstall %1?</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+2"/>
-      <source>Install %1?</source>
-      <translation>%1 kurulsun mu?</translation>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>New version available on %1</source>
-      <translation>%1 üzerinde yeni sürüm var</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>%1 new commits on %2</source>
-      <translation>%2 üzerinde %1 yeni işleme</translation>
-    </message>
-    <message>
-      <location line="+3"/>
-      <source>Installed version unknown</source>
-      <translation>Kurulu sürüm bilinmiyor</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>You&apos;re up to date</source>
-      <translation>Her şey güncel</translation>
-    </message>
-    <message>
-      <location line="+8"/>
-      <source>Installed: %1</source>
-      <translation>Kurulu: %1</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Channel: %1</source>
-      <translation>Kanal: %1</translation>
-    </message>
-    <message>
-      <location line="+14"/>
-      <source>Restore</source>
-      <translation>Geri yükle</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Reinstall</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+2"/>
-      <source>Install %1</source>
-      <translation>%1 kur</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Install Update</source>
-      <translation>Güncellemeyi Kur</translation>
-    </message>
-    <message>
-      <location line="+22"/>
-      <source>Cancel</source>
-      <translation>İptal</translation>
-    </message>
-    <message>
-      <location line="+1"/>
+      <location line="+23"/>
       <source>Checking…</source>
       <translation>Denetleniyor…</translation>
     </message>
     <message>
+      <location line="+38"/>
+      <source>Release notes</source>
+      <translation>Yayın notları</translation>
+    </message>
+    <message>
+      <location line="+15"/>
+      <source>Open on GitHub</source>
+      <translation>GitHub&apos;da aç</translation>
+    </message>
+    <message>
+      <location line="+22"/>
+      <source>Automatic Updates</source>
+      <translation>Otomatik Güncellemeler</translation>
+    </message>
+    <message>
       <location line="+1"/>
-      <source>Check</source>
-      <translation>Denetle</translation>
+      <source>Checked every 30 minutes, and once when the shell starts</source>
+      <translation>Her 30 dakikada bir kontrol edilir, ve kabuk başlatıldığında bir kez</translation>
     </message>
     <message>
-      <location line="+29"/>
-      <source>General</source>
-      <translation>Genel</translation>
-    </message>
-    <message>
-      <location line="+5"/>
+      <location line="+8"/>
       <source>Update channel</source>
       <translation>Güncelleme kanalı</translation>
     </message>
     <message>
-      <location line="+2"/>
+      <location line="+1"/>
       <source>Stable releases</source>
       <translation>Kararlı sürümler</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>Development builds - may be unstable</source>
-      <translation>Geliştirme derlemeleri - kararsız olabilir</translation>
+      <location line="+0"/>
+      <source>Development builds (may be unstable)</source>
+      <translation>Geliştirme derlemeleri (kararsız olabilir)</translation>
     </message>
     <message>
-      <location line="+14"/>
-      <source>Show Update Indicator</source>
-      <translation>Güncelleme Göstergesini Göster</translation>
+      <location line="+19"/>
+      <source>System packages</source>
+      <translation>Sistem paketleri</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>Show a notification icon in the taskbar when updates are available</source>
-      <translation>Güncelleme olduğunda görev çubuğunda bir bildirim simgesi gösterir</translation>
+      <source>Also notify about distribution and Flatpak updates. Turn off if your system already does</source>
+      <translation>Dağıtım ve Flatpak güncellemeleri hakkında da bildirim gönder. Sisteminiz zaten yapıyorsa kapatın</translation>
     </message>
     <message>
       <location line="+9"/>
-      <source>Open Backup Folder</source>
-      <translation>Yedek Klasörünü Aç</translation>
+      <source>Backup folder</source>
+      <translation>Yedek klasörü</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>View your previously backed-up configuration files</source>
-      <translation>Daha önce yedeklenen yapılandırma dosyalarınızı görüntüleyin</translation>
+      <source>Your settings are saved here before each update</source>
+      <translation>Güncellemelerden önce ayarlarınız burada kaydedilir</translation>
     </message>
     <message>
       <location line="+34"/>
-      <source>Switching to %1…</source>
-      <translation>%1 kanalına geçiliyor…</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Version History</source>
-      <translation>Sürüm Geçmişi</translation>
+      <source>Commit history</source>
+      <translation>Commit geçmişi</translation>
     </message>
     <message>
       <location line="+0"/>
-      <source>Commit History</source>
-      <translation>İşleme Geçmişi</translation>
+      <source>Version history</source>
+      <translation>Sürüm geçmişi</translation>
     </message>
     <message>
-      <location line="+53"/>
+      <location line="+7"/>
+      <source>More…</source>
+      <translation>Daha fazla…</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Less</source>
+      <translation>Azalt</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Hide internal</source>
+      <translation>Dahiliyi gizle</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Internal (%1)</source>
+      <translation>Dahili (%1)</translation>
+    </message>
+    <message>
+      <location line="+24"/>
+      <source>No history yet.</source>
+      <translation>Henüz geçmiş yok.</translation>
+    </message>
+    <message>
+      <location line="+8"/>
       <source>Loading…</source>
       <translation>Yükleniyor…</translation>
     </message>
     <message>
       <location line="+0"/>
-      <source>Load 10 More</source>
-      <translation>10 Tane Daha Yükle</translation>
+      <source>Load older commits</source>
+      <translation>Daha eski commitleri yükle</translation>
+    </message>
+    <message>
+      <location line="+23"/>
+      <source>Troubleshooting</source>
+      <translation>Sorun giderme</translation>
+    </message>
+    <message>
+      <location line="+40"/>
+      <source>Couldn&apos;t open the folder. It is at ~/.config/caelestia-update/backups</source>
+      <translation>Klasör açılamadı. ~/.config/caelestia-update/backups konumunda</translation>
     </message>
   </context>
   <context>
@@ -15645,86 +22326,124 @@ PIN: %1</source>
     <message>
       <location filename="../modules/dashboard/dash/User.qml" line="+216"/>
       <source>up %1</source>
-      <translation type="unfinished"/>
-    </message>
-  </context>
-  <context>
-    <name>UtilitiesPage</name>
-    <message>
-      <location filename="../modules/nexus/pages/UtilitiesPage.qml" line="+11"/>
-      <source>Utilities</source>
-      <translation>Araçlar</translation>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Quick controls</source>
-      <translation>Hızlı denetimler</translation>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Utilities panel</source>
-      <translation>Araçlar paneli</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Choose the cards shown in the panel</source>
-      <translation>Panelde gösterilecek kartları seçin</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Quick toggles</source>
-      <translation>Hızlı anahtarlar</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Choose the controls shown in Quick Toggles</source>
-      <translation>Hızlı Anahtarlar&apos;da gösterilecek denetimleri seçin</translation>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>Performance</source>
-      <translation>Başarım</translation>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Game mode</source>
-      <translation>Oyun kipi</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Auto-enable rules and performance overrides</source>
-      <translation>Otomatik etkinleştirme kuralları ve başarım geçersiz kılmaları</translation>
-    </message>
-    <message>
-      <location line="+5"/>
-      <source>File sharing</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Quick Share</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Send files to nearby devices</source>
-      <translation type="unfinished"/>
+      <translation>%1 kadar yükselt</translation>
     </message>
   </context>
   <context>
     <name>UtilitiesPanel</name>
     <message>
-      <location filename="../modules/nexus/pages/panels/UtilitiesPanel.qml" line="+15"/>
-      <source>Quick toggle</source>
-      <translation>Hızlı anahtar</translation>
+      <location filename="../modules/nexus/pages/panels/UtilitiesPanel.qml" line="+18"/>
+      <source>Wi-Fi</source>
+      <translation>Kablosuz ağ</translation>
     </message>
     <message>
-      <location line="+11"/>
-      <source>General</source>
-      <translation>Genel</translation>
+      <location line="+1"/>
+      <source>Hotspot</source>
+      <translation>Hotspot</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+1"/>
+      <source>Bluetooth</source>
+      <translation>Bluetooth</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>VPN</source>
+      <translation>VPN</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <location line="+145"/>
+      <source>Quick Share</source>
+      <translation>Hızlı Paylaşım</translation>
+    </message>
+    <message>
+      <location line="-142"/>
+      <source>Settings</source>
+      <translation>Ayarlar</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Color Picker</source>
+      <translation>Renk Seçici</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Launcher</source>
+      <translation>Başlatıcı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Overview</source>
+      <translation>Genel bakış</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Dashboard</source>
+      <translation>Panel</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Wallpaper</source>
+      <translation>Duvar kâğıdı</translation>
+    </message>
+    <message>
+      <location line="+3"/>
+      <source>Microphone</source>
+      <translation>Mikrofon</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Do Not Disturb</source>
+      <translation>Rahatsız Etmeyin</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Game Mode</source>
+      <translation>Oyun Modu</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Pause Wallpaper</source>
+      <translation>Duvar kağıdını duraklat</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Audio Visualizer</source>
+      <translation>Ses Görselleştirici</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Night Light</source>
+      <translation>Gece Işığı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>EasyEffects</source>
+      <translation>EasyEffects</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Keep Awake</source>
+      <translation>Uyanık Tut</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Restart Shell</source>
+      <translation>Kabuğu Yeniden Başlat</translation>
+    </message>
+    <message>
+      <location line="+35"/>
+      <source>Quick toggle panel</source>
+      <translation>Hızlı geçiş paneli</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Trigger</source>
+      <translation>Tetikle</translation>
+    </message>
+    <message>
+      <location line="+3"/>
       <source>Enabled</source>
       <translation>Etkin</translation>
     </message>
@@ -15739,7 +22458,7 @@ PIN: %1</source>
       <translation>İmleç ekran kenarına ulaşınca göster</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Hover trigger depth</source>
       <translation>Üzerine gelme tetikleyici derinliği</translation>
     </message>
@@ -15759,7 +22478,7 @@ PIN: %1</source>
       <translation>O kenarın ne kadarının hızlı anahtarları açacağı, genişliklerinin yüzdesi olarak</translation>
     </message>
     <message>
-      <location line="+13"/>
+      <location line="+12"/>
       <source>Drag threshold</source>
       <translation>Sürükleme eşiği</translation>
     </message>
@@ -15768,58 +22487,35 @@ PIN: %1</source>
       <source>Pixels dragged before the quick toggle opens</source>
       <translation>Hızlı anahtar açılmadan önce sürüklenecek piksel miktarı</translation>
     </message>
-  </context>
-  <context>
-    <name>UtilitiesPanelPage</name>
-    <message>
-      <location filename="../modules/nexus/pages/utilities/UtilitiesPanelPage.qml" line="+9"/>
-      <source>Utilities panel</source>
-      <translation>Araçlar paneli</translation>
-    </message>
     <message>
       <location line="+11"/>
-      <source>Visible cards</source>
-      <translation>Görünür kartlar</translation>
+      <source>Panel content</source>
+      <translation>Panel içeriği</translation>
     </message>
     <message>
       <location line="+5"/>
-      <source>Timers</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Show the countdown timers card</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
       <source>Screen Capture</source>
-      <translation type="unfinished"/>
+      <translation>Ekran Yakalama</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show the screen capture card</source>
-      <translation type="unfinished"/>
+      <translation>Ekran yakalama kartını göster</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+8"/>
       <source>GIF Recorder</source>
-      <translation type="unfinished"/>
+      <translation>GIF Kaydedici</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show the Record GIF option in the recorder menu</source>
-      <translation type="unfinished"/>
+      <translation>Kaydedici menüsünde GIF Kaydet seçeneğini göster</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <source>Quick Share</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
+      <location line="+9"/>
       <source>Show the Quick Share card while it is enabled</source>
-      <translation type="unfinished"/>
+      <translation>Hızlı Paylaş kartını etkinken göster</translation>
     </message>
     <message>
       <location line="+8"/>
@@ -15829,7 +22525,47 @@ PIN: %1</source>
     <message>
       <location line="+1"/>
       <source>Show the Quick Toggles card</source>
-      <translation>Hızlı Anahtarlar kartını göster</translation>
+      <translation>Hızlı Değiştiriciler kartını göster</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Quick toggle content</source>
+      <translation>Hızlı geçiş içeriği</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Custom order</source>
+      <translation>Özel sıralama</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Rearrange toggles with drag handles</source>
+      <translation>Sürükle tutma ile değiştiricileri yeniden düzenle</translation>
+    </message>
+    <message>
+      <location line="+17"/>
+      <source>Toggles per page</source>
+      <translation>Sayfa başına değiştiriciler</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Entries shown on each page of the drawer</source>
+      <translation>Çekmece sayfasında gösterilen girişler</translation>
+    </message>
+    <message>
+      <location line="+51"/>
+      <source>Connectivity</source>
+      <translation>Bağlantı</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>Tools</source>
+      <translation>Araçlar</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>System</source>
+      <translation>Sistem</translation>
     </message>
   </context>
   <context>
@@ -15847,24 +22583,24 @@ PIN: %1</source>
     <message>
       <location line="+73"/>
       <source>Login required</source>
-      <translation type="unfinished"/>
+      <translation>Giriş gerekli</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Machine authorization required</source>
-      <translation type="unfinished"/>
+      <translation>Makine yetkilendirmesi gerekli</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Tailscale may not be running</source>
-      <translation type="unfinished"/>
+      <translation>Tailscale çalışmıyor olabilir</translation>
     </message>
     <message>
       <location line="+31"/>
       <location line="+73"/>
       <location line="+46"/>
       <source>Authentication required</source>
-      <translation type="unfinished"/>
+      <translation>Kimlik doğrulama gerekiyor</translation>
     </message>
     <message>
       <location line="-6"/>
@@ -15895,7 +22631,7 @@ PIN: %1</source>
       <location line="+0"/>
       <location line="+5"/>
       <source>%1: %2</source>
-      <translation type="unfinished"/>
+      <translation>%1: %2</translation>
     </message>
     <message>
       <location line="+0"/>
@@ -15903,7 +22639,7 @@ PIN: %1</source>
       <translation>VPN hatası</translation>
     </message>
     <message>
-      <location line="+196"/>
+      <location line="+197"/>
       <location line="+68"/>
       <source>Could not start %1. Is it installed?</source>
       <translation>%1 başlatılamadı. Kurulu mu?</translation>
@@ -15917,74 +22653,84 @@ PIN: %1</source>
   <context>
     <name>ViewOptions</name>
     <message>
-      <location filename="../modules/background/desktopicons/ViewOptions.qml" line="+78"/>
+      <location filename="../modules/background/desktopicons/ViewOptions.qml" line="+79"/>
       <source>Sort by</source>
-      <translation type="unfinished"/>
+      <translation>Sırala</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Name</source>
-      <translation type="unfinished"/>
+      <translation>Ad</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Type</source>
-      <translation type="unfinished"/>
+      <translation>Tür</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Date modified</source>
-      <translation type="unfinished"/>
+      <translation>Değiştirilme tarihi</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Size</source>
-      <translation type="unfinished"/>
+      <translation>Boyut</translation>
     </message>
     <message>
       <location line="+24"/>
       <source>Arrange automatically</source>
-      <translation type="unfinished"/>
+      <translation>Otomatik düzenle</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Keep icons packed; dragging reorders them</source>
-      <translation type="unfinished"/>
+      <translation>Simgeleri sıkıştırılmış tut; sürüklemek yeniden sıralar</translation>
     </message>
     <message>
       <location line="+18"/>
       <source>Rounded icon corners</source>
-      <translation type="unfinished"/>
+      <translation>Yuvarlak simge köşeleri</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>Show previews</source>
+      <translation>Önizlemeleri göster</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>Hide icons</source>
+      <translation>Simgeyi gizle</translation>
     </message>
     <message>
       <location line="+12"/>
       <source>Icon size</source>
-      <translation type="unfinished"/>
+      <translation>Simge boyutu</translation>
     </message>
     <message>
       <location line="+10"/>
       <source>Small</source>
-      <translation type="unfinished"/>
+      <translation>Küçük</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Medium</source>
-      <translation type="unfinished"/>
+      <translation>Orta</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Large</source>
-      <translation type="unfinished"/>
+      <translation>Büyük</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Huge</source>
-      <translation type="unfinished"/>
+      <translation>Devasa</translation>
     </message>
     <message>
       <location line="+15"/>
       <source>Tip: Ctrl+scroll on the desktop also resizes icons</source>
-      <translation type="unfinished"/>
+      <translation>İpucu: Masaüstünde Ctrl+kaydırma simgeleri yeniden boyutlandırır</translation>
     </message>
   </context>
   <context>
@@ -15992,17 +22738,17 @@ PIN: %1</source>
     <message>
       <location filename="../modules/background/desktopicons/widgets/VolumeWidget.qml" line="+25"/>
       <source>Muted</source>
-      <translation type="unfinished"/>
+      <translation>Sessiz</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofon</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Volume</source>
-      <translation type="unfinished"/>
+      <translation>Ses düzeyi</translation>
     </message>
   </context>
   <context>
@@ -16010,7 +22756,7 @@ PIN: %1</source>
     <message>
       <location filename="../modules/nexus/pages/wallandstyle/WallhavenPage.qml" line="+7"/>
       <source>Wallhaven</source>
-      <translation type="unfinished"/>
+      <translation>Wallhaven</translation>
     </message>
   </context>
   <context>
@@ -16018,11 +22764,11 @@ PIN: %1</source>
     <message>
       <location filename="../modules/dashboard/WallhavenTab.qml" line="+136"/>
       <source>Wallhaven</source>
-      <translation type="unfinished"/>
+      <translation>Wallhaven</translation>
     </message>
     <message>
       <location line="+5"/>
-      <source>Search, preview, and set wallpapers instantly</source>
+      <source>Find a wallpaper here and set it without leaving this panel</source>
       <translation>Duvar kâğıtlarını anında arayın, önizleyin ve uygulayın</translation>
     </message>
     <message>
@@ -16081,7 +22827,7 @@ PIN: %1</source>
   <context>
     <name>Wallpaper</name>
     <message>
-      <location filename="../modules/background/Wallpaper.qml" line="+109"/>
+      <location filename="../modules/background/Wallpaper.qml" line="+179"/>
       <source>Wallpaper missing?</source>
       <translation>Duvar kâğıdı eksik mi?</translation>
     </message>
@@ -16097,88 +22843,8 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+13"/>
-      <source>Set it now!</source>
-      <translation>Hemen ayarlayın!</translation>
-    </message>
-  </context>
-  <context>
-    <name>WallpaperAndStyle</name>
-    <message>
-      <location filename="../modules/nexus/pages/WallpaperAndStyle.qml" line="+14"/>
-      <source>Appearance</source>
-      <translation>Görünüm</translation>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Wallpaper</source>
-      <translation>Duvar kâğıdı</translation>
-    </message>
-    <message>
-      <location line="+10"/>
-      <source>Wallpapers</source>
-      <translation>Duvar kâğıtları</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Browse and select wallpapers</source>
-      <translation>Duvar kâğıtlarına göz atın ve seçin</translation>
-    </message>
-    <message>
-      <location line="+6"/>
-      <source>Library &amp; Community</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Wallhaven, online wallpapers, tags and filters</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Wallpaper Settings</source>
-      <translation>Duvar Kâğıdı Ayarları</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Configure wallpaper engine, mixer, and effects</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+0"/>
-      <source>Configure scaling, recoloring, video playback, and slideshows</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+6"/>
-      <location line="+11"/>
-      <source>Lock screen</source>
-      <translation>Kilit ekranı</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Wallpaper sync and lock screen settings</source>
-      <translation>Duvar kâğıdı eşitleme ve kilit ekranı ayarları</translation>
-    </message>
-    <message>
-      <location line="+6"/>
-      <location line="+10"/>
-      <source>Colors</source>
-      <translation>Renkler</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Caelestia owns color management and not skwd-wall.</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+7"/>
-      <source>Theme &amp; Effects</source>
-      <translation>Tema ve Efektler</translation>
-    </message>
-    <message>
-      <location line="+1"/>
-      <source>Islands, Pitch Black, Transparency</source>
-      <translation>Adacıklar, Zifiri Siyah, Şeffaflık</translation>
+      <source>Set wallpaper</source>
+      <translation>Duvar kağıdı ayarla</translation>
     </message>
   </context>
   <context>
@@ -16187,38 +22853,38 @@ PIN: %1</source>
       <location filename="../modules/nexus/pages/wallandstyle/WallpaperCategory.qml" line="+45"/>
       <location line="+38"/>
       <source>Videos</source>
-      <translation type="unfinished"/>
+      <translation>Videolar</translation>
     </message>
     <message>
       <location line="-37"/>
       <location line="+28"/>
       <source>GIFs</source>
-      <translation type="unfinished"/>
+      <translation>GIF&apos;ler</translation>
     </message>
     <message>
       <location line="-27"/>
       <location line="+18"/>
       <source>Images</source>
-      <translation type="unfinished"/>
+      <translation>Görseller</translation>
     </message>
     <message>
       <location line="-17"/>
       <location line="+8"/>
       <source>All</source>
-      <translation type="unfinished"/>
+      <translation>Tümü</translation>
     </message>
   </context>
   <context>
     <name>WallpaperSelect</name>
     <message>
       <location filename="../modules/nexus/pages/wallandstyle/WallpaperSelect.qml" line="+113"/>
-      <source>Select wallpaper</source>
-      <translation>Duvar kâğıdı seç</translation>
+      <source>Wallpapers</source>
+      <translation>Duvar kâğıtları</translation>
     </message>
     <message>
-      <location line="+42"/>
+      <location line="+58"/>
       <source>Current wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Mevcut duvar kağıdı</translation>
     </message>
     <message>
       <location line="+16"/>
@@ -16227,8 +22893,8 @@ PIN: %1</source>
     </message>
     <message>
       <location line="+7"/>
-      <source>Select an image</source>
-      <translation>Bir görsel seçin</translation>
+      <source>Image</source>
+      <translation>Görüntü</translation>
     </message>
     <message>
       <location line="+1"/>
@@ -16270,7 +22936,7 @@ PIN: %1</source>
       <translation>Tümü</translation>
     </message>
     <message>
-      <location line="+165"/>
+      <location line="+150"/>
       <source>No local wallpapers found</source>
       <translation>Yerel duvar kâğıdı bulunamadı</translation>
     </message>
@@ -16278,210 +22944,310 @@ PIN: %1</source>
   <context>
     <name>WallpaperSettingsPage</name>
     <message>
-      <location filename="../modules/nexus/pages/wallandstyle/WallpaperSettingsPage.qml" line="+24"/>
+      <location filename="../modules/nexus/pages/wallandstyle/WallpaperSettingsPage.qml" line="+29"/>
+      <source>Auto</source>
+      <translation>Otomatik</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Quickshell</source>
+      <translation>Quickshell</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>skwd / Plasma</source>
+      <translation>skwd / Plasma</translation>
+    </message>
+    <message>
+      <location line="+4"/>
       <source>Crop</source>
-      <translation type="unfinished"/>
+      <translation>Kırp</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Fit</source>
-      <translation type="unfinished"/>
+      <translation>Uyumlu</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Stretch</source>
-      <translation type="unfinished"/>
+      <translation>Gerçekleştir</translation>
     </message>
     <message>
-      <location line="+64"/>
+      <location line="+15"/>
+      <source>Wallpaper for %1</source>
+      <translation>%1 için duvar kağıdı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Media files</source>
+      <translation>Ortam dosyaları</translation>
+    </message>
+    <message>
+      <location line="+70"/>
       <source>Wallpaper Settings</source>
       <translation>Duvar Kâğıdı Ayarları</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Sure?</source>
-      <translation type="unfinished"/>
+      <translation>Emin misiniz?</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Reset settings</source>
-      <translation type="unfinished"/>
+      <translation>Ayarları sıfırla</translation>
     </message>
     <message>
-      <location line="+68"/>
+      <location line="+60"/>
+      <source>Wallpaper engine</source>
+      <translation>Duvar kağıdı motoru</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Select which engine renders the desktop wallpaper</source>
+      <translation>Masaüstü duvar kağıdını hangi motorun çizeceğini seçin</translation>
+    </message>
+    <message>
+      <location line="+16"/>
       <source>Managed by skwd-wall</source>
-      <translation type="unfinished"/>
+      <translation>skwd-wall tarafından yönetiliyor</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Wallpaper settings and effects are configured directly through skwd-wall.</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı ayarları ve efektleri doğrudan skwd-wall üzerinden yapılandırılır</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>General Settings</source>
-      <translation type="unfinished"/>
+      <translation>Genel Ayarlar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Configure wallpaper engine and display options</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı motorunu ve görüntüleme seçeneklerini yapılandır</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Wallpaper Mixer</source>
-      <translation type="unfinished"/>
+      <translation>Duvar Kağıdı Karıştırıcı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Blend and layer multiple wallpapers</source>
-      <translation type="unfinished"/>
+      <translation>Birden çok duvar kağıdını karıştır ve katmanla</translation>
     </message>
     <message>
-      <location line="+7"/>
-      <location line="+32"/>
+      <location line="+6"/>
+      <location line="+110"/>
       <source>Shaders &amp; Effects</source>
-      <translation type="unfinished"/>
+      <translation>Şaderler &amp; Efektler</translation>
     </message>
     <message>
-      <location line="-31"/>
+      <location line="-109"/>
       <source>Post-processing, blur, and visual filters</source>
-      <translation type="unfinished"/>
+      <translation>Post-işleme, bulanıklaştırma ve görsel filtreler</translation>
     </message>
     <message>
-      <location line="+15"/>
-      <source>Managed by Quickshell</source>
-      <translation type="unfinished"/>
+      <location line="+11"/>
+      <source>Managed by KDE Plasma</source>
+      <translation>KDE Plasma tarafından yönetiliyor</translation>
     </message>
     <message>
       <location line="+1"/>
-      <source>The built-in wallpaper renderer is used because skwd-wall is not installed.</source>
-      <translation type="unfinished"/>
+      <source>skwd-wall is not installed, so wallpaper settings are managed by the Plasma desktop environment.</source>
+      <translation>skwd-wall yüklü değil, bu yüzden duvar kağıdı ayarları Plasma masaüstü ortamı tarafından yönetiliyor.</translation>
     </message>
     <message>
-      <location line="+5"/>
+      <location line="+10"/>
+      <source>Managed by Quickshell</source>
+      <translation>Quickshell tarafından yönetiliyor</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>The built-in wallpaper renderer is active. Plasma widgets like visualizer are not visible.</source>
+      <translation>Dahili duvar kağıdı renderleyici etkin. Plasma widgetleri gibi visualizer görünmüyor.</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>The built-in wallpaper renderer is used because skwd-wall is not installed. Plasma widgets like visualizer are not visible.</source>
+      <translation>Dahili duvar kağıdı renderleyici kullanılıyor çünkü skwd-wall yüklü değil. Plasma widgetleri gibi visualizer görünmüyor.</translation>
+    </message>
+    <message>
+      <location line="+7"/>
       <source>Wallpaper scaling</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı ölçeklendirme</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>How the wallpaper image fits the screen</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+18"/>
-      <source>Recolor wallpaper</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı görüntüsünün ekrana nasıl uyduğunu gösterir</translation>
     </message>
     <message>
       <location line="+10"/>
+      <source>Span across screens</source>
+      <translation>Ekranlar arasında yay</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Draw one picture over the whole desktop instead of the same crop on every screen</source>
+      <translation>Her ekranda aynı kesim yerine tüm masaüstü üzerinde tek bir resim çiz</translation>
+    </message>
+    <message>
+      <location line="+14"/>
+      <source>Per-screen wallpapers</source>
+      <translation>Ekran başına duvar kağıtları</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>Enable per-screen wallpapers</source>
+      <translation>Ekran başına duvar kağıdı etkinleştir</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Give any monitor its own picture and scaling; the others keep the shared wallpaper</source>
+      <translation>Her monitöre kendi resmi ve ölçeklendirmesini ver; diğerleri paylaşılan duvar kağıdını korur</translation>
+    </message>
+    <message>
+      <location line="+24"/>
+      <source>Using the shared wallpaper</source>
+      <translation>Paylaşılan duvar kağıdı kullanılıyor</translation>
+    </message>
+    <message>
+      <location line="+5"/>
+      <source>Scaling</source>
+      <translation>Ölçekleme</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>How this monitor&apos;s picture fits its screen</source>
+      <translation>Bu monitörün resmi ekrana nasıl uyduğunu gösterir</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Reset per-screen wallpapers</source>
+      <translation>Her ekran için duvar kağıdını sıfırla</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Use the shared wallpaper on every monitor again</source>
+      <translation>Her monitörde paylaşılan duvar kağıdını tekrar kullan</translation>
+    </message>
+    <message>
+      <location line="+10"/>
+      <source>Recolor wallpaper</source>
+      <translation>Duvar kağıdını yeniden boyan</translation>
+    </message>
+    <message>
+      <location line="+8"/>
       <source>Recolor strength</source>
-      <translation type="unfinished"/>
+      <translation>Boyama gücü</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+11"/>
       <source>Video Wallpapers</source>
-      <translation type="unfinished"/>
+      <translation>Video Duvar Kağıtları</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+4"/>
       <source>Pause video wallpapers</source>
-      <translation type="unfinished"/>
+      <translation>Video duvar kağıtlarını duraklat</translation>
     </message>
     <message>
-      <location line="+7"/>
+      <location line="+6"/>
       <source>Enable video audio</source>
-      <translation type="unfinished"/>
+      <translation>Video sesini etkinleştir</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Pause video on fullscreen</source>
-      <translation type="unfinished"/>
+      <translation>Tam ekran olduğunda videoyu duraklat</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Pause video on tiled windows</source>
-      <translation type="unfinished"/>
+      <translation>Döşenmiş pencerelerde videoyu duraklat</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Pause video on all displays</source>
-      <translation type="unfinished"/>
+      <translation>Tüm ekranlarda videoyu duraklat</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Mute video when media plays</source>
-      <translation type="unfinished"/>
+      <translation>Medya çalarken videoyu sessize al</translation>
     </message>
     <message>
-      <location line="+9"/>
+      <location line="+8"/>
       <source>Playlists &amp; Automation</source>
-      <translation type="unfinished"/>
+      <translation>Çalma Listeleri &amp; Otomasyon</translation>
     </message>
     <message>
-      <location line="+11"/>
+      <location line="+6"/>
       <source>Playlists &amp; Slideshows</source>
-      <translation type="unfinished"/>
+      <translation>Çalma listeleri ve slayt gösterileri</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Manage wallpaper playlists and transition intervals</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı çalma listelerini ve geçiş aralıklarını yönet</translation>
     </message>
     <message>
-      <location line="+8"/>
+      <location line="+7"/>
       <source>Schedule &amp; Timers</source>
-      <translation type="unfinished"/>
+      <translation>Planlama ve Zamanlayıcılar</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Time-based wallpaper rules and schedules</source>
-      <translation type="unfinished"/>
+      <translation>Zaman tabanlı duvar kağıdı kuralları ve planlamalar</translation>
     </message>
     <message>
-      <location line="+12"/>
+      <location line="+6"/>
       <source>Wallpaper slideshow</source>
-      <translation type="unfinished"/>
+      <translation>Duvar kağıdı slayt gösterisi</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Slideshow interval</source>
-      <translation type="unfinished"/>
+      <translation>Slayt gösterisi aralığı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 min</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+9"/>
-      <source>Random order</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+9"/>
-      <source>Shortcuts</source>
-      <translation type="unfinished"/>
+      <translation>%1 dk</translation>
     </message>
     <message>
       <location line="+10"/>
+      <source>Random order</source>
+      <translation>Rastgele sıralama</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Shortcuts</source>
+      <translation>Kısayollar</translation>
+    </message>
+    <message>
+      <location line="+4"/>
       <source>skwd-wall</source>
-      <translation type="unfinished"/>
+      <translation>skwd-wall</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Launch skwd-wall wallpaper changer</source>
-      <translation type="unfinished"/>
+      <translation>skwd-wall duvar kağıdı değiştiriciyi başlat</translation>
     </message>
     <message>
-      <location line="+14"/>
+      <location line="+13"/>
       <source>Caelestia</source>
-      <translation type="unfinished"/>
+      <translation>Caelestia</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Launch Caelestia wallpaper changer</source>
-      <translation type="unfinished"/>
+      <translation>Caelestia duvar kağıdı değiştiriciyi başlat</translation>
     </message>
   </context>
   <context>
@@ -16489,33 +23255,33 @@ PIN: %1</source>
     <message>
       <location filename="../modules/bar/popouts/Weather.qml" line="+59"/>
       <source>H:%1 L:%2</source>
-      <translation type="unfinished"/>
+      <translation>H:%1 L:%2</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Humidity</source>
-      <translation type="unfinished"/>
+      <translation>Nem</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Feels like</source>
       <comment>apparent temperature</comment>
-      <translation type="unfinished"/>
+      <translation>Hissedilen</translation>
     </message>
     <message>
       <location line="+6"/>
       <source>Wind</source>
-      <translation type="unfinished"/>
+      <translation>Rüzgâr</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>%1 km/h</source>
-      <translation type="unfinished"/>
+      <translation>%1 km/s</translation>
     </message>
     <message>
       <location line="+11"/>
       <source>Hourly forecast</source>
-      <translation type="unfinished"/>
+      <translation>Saatlik tahmin</translation>
     </message>
     <message>
       <location filename="../services/Weather.qml" line="+127"/>
@@ -16533,12 +23299,12 @@ PIN: %1</source>
     <message>
       <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/WeatherCard.qml" line="+105"/>
       <source>Feels like %1</source>
-      <translation type="unfinished"/>
+      <translation>Hissedilen %1</translation>
     </message>
     <message>
       <location line="+14"/>
       <source>High %1 • Low %2</source>
-      <translation type="unfinished"/>
+      <translation>Yüksek %1 • Düşük %2</translation>
     </message>
   </context>
   <context>
@@ -16547,18 +23313,168 @@ PIN: %1</source>
       <location filename="../components/widgets/WeatherCards.qml" line="+253"/>
       <source>Now</source>
       <comment>hourly forecast, current hour</comment>
-      <translation type="unfinished"/>
+      <translation>Şimdi</translation>
     </message>
   </context>
   <context>
     <name>WeatherTab</name>
     <message>
-      <location filename="../modules/dashboard/WeatherTab.qml" line="+58"/>
+      <location filename="../modules/dashboard/WeatherTab.qml" line="+57"/>
+      <source>%1 mph</source>
+      <translation>%1 mph</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1 km/h</source>
+      <translation>%1 km/s</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Dry</source>
+      <translation>Kuru</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Comfortable</source>
+      <translation>Konforlu</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Humid</source>
+      <translation>Nemli</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>Very humid</source>
+      <translation>Çok nemli</translation>
+    </message>
+    <message>
+      <location line="+11"/>
+      <source>Same as the air</source>
+      <translation>Hava ile aynı</translation>
+    </message>
+    <message>
+      <location line="+1"/>
+      <source>%1° colder</source>
+      <translation>%1° soğuk</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>%1° warmer</source>
+      <translation>%1° sıcak</translation>
+    </message>
+    <message>
+      <location line="+7"/>
+      <source>Calm</source>
+      <translation>Sakin</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Light air</source>
+      <translation>Hafif hava</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Light breeze</source>
+      <translation>Hafif esinti</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Gentle breeze</source>
+      <translation>Nazik esinti</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Moderate breeze</source>
+      <translation>Orta esinti</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Fresh breeze</source>
+      <translation>Ferah esinti</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Strong breeze</source>
+      <translation>Güçlü rüzgar</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Near gale</source>
+      <translation>Yakın fırtına</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Gale</source>
+      <translation>Fırtına</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Strong gale</source>
+      <translation>Güçlü fırtına</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Storm</source>
+      <translation>Kasırga</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Violent storm</source>
+      <translation>Şiddetli kasırga</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Hurricane force</source>
+      <translation>Kasırga gücü</translation>
+    </message>
+    <message>
+      <location line="+24"/>
+      <source>%1 now</source>
+      <translation>%1 şimdi</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>easing around %1</source>
+      <translation>%1 etrafında yavaşlama</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>staying wet for hours</source>
+      <translation>Saatlerce ıslak kalma</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>snow from %1</source>
+      <translation>%1&apos;dan kar</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>rain from %1</source>
+      <translation>%1&apos;dan yağmur</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>staying dry</source>
+      <translation>Kuru kalma</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <source>high of %1</source>
+      <translation>%1 yüksekliği</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>down to %1 overnight</source>
+      <translation>Gece boyunca %1&apos;e düşme</translation>
+    </message>
+    <message>
+      <location line="+35"/>
       <source>Loading...</source>
       <translation>Yükleniyor...</translation>
     </message>
     <message>
-      <location line="+21"/>
+      <location line="+24"/>
       <source>Sunrise</source>
       <translation>Gün doğumu</translation>
     </message>
@@ -16568,53 +23484,58 @@ PIN: %1</source>
       <translation>Gün batımı</translation>
     </message>
     <message>
-      <location line="+54"/>
+      <location line="+66"/>
+      <source>Rain chance</source>
+      <translation>Yağış ihtimali</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Next %1 hours</source>
+      <translation>Sonraki %1 saat</translation>
+    </message>
+    <message>
+      <location line="+5"/>
       <source>Humidity</source>
       <translation>Nem</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+7"/>
       <source>Feels like</source>
       <comment>apparent temperature</comment>
-      <translation type="unfinished"/>
+      <translation>Hissedilen</translation>
     </message>
     <message>
-      <location line="+6"/>
+      <location line="+7"/>
       <source>Wind</source>
       <translation>Rüzgâr</translation>
     </message>
     <message>
-      <location line="+1"/>
-      <source>%1 km/h</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+19"/>
+      <location line="+17"/>
       <source>Hourly forecast</source>
-      <translation type="unfinished"/>
+      <translation>Saatlik tahmin</translation>
     </message>
     <message>
-      <location line="+62"/>
+      <location line="+70"/>
       <source>7-day forecast</source>
-      <translation type="unfinished"/>
+      <translation>7 günlük tahmin</translation>
     </message>
     <message>
       <location line="+34"/>
       <source>Today</source>
       <comment>forecast column</comment>
-      <translation type="unfinished"/>
+      <translation>Bugün</translation>
     </message>
     <message>
       <location line="+26"/>
       <source>%1 / %2</source>
       <comment>min/max temperature</comment>
-      <translation type="unfinished"/>
+      <translation>%1 / %2</translation>
     </message>
     <message>
-      <location line="+252"/>
+      <location line="+283"/>
       <source>Now</source>
       <comment>hourly forecast, current hour</comment>
-      <translation type="unfinished"/>
+      <translation>Şimdi</translation>
     </message>
   </context>
   <context>
@@ -16622,12 +23543,12 @@ PIN: %1</source>
     <message>
       <location filename="../modules/background/desktopicons/widgets/WeatherWidget.qml" line="+30"/>
       <source>Loading weather…</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu yükleniyor…</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>No weather configured</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu yapılandırılmadı</translation>
     </message>
   </context>
   <context>
@@ -16635,36 +23556,65 @@ PIN: %1</source>
     <message>
       <location filename="../../src/sddm/themes/full/widgets/WelcomeText.qml" line="+13"/>
       <source>Good night</source>
-      <translation type="unfinished"/>
+      <translation>İyi geceler</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Good morning</source>
-      <translation type="unfinished"/>
+      <translation>Günaydın</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Good afternoon</source>
-      <translation type="unfinished"/>
+      <translation>Tünaydın</translation>
+    </message>
+  </context>
+  <context>
+    <name>WhatsNewGate</name>
+    <message>
+      <location filename="../modules/whatsnew/WhatsNewGate.qml" line="+65"/>
+      <source>What&apos;s New</source>
+      <translation>Yeni Neler Var</translation>
     </message>
   </context>
   <context>
     <name>WhatsNewWindow</name>
     <message>
-      <location filename="../modules/whatsnew/WhatsNewWindow.qml" line="+110"/>
-      <location line="+148"/>
+      <location filename="../modules/whatsnew/WhatsNewWindow.qml" line="+161"/>
+      <location line="+133"/>
       <source>What&apos;s New in Caelestia</source>
       <translation>Caelestia&apos;da Neler Yeni</translation>
     </message>
     <message>
-      <location line="-97"/>
-      <source>What&apos;s New</source>
-      <translation type="unfinished"/>
+      <location line="+67"/>
+      <source>Skip</source>
+      <translation>Atlama</translation>
     </message>
     <message>
-      <location line="+421"/>
+      <location line="+70"/>
+      <location line="+8"/>
+      <source>Show after updates</source>
+      <translation>Güncellemelerden sonra göster</translation>
+    </message>
+    <message>
+      <location line="+16"/>
+      <source>Release notes</source>
+      <translation>Yayın notları</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Got it</source>
+      <translation>Anladım</translation>
+    </message>
+    <message>
+      <location line="+71"/>
+      <source>%1 changes</source>
+      <translation>%1 değişiklikleri</translation>
+    </message>
+    <message>
+      <location line="+152"/>
       <source>Open in Settings</source>
-      <translation type="unfinished"/>
+      <translation>Ayarlarda Aç</translation>
     </message>
   </context>
   <context>
@@ -16672,233 +23622,233 @@ PIN: %1</source>
     <message>
       <location filename="../modules/background/desktopicons/WidgetCatalog.qml" line="+14"/>
       <source>Clock &amp; Weather</source>
-      <translation type="unfinished"/>
+      <translation>Saat ve Hava Durumu</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Show weather</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumunu göster</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Show hourly forecast</source>
-      <translation type="unfinished"/>
+      <translation>Saatlik tahmini göster</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Only when the widget is wide enough</source>
-      <translation type="unfinished"/>
+      <translation>Sadece widget yeterince geniş olduğunda</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Weather</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Show forecast</source>
-      <translation type="unfinished"/>
+      <translation>Tahmini göster</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Daily highs and lows below the current weather</source>
-      <translation type="unfinished"/>
+      <translation>Günlük yüksek ve düşük değerler mevcut havanın altında</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Forecast days</source>
-      <translation type="unfinished"/>
+      <translation>Tahmin günleri</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Desktop Clock</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü Saat</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Media</source>
-      <translation type="unfinished"/>
+      <translation>Ortam</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Layout</source>
-      <translation type="unfinished"/>
+      <translation>Düzen</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Artwork beside</source>
-      <translation type="unfinished"/>
+      <translation>Yan resim</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Artwork above</source>
-      <translation type="unfinished"/>
+      <translation>Üst resim</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Artwork background</source>
-      <translation type="unfinished"/>
+      <translation>Arka plan resmi</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Blur the current artwork behind the player</source>
-      <translation type="unfinished"/>
+      <translation>Çalıcı arkasındaki mevcut resmi bulanıklaştır</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Hide when idle</source>
-      <translation type="unfinished"/>
+      <translation>Boşta iken gizle</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Hide the widget while nothing is playing</source>
-      <translation type="unfinished"/>
+      <translation>Çalınan hiçbir şey yokken widget&apos;ı gizle</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Media Shapes</source>
-      <translation type="unfinished"/>
+      <translation>Medya Şekilleri</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Desktop Lyrics</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü Şarkı Sözleri</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>System Monitor</source>
-      <translation type="unfinished"/>
+      <translation>Sistem İzleyici</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Calendar</source>
-      <translation type="unfinished"/>
+      <translation>Takvim</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Show agenda</source>
-      <translation type="unfinished"/>
+      <translation>Ajandayı göster</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>List the picked day&apos;s events next to the month</source>
-      <translation type="unfinished"/>
+      <translation>Seçilen günün etkinliklerini ayın yanına listele</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Note</source>
-      <translation type="unfinished"/>
+      <translation>Not</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Volume</source>
-      <translation type="unfinished"/>
+      <translation>Ses düzeyi</translation>
     </message>
     <message>
       <location line="+7"/>
       <source>Device</source>
-      <translation type="unfinished"/>
+      <translation>Aygıt</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Output</source>
-      <translation type="unfinished"/>
+      <translation>Çıkış</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Microphone</source>
-      <translation type="unfinished"/>
+      <translation>Mikrofon</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Show device name</source>
-      <translation type="unfinished"/>
+      <translation>Cihaz adını göster</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Button</source>
-      <translation type="unfinished"/>
+      <translation>Düğme</translation>
     </message>
     <message>
       <location line="+6"/>
       <location line="+3"/>
       <source>Terminal</source>
-      <translation type="unfinished"/>
+      <translation>Uçbirim</translation>
     </message>
     <message>
       <location line="-1"/>
       <source>Icon</source>
-      <translation type="unfinished"/>
+      <translation>Simge</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Material icon name</source>
-      <translation type="unfinished"/>
+      <translation>Material simge adı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Label</source>
-      <translation type="unfinished"/>
+      <translation>Etiket</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Command</source>
-      <translation type="unfinished"/>
+      <translation>Komut</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Run on click</source>
-      <translation type="unfinished"/>
+      <translation>Tıklamada çalıştır</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Sticker</source>
-      <translation type="unfinished"/>
+      <translation>Çıkartma</translation>
     </message>
     <message>
       <location line="+9"/>
       <source>Image</source>
-      <translation type="unfinished"/>
+      <translation>Görüntü</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>PNG, JPEG, WebP, SVG or GIF</source>
-      <translation type="unfinished"/>
+      <translation>PNG, JPEG, WebP, SVG veya GIF</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Image opacity</source>
-      <translation type="unfinished"/>
+      <translation>Görüntü opaklığı</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Folder View</source>
-      <translation type="unfinished"/>
+      <translation>Klasör Görünümü</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Large Folder</source>
-      <translation type="unfinished"/>
+      <translation>Büyük Klasör</translation>
     </message>
     <message>
       <location line="+5"/>
       <source>Background</source>
-      <translation type="unfinished"/>
+      <translation>Arka plan</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Draw the card behind the widget&apos;s content</source>
-      <translation type="unfinished"/>
+      <translation>Kartı widget&apos;ın içeriğinin arkasına çiz</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Background opacity</source>
-      <translation type="unfinished"/>
+      <translation>Arka plan opaklığı</translation>
     </message>
     <message>
       <location line="+1"/>
       <source>Corner radius</source>
-      <translation type="unfinished"/>
+      <translation>Köşe yarıçapı</translation>
     </message>
   </context>
   <context>
@@ -16906,12 +23856,12 @@ PIN: %1</source>
     <message>
       <location filename="../modules/background/desktopicons/WidgetGallery.qml" line="+45"/>
       <source>Add Widget</source>
-      <translation type="unfinished"/>
+      <translation>Bileşen ekle</translation>
     </message>
     <message>
       <location line="+85"/>
       <source>Drag a widget&apos;s border or corner to resize it; its gear in edit mode opens its settings</source>
-      <translation type="unfinished"/>
+      <translation>Bir widget&apos;ın kenarını veya köşesini sürükleyerek yeniden boyutlandırın; düzenleme kipindeki dişli simgesi ayarlarını açar</translation>
     </message>
   </context>
   <context>
@@ -16919,45 +23869,45 @@ PIN: %1</source>
     <message>
       <location filename="../modules/background/desktopicons/WidgetSettings.qml" line="+27"/>
       <source>Widget</source>
-      <translation type="unfinished"/>
+      <translation>Widget</translation>
     </message>
     <message>
       <location line="+107"/>
       <source>Edit the widget&apos;s settings</source>
-      <translation type="unfinished"/>
+      <translation>Widget&apos;ın ayarlarını düzenle</translation>
     </message>
     <message>
       <location line="+8"/>
       <source>Reset</source>
-      <translation type="unfinished"/>
+      <translation>Sıfırla</translation>
     </message>
   </context>
   <context>
     <name>WidgetSettingsForm</name>
     <message>
-      <location filename="../modules/background/desktopicons/WidgetSettingsForm.qml" line="+251"/>
+      <location filename="../modules/background/desktopicons/WidgetSettingsForm.qml" line="+273"/>
       <source>Choose…</source>
-      <translation type="unfinished"/>
+      <translation>Seç…</translation>
     </message>
     <message>
       <location line="+20"/>
       <source>Choose a folder</source>
-      <translation type="unfinished"/>
+      <translation>Bir klasör seç</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Choose an image</source>
-      <translation type="unfinished"/>
+      <translation>Bir görüntü seçin</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>All folders</source>
-      <translation type="unfinished"/>
+      <translation>Tüm klasörler</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Images</source>
-      <translation type="unfinished"/>
+      <translation>Görseller</translation>
     </message>
   </context>
   <context>
@@ -16986,7 +23936,7 @@ PIN: %1</source>
     <message>
       <location line="+3"/>
       <source>Unknown network</source>
-      <translation type="unfinished"/>
+      <translation>Bilinmeyen ağ</translation>
     </message>
     <message>
       <location line="+43"/>
@@ -17013,25 +23963,109 @@ PIN: %1</source>
   <context>
     <name>WorkspaceTrackerGuard</name>
     <message>
-      <location filename="../services/WorkspaceTrackerGuard.qml" line="+42"/>
-      <source>no reason given</source>
-      <translation type="unfinished"/>
-    </message>
-    <message>
-      <location line="+4"/>
+      <location filename="../services/WorkspaceTrackerGuard.qml" line="+24"/>
       <source>Desktop tracking is off</source>
-      <translation type="unfinished"/>
+      <translation>Masaüstü izleme kapalı</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>KWin refused the workspace tracker (%1). Run caelestia update.</source>
-      <translation type="unfinished"/>
+      <translation>KWin, çalışma alanı izleyicisini (%1) reddetti. Caelestia güncellemesini çalıştırın.</translation>
+    </message>
+    <message>
+      <location line="+41"/>
+      <source>no reason given</source>
+      <translation>nedeni belirtilmedi</translation>
+    </message>
+  </context>
+  <context>
+    <name>WorldPage</name>
+    <message>
+      <location filename="../modules/bar/popouts/clock/WorldPage.qml" line="+53"/>
+      <source>Same time</source>
+      <translation>Aynı zaman</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Today</source>
+      <translation>Bugün</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Tomorrow</source>
+      <translation>Yarın</translation>
+    </message>
+    <message>
+      <location line="+0"/>
+      <source>Yesterday</source>
+      <translation>Dün</translation>
+    </message>
+    <message>
+      <location line="+6"/>
+      <source>Midnight sun</source>
+      <translation>Gece yarısı güneşi</translation>
+    </message>
+    <message>
+      <location line="+2"/>
+      <source>Polar night</source>
+      <translation>Polar gece</translation>
+    </message>
+    <message>
+      <location line="+4"/>
+      <location line="+3"/>
+      <source>Sunrise %1</source>
+      <translation>Gün doğumu %1</translation>
+    </message>
+    <message>
+      <location line="-1"/>
+      <source>Sunset %1</source>
+      <translation>Gün batımı %1</translation>
+    </message>
+    <message>
+      <location line="+59"/>
+      <source>World</source>
+      <translation>Dünya</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>%1 of %2</source>
+      <translation>%1 / %2</translation>
+    </message>
+    <message>
+      <location line="+96"/>
+      <source>Search for a city</source>
+      <translation>Şehir ara</translation>
+    </message>
+    <message>
+      <location line="+80"/>
+      <source>No matching cities</source>
+      <translation>Eşleşen şehir yok</translation>
+    </message>
+    <message>
+      <location line="+24"/>
+      <source>You</source>
+      <translation>Sen</translation>
+    </message>
+    <message>
+      <location line="+247"/>
+      <source>See the time anywhere</source>
+      <translation>Her yerde zamanı gör</translation>
+    </message>
+    <message>
+      <location line="+9"/>
+      <source>Add up to %1 cities, with their sunrise and sunset</source>
+      <translation>%1 şehre kadar ekleyin, güneş doğumu ve batımıyla birlikte</translation>
+    </message>
+    <message>
+      <location line="+8"/>
+      <source>Add a city</source>
+      <translation>Şehir ekle</translation>
     </message>
   </context>
   <context>
     <name>Wrapper</name>
     <message>
-      <location filename="../modules/dashboard/Wrapper.qml" line="+20"/>
+      <location filename="../modules/dashboard/Wrapper.qml" line="+22"/>
       <source>Select a profile picture</source>
       <translation>Bir profil resmi seçin</translation>
     </message>
@@ -17043,22 +24077,22 @@ PIN: %1</source>
     <message>
       <location line="+4"/>
       <source>Profile picture changed</source>
-      <translation type="unfinished"/>
+      <translation>Profil resmi değiştirildi</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Profile picture changed to %1</source>
-      <translation type="unfinished"/>
+      <translation>Profil resmi %1 olarak değiştirildi</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Unable to change profile picture</source>
-      <translation type="unfinished"/>
+      <translation>Profil resmi değiştirilemiyor</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Failed to change profile picture to %1</source>
-      <translation type="unfinished"/>
+      <translation>Profil resmi %1 olarak değiştirilemedi</translation>
     </message>
   </context>
   <context>
@@ -17066,12 +24100,12 @@ PIN: %1</source>
     <message>
       <location filename="../plugin/src/Caelestia/Services/sessionmanager.cpp" line="+128"/>
       <source>Hibernate failed</source>
-      <translation type="unfinished"/>
+      <translation>Hazırlık başarısız</translation>
     </message>
     <message>
       <location line="+0"/>
       <source>Enable hibernation to use this feature.</source>
-      <translation type="unfinished"/>
+      <translation>Bu özelliği kullanmak için hibernasyonu etkinleştirin.</translation>
     </message>
   </context>
   <context>
@@ -17079,92 +24113,92 @@ PIN: %1</source>
     <message>
       <location filename="../plugin/src/Caelestia/Services/weather.cpp" line="+93"/>
       <source>No weather</source>
-      <translation type="unfinished"/>
+      <translation>Hava durumu yok</translation>
     </message>
     <message>
       <location line="+153"/>
       <source>Clear</source>
-      <translation type="unfinished"/>
+      <translation>Temizle</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Partly cloudy</source>
-      <translation type="unfinished"/>
+      <translation>Kısmen bulutlu</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Overcast</source>
-      <translation type="unfinished"/>
+      <translation>Bulutlu</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Fog</source>
-      <translation type="unfinished"/>
+      <translation>Sis</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Drizzle</source>
-      <translation type="unfinished"/>
+      <translation>Hafif yağış</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Freezing drizzle</source>
-      <translation type="unfinished"/>
+      <translation>Donma derecesinde hafif yağış</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Light rain</source>
-      <translation type="unfinished"/>
+      <translation>Hafif yağış</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Rain</source>
-      <translation type="unfinished"/>
+      <translation>Yağmur</translation>
     </message>
     <message>
       <location line="+4"/>
       <source>Heavy rain</source>
-      <translation type="unfinished"/>
+      <translation>Şiddetli yağış</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Light snow</source>
-      <translation type="unfinished"/>
+      <translation>Hafif kar</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Snow</source>
-      <translation type="unfinished"/>
+      <translation>Kar</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Heavy snow</source>
-      <translation type="unfinished"/>
+      <translation>Şiddetli kar</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Light snow showers</source>
-      <translation type="unfinished"/>
+      <translation>Hafif kar yağışı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Heavy snow showers</source>
-      <translation type="unfinished"/>
+      <translation>Şiddetli kar yağışı</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Thunderstorm</source>
-      <translation type="unfinished"/>
+      <translation>Şimşekli fırtına</translation>
     </message>
     <message>
       <location line="+3"/>
       <source>Thunderstorm with hail</source>
-      <translation type="unfinished"/>
+      <translation>Şimşekli fırtına ve dolu</translation>
     </message>
     <message>
       <location line="+2"/>
       <source>Unknown</source>
-      <translation type="unfinished"/>
+      <translation>Bilinmiyor</translation>
     </message>
   </context>
 </TS>

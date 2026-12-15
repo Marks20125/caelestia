@@ -14,8 +14,14 @@ Singleton {
     readonly property int minutes: clock.minutes
     readonly property int seconds: clock.seconds
 
-    /// Dates and times follow the shell language, falling back to the system locale.
     readonly property var locale: !GlobalConfig.general.language || GlobalConfig.general.language === "system" ? Qt.locale() : Qt.locale(GlobalConfig.general.language)
+
+    //: Qt date pattern with the full weekday and month names, e.g. "Tuesday, December 8".
+    readonly property string longDateFormat: qsTr("dddd, MMMM d")
+    //: Qt date pattern with the short weekday and month names, e.g. "Tue, Dec 8".
+    readonly property string shortDateFormat: qsTr("ddd, MMM d")
+    //: Qt date pattern with the short month name and the day, e.g. "Dec 8".
+    readonly property string dayMonthFormat: qsTr("MMM d")
 
     readonly property list<string> timeComponents: format(Units.twelveHourClock ? "hh:mm:A" : "hh:mm").split(":")
     readonly property string hourStr: timeComponents[0] ?? ""
@@ -26,12 +32,10 @@ Singleton {
         return clock.date.toLocaleString(locale, fmt);
     }
 
-    /// A clock time in whichever of the two the user picked for the bar.
     function clockTime(when: date): string {
         return when.toLocaleString(locale, Units.twelveHourClock ? "h:mm A" : "HH:mm");
     }
 
-    /// A day and a time of day, for things that end at a moment rather than on a date.
     function shortDateTime(when: date): string {
         return locale.toString(when, "d MMM") + ", " + clockTime(when);
     }

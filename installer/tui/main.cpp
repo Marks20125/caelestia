@@ -133,6 +133,7 @@ int main(int argc, char** argv) {
             std::cerr << "[installer] phase 1.5: action_select" << std::endl;
             action = UI::action_select();
         }
+        check_signals();
         if (action == "exit") {
             Term::restore();
             return 0;
@@ -140,7 +141,7 @@ int main(int argc, char** argv) {
         if (action == "update" || action == "uninstall") {
             std::cerr << "[installer] action: " << action << std::endl;
             std::string script = g_bundle_dir + (action == "update" ? "/update.sh" : "/uninstall.sh");
-            run_external(script); // exits; does not return
+            run_external(script);
         }
         break;
     }
@@ -148,6 +149,7 @@ int main(int argc, char** argv) {
     std::cerr << "[installer] phase 2: sudo_prompt" << std::endl;
     if (!UI::sudo_prompt()) {
         std::cerr << "[installer] user canceled at sudo prompt" << std::endl;
+        check_signals();
         Term::restore();
         return 0;
     }
@@ -163,6 +165,7 @@ int main(int argc, char** argv) {
         while (!begin && !g_quit) {
             if (!UI::render_menu(root_menu, "CONFIGURATION")) {
                 std::cerr << "[installer] user backed out of menu" << std::endl;
+                check_signals();
                 Term::restore();
                 return 0;
             }
@@ -171,6 +174,7 @@ int main(int argc, char** argv) {
             }
         }
         if (g_quit) {
+            check_signals();
             Term::restore();
             return 0;
         }
@@ -248,7 +252,6 @@ int main(int argc, char** argv) {
         cout << "\nCaelestia installation complete. Remember to log out to activate your new session.\n";
     }
 
-    // Write completion marker so setup.sh can distinguish success from early exit
     std::cerr << "[installer] done (success)" << std::endl;
     return 0;
 }

@@ -6,13 +6,13 @@ import Quickshell.Services.UPower
 import Caelestia
 import Caelestia.Config
 import Caelestia.Services
+import qs.services
 
 Scope {
     id: root
 
     readonly property list<var> warnLevels: [...GlobalConfig.general.battery.warnLevels.values].sort((a, b) => b.level - a.level)
 
-    // UPower reports its initial state as a change shortly after startup, which is not a plug event.
     property bool settled: false
 
     Timer {
@@ -24,7 +24,7 @@ Scope {
     Connections {
         function onOnBatteryChanged(): void {
             const notify = root.settled && GlobalConfig.utilities.toasts.chargingChanged;
-            if (UPower.onBattery) {
+            if (PowerState.onBattery) {
                 if (notify)
                     Toaster.toast(qsTr("Charger unplugged"), qsTr("Battery is discharging"), "power_off");
             } else {
@@ -35,12 +35,12 @@ Scope {
             }
         }
 
-        target: UPower
+        target: PowerState
     }
 
     Connections {
         function onPercentageChanged(): void {
-            if (!UPower.onBattery)
+            if (!PowerState.onBattery)
                 return;
 
             const p = UPower.displayDevice.percentage * 100;

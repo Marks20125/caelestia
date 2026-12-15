@@ -20,6 +20,7 @@
 #include <QStandardPaths>
 
 #include "util/metaenum.hpp"
+#include "caelestia_build.h"
 
 Q_LOGGING_CATEGORY(lcCUtils, "caelestia.cutils", QtInfoMsg)
 
@@ -78,6 +79,7 @@ void CUtils::saveItem(QQuickItem* target, const QUrl& path, const QRect& rect, Q
     this->saveItem(target, path, rect, onSaved, QJSValue());
 }
 
+// NOLINTNEXTLINE(readability-function-cognitive-complexity): guards, grab and completion in one entry point
 void CUtils::saveItem(QQuickItem* target, const QUrl& path, const QRect& rect, QJSValue onSaved, QJSValue onFailed) {
     if (!target) {
         qCWarning(lcCUtils) << "saveItem: a target is required";
@@ -111,13 +113,12 @@ void CUtils::saveItem(QQuickItem* target, const QUrl& path, const QRect& rect, Q
 
     QObject::connect(
         grabResult.data(), &QQuickItemGrabResult::ready, this,
-        [grabResult, scaledRect, path, onSaved, onFailed, this]() {
-            const auto future =
-                QtConcurrent::run([image = grabResult->image(), scaledRect, file = path.toLocalFile()]() {
-                    const auto scaled = scaledRect.isValid() ? image.copy(scaledRect) : image;
-                    const QString parent = QFileInfo(file).absolutePath();
-                    return QDir().mkpath(parent) && scaled.save(file);
-                });
+        [grabResult, scaledRect, path, onSaved, onFailed, this] {
+            const auto future = QtConcurrent::run([image = grabResult->image(), scaledRect, file = path.toLocalFile()] {
+                const auto scaled = scaledRect.isValid() ? image.copy(scaledRect) : image;
+                const QString parent = QFileInfo(file).absolutePath();
+                return QDir().mkpath(parent) && scaled.save(file);
+            });
 
             auto* watcher = new QFutureWatcher<bool>(this);
             auto* engine = qmlEngine(this);
@@ -287,10 +288,6 @@ QString CUtils::enumToString(const QVariant& value) {
     return QString::fromUtf8(key);
 }
 
-#ifndef CAELESTIA_VERSION
-#define CAELESTIA_VERSION ""
-#endif
-
 QString CUtils::version() const {
     return QStringLiteral(CAELESTIA_VERSION);
 }
@@ -417,6 +414,13 @@ QList<QQuickItem*> CUtils::findChildrenMatching(QQuickItem* root, const QString&
             children);
     }
     return children;
+}
+
+void CUtils::trimComponentCache() const {
+    if (auto* engine = qmlEngine(this)) {
+        engine->collectGarbage();
+        engine->trimComponentCache();
+    }
 }
 
 } // namespace caelestia

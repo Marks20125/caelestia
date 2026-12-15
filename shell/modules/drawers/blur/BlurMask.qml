@@ -18,9 +18,12 @@ Region {
     property real blurOffsetRight: 0
     property matrix4x4 deformMatrix
     property real radius: (target && target["radius"] !== undefined) ? target["radius"] : Surface.panelRounding
+    property real invertedRadius: 0
+    property bool live: true
 
     property BlurOffsets offsets: BlurOffsets {
         target: root.target
+        live: root.live
         contentItem: root.contentItem
         vAnchor: root.vAnchor
         hAnchor: root.hAnchor
@@ -31,6 +34,7 @@ Region {
         blurOffsetRight: root.blurOffsetRight
         deformMatrix: root.deformMatrix
         radius: root.radius
+        invertedRadius: root.invertedRadius
     }
 
     BlurBodies {
@@ -58,8 +62,17 @@ Region {
         rRight: root.offsets.rRight
     }
 
-    // Pure native blur fallback: a static rectangle covering the widget's layout area,
-    // explicitly avoiding 'item: root.target' so we don't inherit its deformMatrix.
+    BlurInvertedCorners {
+        vAnchor: root.vAnchor
+        hAnchor: root.hAnchor
+        blurQuality: root.offsets.blurSettings.blurQuality
+        bX: root.offsets.bX
+        bY: root.offsets.bY
+        bW: root.offsets.bW
+        bH: root.offsets.bH
+        ir: root.offsets.ir
+    }
+
     Region {
         x: (!GlobalConfig.appearance.blurMask && root.offsets.isActive) ? (root.offsets.tX + root.offsets.deformOffsetX) : 0
         y: (!GlobalConfig.appearance.blurMask && root.offsets.isActive) ? (root.offsets.tY + root.offsets.deformOffsetY) : 0

@@ -80,11 +80,14 @@ else
 fi
 
 caelestia_toolchain_stamp() {
-    local cmake_ver qt_ver cava
+    local cmake_ver qt_ver cava protobuf openssl
     cmake_ver="$(cmake --version | head -n1 | grep -oE '[0-9]+\.[0-9]+' | head -n1)"
     qt_ver="$(pkg-config --modversion Qt6Core 2>/dev/null | grep -oE '^[0-9]+\.[0-9]+' || true)"
     cava="$(cava_state)"
-    printf 'bundle:%s cmake:%s qt6core:%s gen:%s cava:%s\n' "$BUNDLE_DIR" "$cmake_ver" "$qt_ver" "$CMAKE_GENERATOR" "$cava"
+    protobuf="$(pkg-config --modversion protobuf 2>/dev/null || true)"
+    openssl="$(pkg-config --modversion openssl 2>/dev/null || true)"
+    printf 'bundle:%s cmake:%s qt6core:%s gen:%s cava:%s protobuf:%s openssl:%s\n' \
+        "$BUNDLE_DIR" "$cmake_ver" "$qt_ver" "$CMAKE_GENERATOR" "$cava" "$protobuf" "$openssl"
 }
 
 caelestia_normalise_stamp() {
@@ -145,16 +148,6 @@ cleanup_legacy_lockscreen() {
     fi
 }
 
-# The shell used to load every font under `assets/fonts`, so an install can hold two copies
-# of them: the tree's own, which the CMake install puts in the config directory and never
-# deletes files from, and the copy the 12-fetch-assets.sh step (since removed) downloaded
-# into the user's asset directory. Nothing reads either directory now, and the two together
-# are about 600 MiB on a machine that has both. Only what those two mechanisms could have
-# put there is removed; anything the user added themselves stays.
-#
-# A package's tree lives under /etc and belongs to pacman, which drops the fonts with the
-# upgrade that removes them from the package, so install_shell_config() resolves to the
-# package's path there and the packaged half returns before this runs anyway.
 cleanup_legacy_fonts() {
     local -a roots=(
         "$(dirname -- "$(install_shell_config)")/assets/fonts"
@@ -174,8 +167,6 @@ cleanup_legacy_fonts() {
             fi
         done
 
-        # The download copied the tree's own three-line README along with the fonts, and it
-        # describes a directory nothing reads now. Only that exact text is removed.
         if [[ "$(head -n 1 "$root/README.md" 2>/dev/null || true)" == "# Fonts" ]]; then
             rm -f "$root/README.md"
         fi
@@ -281,6 +272,12 @@ export CCACHE_DIR
 mkdir -p "$CCACHE_DIR"
 if command -v ccache >/dev/null 2>&1; then
     ccache --max-size 8G >/dev/null 2>&1 || true
+    # PCH compilations only enter the cache when ccache is told that the defines
+    # the compiler injects for a precompiled header are not poison, and the
+    # compiler is told to record the pragma that lets direct mode replay it.
+    export CCACHE_SLOPPINESS="${CCACHE_SLOPPINESS:-pch_defines,time_macros}"
+    export CCACHE_COMPILERCHECK="${CCACHE_COMPILERCHECK:-content}"
+    export CCACHE_BASEDIR="${CCACHE_BASEDIR:-$BUNDLE_DIR}"
 fi
 
 
@@ -321,15 +318,6 @@ if [[ "${CAELESTIA_SETUP_RUNNING:-0}" == "0" ]]; then
     info "Updating autostart environment variables"
     if [[ -f "$BUNDLE_DIR/scripts/10-autostart.sh" ]]; then
         bash "$BUNDLE_DIR/scripts/10-autostart.sh" || warn "10-autostart.sh failed"
-    fi
-
-    # The default wallpaper pack is a step of its own in a full install, but an
-    # update only runs 03-deploy-configs, this script and 09-system-tweaks, so
-    # fetch it from here to keep updates supplied with it. The script is
-    # idempotent: it exits on its own once the pack is already present.
-    info "Downloading the default wallpaper pack..."
-    if [[ -f "$BUNDLE_DIR/scripts/03a-wallpapers.sh" ]]; then
-        bash "$BUNDLE_DIR/scripts/03a-wallpapers.sh" || warn "03a-wallpapers.sh failed"
     fi
 fi
 
@@ -380,8 +368,27 @@ checkout_may_use_prebuilt() {
     [[ "$head" == "$(git -C "$BUNDLE_DIR" rev-parse --verify --quiet refs/remotes/origin/main 2>/dev/null || true)" ]]
 }
 
+# A prebuilt archive carries plugins compiled against one distribution's shared
+# libraries. Qt's feature version names the archive, but the plugins also link
+# protobuf and OpenSSL directly, and libcava drags in sndio, whose sonames move
+# on schedules of their own. Resolve them against this system before the archive
+# replaces an install: filling ~/.local with a plugin that cannot load turns a
+# stale shell into one that does not start at all.
+prebuilt_modules_resolve() {
+    local root="$1" module unresolved result missing=0
+    command -v ldd >/dev/null 2>&1 || return 0
+    while IFS= read -r -d '' module; do
+        result="$(ldd "$module" 2>/dev/null || true)"
+        unresolved="$(printf '%s\n' "$result" | grep -E '=>[[:space:]]+not found' || true)"
+        [[ -n "$unresolved" ]] || continue
+        missing=1
+        printf '  %s\n%s\n' "${module#"$root"/}" "$unresolved" >&2
+    done < <(find "$root" -type f -name 'libcaelestia-*.so*' -print0 2>/dev/null)
+    (( missing == 0 ))
+}
+
 try_download_prebuilt_shell() {
-    local arch qt_abi tag tmp_archive url checksum_status asset candidate listing
+    local arch qt_abi tag tmp_archive url checksum_status asset candidate listing staging
     arch="$(uname -m)"
     [[ "$arch" == "x86_64" ]] || return 1
     [[ -f /etc/arch-release ]] || return 1
@@ -439,6 +446,29 @@ try_download_prebuilt_shell() {
         rm -f "$listing" "$tmp_archive"
         return 1
     fi
+
+    # The archive's Qt feature version says nothing about the libraries its plugins
+    # link beyond Qt. Unpack the tree on its own first, so a plugin that asks for a
+    # soname this system no longer has is found here instead of after it has
+    # replaced the working install.
+    staging="$(mktemp -d)" || {
+        rm -f "$listing" "$tmp_archive"
+        return 1
+    }
+    if ! tar -C "$staging" -xzf "$tmp_archive" lib; then
+        warn "Failed to unpack the prebuilt shell archive for a dependency check."
+        rm -rf "$staging"
+        rm -f "$listing" "$tmp_archive"
+        return 1
+    fi
+    if ! prebuilt_modules_resolve "$staging/lib"; then
+        warn "Prebuilt shell artifacts need shared libraries this system does not provide - falling back to a local build."
+        rm -rf "$staging"
+        rm -f "$listing" "$tmp_archive"
+        return 1
+    fi
+    rm -rf "$staging"
+
     if ! tar -C "$HOME/.local" -xzf "$tmp_archive" lib bin \
         || ! tar -C "$HOME/.config" -xzf "$tmp_archive" quickshell; then
         warn "Failed to extract the prebuilt shell archive"
@@ -493,7 +523,7 @@ else
 
     info "Configuring CMake..."
     prepare_build_dir build
-    cmake -G "$CMAKE_GENERATOR" -B build -DCMAKE_BUILD_TYPE=Release -DCAELESTIA_CACHE_DEPS=ON -DCAELESTIA_OFFLINE="${CAELESTIA_OFFLINE:-OFF}" -DCMAKE_INSTALL_PREFIX="$HOME/.local" -DINSTALL_BINDIR="bin" -DINSTALL_DATADIR="lib/caelestia" -DINSTALL_QSCONFDIR="$HOME/.config/quickshell/caelestia" -DINSTALL_LIBDIR="lib/caelestia" -DINSTALL_QMLDIR="lib/qt6/qml" || {
+    cmake -G "$CMAKE_GENERATOR" -B build -DCMAKE_BUILD_TYPE=Release -DCAELESTIA_CACHE_DEPS=ON -DCAELESTIA_FAST_LINKER=ON -DCAELESTIA_OFFLINE="${CAELESTIA_OFFLINE:-OFF}" -DCMAKE_INSTALL_PREFIX="$HOME/.local" -DINSTALL_BINDIR="bin" -DINSTALL_DATADIR="lib/caelestia" -DINSTALL_QSCONFDIR="$HOME/.config/quickshell/caelestia" -DINSTALL_LIBDIR="lib/caelestia" -DINSTALL_QMLDIR="lib/qt6/qml" || {
         err "CMake configuration failed."
         exit 1
     }
@@ -697,6 +727,7 @@ write_shell_environment
 mkdir -p ~/.local/bin ~/.config/systemd/user
 
 install -m 644 "$BUNDLE_DIR/scripts/lib/update-state.sh" "$(install_lib_dir)/update-state.sh"
+install -m 644 "$BUNDLE_DIR/scripts/lib/update-history.sh" "$(install_lib_dir)/update-history.sh"
 info "Installing the update-checker units..."
 install -m 644 "$BUNDLE_DIR/src/systemd/caelestia-update-checker.service" ~/.config/systemd/user/caelestia-update-checker.service
 install -m 644 "$BUNDLE_DIR/src/systemd/caelestia-update-checker.timer" ~/.config/systemd/user/caelestia-update-checker.timer

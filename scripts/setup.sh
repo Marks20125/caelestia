@@ -19,8 +19,12 @@ caelestia_runtime_dir || {
     echo "Could not secure the runtime directory for the setup lock." >&2
     exit 1
 }
-exec 9>"$CAELESTIA_RUNTIME_DIR/setup.lock"
-flock -n 9 || { echo "Another Caelestia setup is already running."; exit 1; }
+if command -v flock >/dev/null 2>&1; then
+    exec 9>"$CAELESTIA_RUNTIME_DIR/setup.lock"
+    flock -n 9 || { echo "Another Caelestia setup is already running."; exit 1; }
+else
+    echo "Warning: flock is missing (util-linux); two setups started at once cannot be told apart." >&2
+fi
 
 # shellcheck source=scripts/lib/privileges.sh
 source "$SCRIPTS_DIR/lib/privileges.sh"
@@ -177,8 +181,6 @@ stop_spinner() {
 }
 
 start_spinner
-# The full cleanup trap lands later; until then a Ctrl-C must still stop
-# the spinner and hand the terminal back.
 trap 'stty sane 2>/dev/null || true; tput cnorm 2>/dev/null || true; kill "${SPINNER_PID:-}" 2>/dev/null || true' EXIT
 
 PREBUILT_BIN=""
@@ -299,8 +301,6 @@ if [[ ! -x "$BIN" ]]; then
 fi
 
 _installer_start=$(date +%s)
-# Under set -e a plain invocation would kill this script on the installer's first
-# non-zero exit, making the diagnostic block below unreachable exactly when it matters.
 ERR_LOG="$(mktemp "${TMPDIR:-/tmp}/caelestia-installer-err.XXXXXX.log")"
 _exit_code=0
 "$BIN" "$@" 2>"$ERR_LOG" || _exit_code=$?

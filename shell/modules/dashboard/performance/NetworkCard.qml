@@ -98,7 +98,6 @@ StyledRect {
                             return;
                         }
 
-                        // Shift slideProgress by -1.0 when a new sample enters so every point keeps its exact screen X.
                         const shifted = sparkline.slideProgress - 1.0;
                         const targetPostTick = count >= 4 ? -0.25 : 0.0;
                         sparkline.slideProgress = shifted;
@@ -130,6 +129,15 @@ StyledRect {
                 Behavior on smoothMax {
                     Anim {}
                 }
+            }
+
+            StyledText {
+                anchors.top: parent.top
+                anchors.left: parent.left
+                text: Units.formatBytes(sparkline.smoothMax, true)
+                font: Tokens.font.body.small
+                color: Colours.palette.m3outline
+                visible: NetworkUsage.downloadBuffer.count >= 2
             }
 
             StyledText {

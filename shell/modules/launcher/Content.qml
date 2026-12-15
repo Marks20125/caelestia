@@ -28,8 +28,6 @@ Item {
     readonly property bool isClipboardMode: search.text.startsWith(`${GlobalConfig.launcher.actionPrefix}clipboard `)
     readonly property int footerSpacing: Tokens.spacing.small
 
-    // The modern header greets with the login name, capitalised so it reads
-    // like a name instead of a shell variable.
     readonly property string userName: {
         const user = Quickshell.env("USER") || qsTr("there");
         return user.charAt(0).toUpperCase() + user.slice(1);
@@ -40,12 +38,11 @@ Item {
     readonly property int avatarSize: Math.round(Tokens.sizes.launcher.browseTileHeight * 1.3)
     readonly property int headerHeight: root.modernStyle && !root.windowSwitcherMode ? Math.round(root.avatarSize / 2 - 6) : 0
     readonly property bool isBrowsing: list.showAppsBrowser
-    // The switcher is driven by the keyboard, so the launcher's search field and
-    // session buttons are hidden while it is open.
     readonly property bool windowSwitcherMode: list.showWindowSwitcher
     // Classic keeps the launcher as it shipped (session row under the search
     // field); Modern is the profile picture header with the corner actions.
     readonly property bool modernStyle: Style.launcherStyle === "modern"
+    readonly property bool topAnchored: root.modernStyle && root.panels?.launcher?.vAnchor === "top"
     // The drawers window reads this to draw the circle behind the avatar. The
     // greeting and the profile picture are part of modern Launcher style, so they stay out of the
     // window switcher.
@@ -66,7 +63,7 @@ Item {
     }
 
     implicitWidth: listWrapper.width + padding * 2
-    implicitHeight: listWrapper.height + sessionFooter.height + searchWrapper.height + listWrapper.anchors.bottomMargin + sessionFooter.anchors.bottomMargin + searchWrapper.anchors.bottomMargin + root.headerHeight
+    implicitHeight: listWrapper.height + sessionFooter.height + searchWrapper.height + (root.topAnchored ? listWrapper.anchors.topMargin : listWrapper.anchors.bottomMargin) + (root.topAnchored ? sessionFooter.anchors.topMargin : sessionFooter.anchors.bottomMargin) + (root.topAnchored ? searchWrapper.anchors.topMargin : searchWrapper.anchors.bottomMargin) + root.headerHeight
 
     Connections {
         function onClearHistoryFinished(success: bool): void {
@@ -89,7 +86,8 @@ Item {
 
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.bottom: root.modernStyle ? searchWrapper.top : sessionFooter.top
-        anchors.bottomMargin: root.windowSwitcherMode ? root.padding : root.footerSpacing
+        anchors.topMargin: root.topAnchored ? (root.windowSwitcherMode ? root.padding : root.footerSpacing) : 0
+        anchors.bottomMargin: root.topAnchored ? 0 : (root.windowSwitcherMode ? root.padding : root.footerSpacing)
 
         ContentList {
             id: list
@@ -111,12 +109,11 @@ Item {
     Item {
         id: avatar
 
-        // No card sits behind the avatar, so the picture fills the circle.
         property int ring: 2
 
         visible: root.modernStyle && !root.windowSwitcherMode
         anchors.horizontalCenter: parent.horizontalCenter
-        y: 4 - (root.avatarSize / 2 + 4) * (panels.launcher?.avatarOpenScale ?? (root.modernStyle ? 1 : 0))
+        y: root.topAnchored ? (root.height - 4 + (4 - root.avatarSize / 2) * (panels.launcher?.avatarOpenScale ?? (root.modernStyle ? 1 : 0))) : (4 - (root.avatarSize / 2 + 4) * (panels.launcher?.avatarOpenScale ?? (root.modernStyle ? 1 : 0)))
         opacity: panels.launcher?.avatarOpenScale ?? (root.modernStyle ? 1 : 0)
         implicitWidth: root.avatarSize
         implicitHeight: root.avatarSize
@@ -125,7 +122,7 @@ Item {
             id: avatarClip
 
             anchors.fill: parent
-            layer.enabled: true
+            layer.enabled: avatarClip.visible && root.visible
             layer.smooth: true
             layer.effect: Mask {
                 maskSource: avatarMask
@@ -170,7 +167,7 @@ Item {
 
             anchors.fill: parent
             visible: false
-            layer.enabled: true
+            layer.enabled: avatarClip.visible && root.visible
 
             Rectangle {
                 anchors.fill: parent
@@ -192,7 +189,8 @@ Item {
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.bottom: searchWrapper.top
-        anchors.bottomMargin: visible ? root.footerSpacing : 0
+        anchors.topMargin: root.topAnchored ? (visible ? root.footerSpacing : 0) : 0
+        anchors.bottomMargin: root.topAnchored ? 0 : (visible ? root.footerSpacing : 0)
         anchors.leftMargin: root.padding
         anchors.rightMargin: root.padding
 
@@ -253,8 +251,6 @@ Item {
 
         visible: root.modernStyle && !root.windowSwitcherMode
         anchors.left: parent.left
-        // Line the greeting up with the category labels: the browser adds its
-        // own padding and each button insets its content by the medium padding.
         anchors.leftMargin: root.padding * 2 + Tokens.padding.medium
         anchors.verticalCenter: headerActions.verticalCenter
         text: qsTr("Hello, %1").arg(root.userName)
@@ -265,9 +261,11 @@ Item {
     Row {
         id: headerActions
 
+        height: Math.max(implicitHeight, greeting.implicitHeight)
         anchors.top: parent.top
         anchors.right: parent.right
-        anchors.topMargin: Tokens.padding.small
+        anchors.topMargin: root.topAnchored ? 0 : Tokens.padding.small
+        anchors.bottomMargin: root.topAnchored ? Tokens.padding.small : 0
         anchors.rightMargin: root.padding
         spacing: Tokens.spacing.extraSmall
 
@@ -300,8 +298,8 @@ Item {
         attachTo: sortBtn
         attachSideX: Menu.Right
         thisSideX: Menu.Right
-        attachSideY: Menu.Bottom
-        thisSideY: Menu.Top
+        attachSideY: root.topAnchored ? Menu.Top : Menu.Bottom
+        thisSideY: root.topAnchored ? Menu.Bottom : Menu.Top
         marginY: Tokens.spacing.extraSmall
 
         items: [
@@ -334,8 +332,8 @@ Item {
         attachTo: powerBtn
         attachSideX: Menu.Right
         thisSideX: Menu.Right
-        attachSideY: Menu.Bottom
-        thisSideY: Menu.Top
+        attachSideY: root.topAnchored ? Menu.Top : Menu.Bottom
+        thisSideY: root.topAnchored ? Menu.Bottom : Menu.Top
         marginY: Tokens.spacing.extraSmall
 
         items: [
@@ -388,10 +386,37 @@ Item {
         anchors.right: parent.right
         anchors.bottom: parent.bottom
         anchors.margins: root.padding
-        anchors.bottomMargin: root.windowSwitcherMode ? 0 : CUtils.clamp(root.padding - Config.border.thickness, 0, root.padding)
+        anchors.topMargin: root.topAnchored ? (root.windowSwitcherMode ? 0 : CUtils.clamp(root.padding - Config.border.thickness, 0, root.padding)) : root.padding
+        anchors.bottomMargin: root.topAnchored ? root.padding : (root.windowSwitcherMode ? 0 : CUtils.clamp(root.padding - Config.border.thickness, 0, root.padding))
 
-        // Keep the field instantiated and focused for the switcher's keys, but
-        // collapse the row so it takes no space and is not drawn.
+        states: [
+            State {
+                name: "topAnchored"
+                when: root.topAnchored
+
+                AnchorChanges {
+                    target: searchWrapper
+                    anchors.top: parent.top
+                    anchors.bottom: undefined
+                }
+                AnchorChanges {
+                    target: sessionFooter
+                    anchors.top: searchWrapper.bottom
+                    anchors.bottom: undefined
+                }
+                AnchorChanges {
+                    target: listWrapper
+                    anchors.top: root.modernStyle ? searchWrapper.bottom : sessionFooter.bottom
+                    anchors.bottom: undefined
+                }
+                AnchorChanges {
+                    target: headerActions
+                    anchors.top: undefined
+                    anchors.bottom: parent.bottom
+                }
+            }
+        ]
+
         opacity: root.windowSwitcherMode ? 0 : 1
         implicitHeight: root.windowSwitcherMode ? 0 : Math.max(searchIcon.implicitHeight, search.implicitHeight, clearClipboardIcon.implicitHeight, clearIcon.implicitHeight, commandsBtn.implicitHeight)
 
@@ -429,9 +454,6 @@ Item {
                 if (!currentItem)
                     return;
 
-                // The wallpapers list is the one surface whose rows are not launcher
-                // delegates, so it activates by path here; everything else owns its
-                // activation and does not need to be re-derived from the text.
                 if (list.showWallpapers) {
                     Wallpapers.setWallpaper(currentItem.modelData.path);
                     root.visibilities.launcher = false;
@@ -560,7 +582,6 @@ Item {
             }
 
             Component.onCompleted: {
-                // The launcher may have opened before this content was created.
                 if (root.visibilities.launcher)
                     text = root.searchTextForMode(Visibilities.launcherMode);
                 forceActiveFocus();
@@ -590,9 +611,6 @@ Item {
                     if (root.visibilities.launcher) {
                         search.text = root.searchTextForMode(Visibilities.launcherMode);
                         search.forceActiveFocus();
-                        // The drawers window may still be activating, and the keyboard
-                        // handler holds focus until something in here claims it. Ask
-                        // again once that settles so typing always lands in the field.
                         keyboardRetry.restart();
                     } else {
                         Windows.isSwitching = false;
@@ -610,7 +628,6 @@ Item {
             }
 
             Connections {
-                // A different mode asked for while the panel is already open.
                 function onLauncherOpened(mode: string): void {
                     if (Visibilities.launcherScreen === root.visibilities)
                         search.text = root.searchTextForMode(mode);

@@ -8,8 +8,6 @@ import qs.services
 import qs.utils
 import qs.modules.nexus
 
-// The updates indicator: one icon of the bar's own kind, so it lifts and names itself
-// the way the status icons do.
 BarIcon {
     id: root
 
@@ -22,14 +20,28 @@ BarIcon {
     accessibleDescription: qsTr("Left-click to open the Updates page. Right-click for the icon's menu, where updates can be checked now")
 
     glyphComponent: Component {
-        MaterialIcon {
-            text: root.status.icon
-            fontScale: root.iconScale
-            color: root.status.highlight ? Colours.palette.m3primary : Colours.palette.m3secondary
+        Item {
+            MaterialIcon {
+                anchors.centerIn: parent
+                text: root.status.icon
+                fontScale: root.iconScale
+                color: root.status.danger ? Colours.palette.m3error : root.status.highlight ? Colours.palette.m3primary : Colours.palette.m3secondary
+            }
+
+            StyledRect {
+                visible: root.status.attention === true
+                anchors.right: parent.right
+                anchors.top: parent.top
+                anchors.rightMargin: -Tokens.padding.extraSmall
+                anchors.topMargin: -Tokens.padding.extraSmall
+                implicitWidth: Tokens.padding.extraSmall * 2
+                implicitHeight: implicitWidth
+                radius: Tokens.rounding.full
+                color: root.status.danger ? Colours.palette.m3error : Colours.palette.m3primary
+            }
         }
     }
 
     onActivated: WindowFactory.create(null, { initialPageIdx: "updates", initialSubPage: "updates" })
-    // The menu behind the icon: check for updates, open the page, hide the indicator.
     onContextMenuRequested: root.openPopout("updateIndicator")
 }

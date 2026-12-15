@@ -51,8 +51,10 @@ test_session_drawer_renders_dynamic_entries_and_all_media() {
         "Session drawer renders media slots via MediaView"
     assert_file_contains "$MEDIA_VIEW" "Images.isVideo" \
         "MediaView detects video files"
-    assert_file_contains "$MEDIA_VIEW" "MediaPlayer" \
-        "MediaView supports video playback via lazy Loader"
+    assert_file_contains "$MEDIA_VIEW" "LazyVideo" \
+        "MediaView supports video playback via lazy LazyVideo"
+    assert_file_contains "$REPO_ROOT/shell/components/images/LoopingVideo.qml" "MediaPlayer" \
+        "LoopingVideo provides MediaPlayer for LazyVideo"
 }
 
 test_nexus_session_page_supports_rearrange_media_and_add_remove() {
@@ -72,6 +74,33 @@ test_nexus_session_page_supports_rearrange_media_and_add_remove() {
         "SessionEntryList reuses the shared ListEditor component"
     assert_file_contains "$ADD_BTN" "DialogRowButton" \
         "AddSessionEntryButton uses Nexus DialogRowButton"
+}
+
+test_default_labels_follow_the_language() {
+    local labels="$REPO_ROOT/shell/modules/session/sessionLabels.js"
+    assert_file_contains "$SESSION_CONTENT" "SessionLabels.resolve(entry, root.defaultLabels)" \
+        "session drawer translates labels left at their English default"
+    assert_file_contains "$ENTRY_LIST" "SessionLabels.resolve(entry, defaultLabels)" \
+        "Nexus entry list translates labels left at their English default"
+    assert_file_contains "$SESSION_PAGE" "label === root.defaultLabels[entry.id] ? \"\" : label" \
+        "an unchanged predefined label is stored empty so it stays translated"
+
+    if ! command -v node >/dev/null 2>&1; then
+        return 0
+    fi
+    local out
+    out=$(node -e '
+const src = require("fs").readFileSync(process.argv[1], "utf8").replace(".pragma library", "");
+const resolve = new Function(src + "; return resolve;")();
+const fr = { shutdown: "Arrêt", reboot: "Redémarrer" };
+console.log([
+    resolve({ id: "shutdown", label: "Shut down" }, fr),
+    resolve({ id: "reboot", label: "Reboot now" }, fr),
+    resolve({ id: "reboot", label: "" }, fr),
+    resolve({ id: "", label: "Custom" }, fr),
+].join("|"));' "$labels")
+    assert_eq "Arrêt|Reboot now|Redémarrer|Custom" "$out" \
+        "English default labels are translated, labels chosen by the user are kept"
 }
 
 run_tests

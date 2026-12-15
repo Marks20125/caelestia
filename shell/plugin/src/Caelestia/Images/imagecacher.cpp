@@ -16,7 +16,7 @@
 
 #include <algorithm>
 
-#if defined(Q_OS_UNIX)
+#ifdef Q_OS_UNIX
 #include <sys/stat.h>
 #endif
 
@@ -26,16 +26,16 @@ namespace caelestia::images {
 
 namespace {
 
-constexpr qint64 defaultCacheBudget = 192 * 1024 * 1024;
-constexpr qint64 pruneIntervalMs = 5 * 60 * 1000;
-constexpr qint64 minimumFileAgeMs = 60 * 1000;
-constexpr int minCacheExtent = 32;
+constexpr qint64 kDefaultCacheBudget = static_cast<qint64>(192) * 1024 * 1024;
+constexpr qint64 kPruneIntervalMs = static_cast<qint64>(5) * 60 * 1000;
+constexpr qint64 kMinimumFileAgeMs = static_cast<qint64>(60) * 1000;
+constexpr int kMinCacheExtent = 32;
 
 qint64 cacheBudget() {
     bool ok = false;
     const int megabytes = qEnvironmentVariableIntValue("CAELESTIA_IMAGE_CACHE_MB", &ok);
     if (!ok || megabytes <= 0)
-        return defaultCacheBudget;
+        return kDefaultCacheBudget;
 
     return static_cast<qint64>(qBound(16, megabytes, 4096)) * 1024 * 1024;
 }
@@ -44,8 +44,6 @@ int snapUp(int value) {
     if (value <= 0)
         return value;
 
-    // Huge sources are still reasonable to cache, but a runaway requested size
-    // should not be able to create a gigantic PNG.
     value = qMin(value, 4096);
 
     int step = 128;
@@ -74,7 +72,7 @@ ImageCacher::SourceMetadata sourceMetadataFor(const QString& path) {
     metadata.size = info.size();
     metadata.mtimeMs = info.lastModified().toMSecsSinceEpoch();
 
-#if defined(Q_OS_UNIX)
+#ifdef Q_OS_UNIX
     struct stat statInfo{};
     if (::stat(QFile::encodeName(path).constData(), &statInfo) == 0) {
         metadata.device = static_cast<quint64>(statInfo.st_dev);
@@ -121,18 +119,18 @@ QSize ImageCacher::quantisedSize(const QSize& size) {
     if (!size.isValid() || size.isEmpty())
         return size;
 
-    return QSize(snapUp(size.width()), snapUp(size.height()));
+    return { snapUp(size.width()), snapUp(size.height()) };
 }
 
 QString ImageCacher::metadataKeyFor(const QString& sourcePath) {
     const auto metadata = sourceMetadataFor(sourcePath);
     if (metadata.key.isEmpty()) {
-        QMutexLocker locker(&m_mutex);
+        const QMutexLocker locker(&m_mutex);
         m_metadata.remove(sourcePath);
         return {};
     }
 
-    QMutexLocker locker(&m_mutex);
+    const QMutexLocker locker(&m_mutex);
     const auto it = m_metadata.constFind(sourcePath);
     if (it != m_metadata.cend() && sameMetadata(it.value(), metadata))
         return it.value().key;
@@ -144,8 +142,8 @@ QString ImageCacher::metadataKeyFor(const QString& sourcePath) {
 QString ImageCacher::cachePathFor(const QString& sourcePath, const QSize& size, FillMode fillMode) {
     const QString key = instance()->metadataKeyFor(sourcePath);
     const QSize cacheSize = quantisedSize(size);
-    if (key.isEmpty() || cacheSize.isEmpty() || cacheSize.width() < minCacheExtent ||
-        cacheSize.height() < minCacheExtent)
+    if (key.isEmpty() || cacheSize.isEmpty() || cacheSize.width() < kMinCacheExtent ||
+        cacheSize.height() < kMinCacheExtent)
         return {};
 
     const QString filename =
@@ -175,7 +173,7 @@ void ImageCacher::noteAccess(const QString& cachePath) {
 
     // Use file mtime as the LRU timestamp. Touching once a minute keeps pruning
     // accurate across restarts without writing metadata on every animation frame.
-    if (info.lastModified().msecsTo(QDateTime::currentDateTime()) < minimumFileAgeMs)
+    if (info.lastModified().msecsTo(QDateTime::currentDateTime()) < kMinimumFileAgeMs)
         return;
 
     QFile file(cachePath);
@@ -227,8 +225,6 @@ void ImageCacher::runJob(const QString& sourcePath, const QString& cachePath, co
 
     const QSize cacheSize = quantisedSize(size);
 
-    // Decode near the target size: JPEG scales during decode, so a 4K wallpaper's
-    // thumbnail no longer costs a full 28MB decode.
     QImageReader reader(sourcePath);
     const QSize sourceSize = reader.size();
     if (sourceSize.isValid() && !sourceSize.isEmpty()) {
@@ -282,9 +278,9 @@ void ImageCacher::runJob(const QString& sourcePath, const QString& cachePath, co
 }
 
 void ImageCacher::noteWrite() {
-    QMutexLocker locker(&m_mutex);
+    const QMutexLocker locker(&m_mutex);
     ++m_writesSincePrune;
-    if (m_writesSincePrune >= 64 || !m_sincePrune.isValid() || m_sincePrune.hasExpired(pruneIntervalMs))
+    if (m_writesSincePrune >= 64 || !m_sincePrune.isValid() || m_sincePrune.hasExpired(kPruneIntervalMs))
         pruneLocked();
 }
 
@@ -293,7 +289,7 @@ void ImageCacher::pruneCache() {
 }
 
 void ImageCacher::prune() {
-    QMutexLocker locker(&m_mutex);
+    const QMutexLocker locker(&m_mutex);
     pruneLocked();
 }
 
@@ -324,11 +320,17 @@ void ImageCacher::pruneLocked() {
         const qint64 size = info.size();
         const qint64 mtimeMs = info.lastModified().toMSecsSinceEpoch();
         const bool obsolete = !info.fileName().startsWith(QStringLiteral("v2-"));
-        entries.append({ path, size, mtimeMs, obsolete || now - mtimeMs >= minimumFileAgeMs, obsolete });
+        entries.append({
+            .path = path,
+            .size = size,
+            .mtimeMs = mtimeMs,
+            .eligible = obsolete || now - mtimeMs >= kMinimumFileAgeMs,
+            .obsolete = obsolete,
+        });
         total += size;
     }
 
-    std::sort(entries.begin(), entries.end(), [](const Entry& lhs, const Entry& rhs) {
+    std::ranges::sort(entries, [](const Entry& lhs, const Entry& rhs) {
         if (lhs.obsolete != rhs.obsolete)
             return lhs.obsolete > rhs.obsolete;
         return lhs.mtimeMs < rhs.mtimeMs;

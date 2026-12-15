@@ -10,18 +10,32 @@ Item {
     id: root
 
     required property var bar
-    // The dock's launcher tile asks for a larger logo than the bar's default.
+
     property real iconSize: Math.round(Tokens.font.body.large.pointSize * 1.2)
+    property bool registerForLauncher: false
+
+    property bool interactive: true
 
     implicitWidth: Math.round(root.iconSize)
     implicitHeight: Math.round(root.iconSize)
+
+    Component.onCompleted: {
+        if (root.registerForLauncher && root.bar)
+            root.bar.osIconItem = root;
+    }
+
+    Component.onDestruction: {
+        if (root.bar && root.bar.osIconItem === root)
+            root.bar.osIconItem = null;
+    }
 
     StateLayer {
         anchors.fill: undefined
         anchors.centerIn: parent
         implicitWidth: root.implicitWidth + Tokens.padding.medium
         implicitHeight: root.implicitHeight + Tokens.padding.medium
-        radius: Tokens.rounding.full
+        radius: Config.bar.roundedWidgets ? Tokens.rounding.small : Tokens.rounding.full
+        visible: root.interactive
         acceptedButtons: Qt.LeftButton | Qt.RightButton
         onClicked: mouse => {
             if (mouse.button === Qt.RightButton) {

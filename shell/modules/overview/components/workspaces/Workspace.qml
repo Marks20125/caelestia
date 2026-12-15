@@ -183,7 +183,6 @@ StyledRect {
 
         anchors.fill: parent
         onEntered: drag => {
-            //console.log("DROP AREA ENTERED:", drag.source ? drag.source.clientAddress : "null");
             if (!drag.source || drag.source.clientAddress === undefined)
                 return;
             if (!("dropTargetScale" in drag.source))
@@ -223,6 +222,7 @@ StyledRect {
             id: repeater
 
             model: ScriptModel {
+                objectProp: "address"
                 values: {
                     const wsId = root.ws;
                     const _ = root.kwinWindowList;

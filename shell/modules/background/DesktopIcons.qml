@@ -18,7 +18,6 @@ Item {
     id: root
 
     required property ShellScreen screenData
-    // Wallpaper layer, sampled for the frosted cards of large items.
     property Item wallpaper: null
     readonly property point gridOrigin: Qt.point(gridItem.x, gridItem.y)
     // The same origin in window coordinates: the layer that draws the cards' edges sits
@@ -30,19 +29,16 @@ Item {
     // would vanish under a plugin that repaints the wallpaper over the desktop.
     readonly property bool bandShown: bandArea.bandShown
     readonly property rect bandRect: Qt.rect(root.x + bandArea.bandRect.x, root.y + bandArea.bandRect.y, bandArea.bandRect.width, bandArea.bandRect.height)
-    // The wallpaper blurred once for all frosted cards, null when unused.
     readonly property Item glass: glassLoader.item
 
     readonly property var screenConfig: GlobalConfig.forScreen(screenData.name).background
     readonly property bool iconsEnabled: screenConfig.desktopIconsEnabled
-    // Widget editing is desktop-wide state owned by the editor; this screen follows it.
     readonly property bool widgetEditMode: WidgetEditor.active
     readonly property bool materialYou: screenConfig.materialYouIconsEnabled
     readonly property bool vibrant: screenConfig.materialYouIconsVibrant
     readonly property real vibrancy: screenConfig.materialYouIconsVibrancy
     readonly property string desktopDir: Paths.home + "/Desktop"
 
-    // Multi-monitor scaling and density adaptation
     readonly property real monitorScale: {
         const mon = Kwin.monitorFor(screenData);
         if (mon && mon.scale && mon.scale > 0)
@@ -69,29 +65,26 @@ Item {
 
     readonly property real effectiveScale: Math.max(0.75, Math.min(2.0, resolutionScale))
     readonly property int iconSize: Math.round(DesktopLayout.iconSize * effectiveScale)
-    readonly property int cellWidth: Math.round(iconSize + 36 * effectiveScale)
+    readonly property int nominalCellWidth: Math.round(iconSize + 36 * effectiveScale)
     readonly property int cellHeight: Math.round(iconSize + 56 * effectiveScale)
-    readonly property int cols: Math.max(1, Math.floor(gridItem.areaWidth / cellWidth))
+    readonly property int cols: Math.max(1, Math.floor(gridItem.areaWidth / nominalCellWidth))
+    readonly property real cellWidth: gridItem.areaWidth / cols
     readonly property int rows: Math.max(1, Math.floor(gridItem.areaHeight / cellHeight))
     readonly property bool isPrimaryScreen: Screens.screens.length > 0 && Screens.screens[0].name === screenData.name
     readonly property bool gridReady: gridItem.areaWidth > 0 && gridItem.areaHeight > 0
     readonly property bool folderReady: folderModel.status === FolderListModel.Ready
 
-    // File name -> FileEntry for everything in ~/Desktop.
     property var files: ({})
 
-    // Selected item keys. While a group is open these are its members.
     property var selection: ({})
     property string anchorKey: ""
     property string focusKey: ""
     property bool keyboardActive: false
     property var cutUris: []
 
-    // Drag session. dragGroup is set when the items come out of an open group.
     property var dragKeys: []
     property string dragGroup: ""
     property string dragAnchor: ""
-    // Where the anchor was grabbed, relative to its top-left corner.
     property point dragHotSpot
     property var previewPositions: null
     property var dropCells: []
@@ -101,28 +94,22 @@ Item {
     // and recreates the drop cells, so it only happens when the plan changes.
     property string previewPlanKey: ""
     property bool dragImageReady: false
+    property bool foreignDrag: false
     property string pendingDragKey: ""
     property string dragImageKey: ""
 
     property string openGroupId: ""
     property var tiles: ({})
-    // The large items, whose card edges and frames DesktopOverlay draws: `tiles`
-    // holds the small icons too, and those have no card.
     readonly property var cardTiles: Object.keys(tiles).filter(k => root.isBigKey(k)).map(k => tiles[k])
 
-    // Renames that are in flight: old file name -> new file name, so the new
-    // file keeps the old one's cell or group slot.
     property var pendingRenames: ({})
-    // New file name -> cell, for files dropped or pasted at a spot.
     property var pendingPlacements: ({})
     property point lastPointer: Qt.point(0, 0)
+    property string pendingNewName: ""
 
-    // Set while an inline rename editor is open; the background window raises
-    // its layer-shell keyboard focus on this so the editor can type.
     property Item renamingDelegate: null
     readonly property bool renameActive: renamingDelegate !== null
     readonly property var displayPositions: previewPositions ?? DesktopLayout.positions
-    // Key -> { w, h } for everything bigger than one cell: large folders and widgets.
     readonly property var spans: {
         const out = {};
         for (const id in DesktopLayout.groups) {
@@ -134,9 +121,7 @@ Item {
             out[DesktopLayout.widgetKey(id)] = DesktopLayout.widgets[id].size;
         return out;
     }
-    // Sizes shown while a resize is being dragged.
     property var previewSpans: null
-    // Cell the resized item is held to while its left or top edge is dragged.
     property var previewOrigin: null
     readonly property var displaySpans: previewSpans ?? spans
     readonly property WidgetCatalog widgetCatalog: WidgetCatalog {}
@@ -145,8 +130,6 @@ Item {
     property point pressPoint
     property var fileOpQueue: []
     property string typeAhead: ""
-
-    // ---- Lookups ----------------------------------------------------------
 
     function isGroupKey(key: string): bool {
         return key.startsWith("g/");
@@ -212,7 +195,6 @@ Item {
         return entryOf(key)?.displayName ?? nameOf(key);
     }
 
-    // Entries a key stands for: the file itself, or every member of a group.
     function entriesFor(keys: var): var {
         const out = [];
         for (const key of keys) {
@@ -233,7 +215,6 @@ Item {
         return out;
     }
 
-    // Positions of whatever the keyboard and selection act on right now.
     function contextPositions(): var {
         if (openGroupId !== "")
             return groupPopup.memberPositions();
@@ -263,20 +244,22 @@ Item {
         return Engine.occupantAt(contextPositionsTopLevel(), col, row, exclude, spans);
     }
 
-    // ---- Syncing files, groups and positions ------------------------------
-
     function registerFile(entry: var): void {
         const next = Object.assign({}, files);
+        if (entry.registeredName !== "" && next[entry.registeredName] === entry)
+            delete next[entry.registeredName];
         next[entry.fileName] = entry;
+        entry.registeredName = entry.fileName;
         files = next;
         Qt.callLater(syncEntries);
     }
 
     function unregisterFile(entry: var): void {
-        if (files[entry.fileName] !== entry)
+        const name = entry.registeredName !== "" ? entry.registeredName : entry.fileName;
+        if (files[name] !== entry)
             return;
         const next = Object.assign({}, files);
-        delete next[entry.fileName];
+        delete next[name];
         files = next;
         Qt.callLater(syncEntries);
     }
@@ -298,8 +281,6 @@ Item {
     }
 
     function arranged(positions: var, newKeys: var): var {
-        // Widgets are furniture, not files: automatic arrangement leaves them where
-        // the user put them and packs the icons around them.
         const movable = key => describe(key).kind !== "widget";
         const obstacles = {};
         for (const key of Object.keys(positions)) {
@@ -329,7 +310,6 @@ Item {
         if (!DesktopLayout.loaded || !gridReady)
             return;
 
-        // Follow renames and drop members whose files are gone.
         const renames = pendingRenames;
         let renamesChanged = false;
         const groups = {};
@@ -413,7 +393,6 @@ Item {
                 }
             }
         }
-        // Keep cells of files that are still loading, so they come back where they were.
         if (!folderReady)
             for (const key in old)
                 if (!(key in positions))
@@ -428,7 +407,7 @@ Item {
         if (renamesChanged)
             pendingRenames = Object.assign({}, renames);
 
-        const occ = Engine.occupancy(positions, null, spans);
+        const occ = Engine.occupancy(screenPositions(positions), null, spans);
         const newKeys = [];
         for (const key of desired) {
             if (key in positions)
@@ -462,14 +441,23 @@ Item {
         if (!samePositions(next, old))
             DesktopLayout.setPositions(Object.assign({}, DesktopLayout.positions, next));
 
-        // Mirror the top-level keys in the models, keeping existing delegates.
-        // Large folders and widgets get their own delegate type.
         mirror(entriesModel, desired.filter(k => !isBigKey(k)));
         mirror(bigModel, desired.filter(k => isBigKey(k)));
 
         if (openGroupId !== "" && !groups[openGroupId] && folderReady)
             closeGroup();
         pruneSelection();
+        if (pendingNewName !== "" && files[pendingNewName])
+            Qt.callLater(renameNewItem);
+    }
+
+    function renameNewItem(): void {
+        const key = DesktopLayout.fileKey(pendingNewName);
+        if (!tiles[key])
+            return;
+        pendingNewName = "";
+        setSelection([key]);
+        startRename(key);
     }
 
     function mirror(model: ListModel, keys: var): void {
@@ -532,8 +520,6 @@ Item {
         DesktopLayout.setAutoArrange(on);
     }
 
-    // ---- Selection --------------------------------------------------------
-
     function isSelected(key: string): bool {
         return selection[key] === true;
     }
@@ -578,8 +564,6 @@ Item {
             return groupPopup.range(anchorKey || key, key);
         return Engine.rangeBetween(contextPositions(), anchorKey || key, key, rows);
     }
-
-    // ---- Pointer handling for tiles ---------------------------------------
 
     function grabKeyboard(): void {
         root.forceActiveFocus();
@@ -655,8 +639,6 @@ Item {
     }
 
     function openKeys(keys: var): void {
-        // Edit mode arranges the desktop; launching something from it is never
-        // what the click meant.
         if (widgetEditMode)
             return;
         let launched = false;
@@ -677,8 +659,6 @@ Item {
         if (launched && openGroupId !== "")
             closeGroup();
     }
-
-    // ---- Groups -----------------------------------------------------------
 
     function openGroup(id: string): void {
         if (!DesktopLayout.groups[id])
@@ -723,8 +703,6 @@ Item {
         return true;
     }
 
-    // Merges the given top-level keys into one group placed at `cell`.
-    // An existing group among them (or `intoGroup`) absorbs the rest.
     function makeGroup(keys: var, cell: var, intoGroup: string): void {
         const groups = Object.assign({}, DesktopLayout.groups);
         let id = intoGroup;
@@ -743,7 +721,6 @@ Item {
                 names.push(nameOf(key));
             }
         }
-        // Items might come straight out of another group.
         for (const gid in groups) {
             if (gid === id)
                 continue;
@@ -812,7 +789,6 @@ Item {
         });
     }
 
-    // Takes members out of their group, placing them from `cell` onwards.
     function removeFromGroup(id: string, names: var, cell: var): void {
         const g = DesktopLayout.groups[id];
         if (!g)
@@ -867,8 +843,6 @@ Item {
         DesktopLayout.setGroups(groups);
     }
 
-    // ---- Large folders and widgets ----------------------------------------
-
     // Spans with one key changed, for resize previews and commits.
     function spansWith(key: string, w: int, h: int): var {
         const out = Object.assign({}, spans);
@@ -879,8 +853,6 @@ Item {
         return out;
     }
 
-    // `origin` is the cell the item keeps while a drag grows it from its left or
-    // top edge; without one it stays where it is placed.
     function resizePlan(key: string, w: int, h: int, origin: var): var {
         const current = contextPositionsTopLevel();
         const s = spansWith(key, w, h);
@@ -893,8 +865,6 @@ Item {
         return isWidgetKey(key) && DesktopLayout.isWidgetLocked(nameOf(key));
     }
 
-    // Keys from the current top-level positions that must never be displaced,
-    // i.e. locked widgets. Passed to Engine.planMove as the immovable list.
     function lockedKeys(): var {
         const out = [];
         for (const key of topLevelKeys()) {
@@ -904,9 +874,6 @@ Item {
         return out;
     }
 
-    // If `place` falls inside any of `occupiedKeys`' footprints (looked up from
-    // `positionMap`), snap it to the nearest free cell outside them.
-    // `movingSpan` is the span of the item being dragged.
     function snapOutOf(place: var, movingSpan: var, occupiedKeys: var, positionMap: var): var {
         if (!occupiedKeys || occupiedKeys.length === 0)
             return place;
@@ -922,7 +889,6 @@ Item {
         return Engine.nearestFree(occ, place.col, place.row, cols, rows, s);
     }
 
-    // Convenience: snap away from locked widgets only (icon-drag path).
     function snapOutOfLocked(place: var, movingSpan: var): var {
         return snapOutOf(place, movingSpan, lockedKeys(), contextPositionsTopLevel());
     }
@@ -934,8 +900,6 @@ Item {
             return;
         const span = previewSpans?.[key];
         if (span && span.w === w && span.h === h) {
-            // A drag from a left or top edge moves the item as well, so the same
-            // span can still be a different plan.
             const sameOrigin = origin === undefined || (previewOrigin !== null && previewOrigin.col === origin.col && previewOrigin.row === origin.row);
             if (sameOrigin)
                 return;
@@ -979,8 +943,6 @@ Item {
         Qt.callLater(syncEntries);
     }
 
-    // Writes every spec at once: the widgets and their cells land in one go, so a
-    // paste of several can never save a widget without a cell. Returns the keys.
     function placeWidgets(specs: var, from: var): var {
         if (!specs || specs.length === 0)
             return [];
@@ -998,7 +960,6 @@ Item {
             widgets[id] = {
                 type: specs[i].type,
                 size: { w: cells[i].w, h: cells[i].h },
-                // A spec is a template: each paste gets its own config to edit.
                 config: Object.assign({}, specs[i].config ?? {})
             };
             placed[key] = { col: cells[i].col, row: cells[i].row, screen: screenData.name };
@@ -1034,14 +995,10 @@ Item {
         ], cell);
     }
 
-    // Where a widget added from outside the grid should be offered: the middle of
-    // the cells, so the gallery opens in view whatever the pointer did last.
     function requestWidgetGallery(): void {
         DesktopLayout.addWidgetRequested(screenData.name, gridItem.x + gridItem.width / 2, gridItem.y + gridItem.height / 2);
     }
 
-    /// Opens the settings of one widget, handing over the card's rectangle so the panel
-    /// can open beside it rather than on top of it.
     function openWidgetSettings(key: string): void {
         if (!isWidgetKey(key))
             return;
@@ -1068,14 +1025,10 @@ Item {
         Qt.callLater(syncEntries);
     }
 
-    // Keys the widget editor owns. False hands the key back to the normal desktop,
-    // so the rest of the key handler stays a plain list of cases rather than
-    // growing a mode check per shortcut.
     function editModeKey(event: var, ctrl: bool): bool {
         if (!widgetEditMode)
             return false;
         if (event.key === Qt.Key_Delete || event.key === Qt.Key_Backspace) {
-            // The mode is explicit, so notes go with the rest of the widgets.
             removeWidgets(selectedKeys().filter(isWidgetKey));
         } else if (event.key === Qt.Key_Escape) {
             if (openGroupId !== "")
@@ -1083,8 +1036,6 @@ Item {
             else
                 WidgetEditor.close();
         } else if (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) {
-            // The way in without the mouse: pick a widget in the editor and open its
-            // settings, the same panel the gear opens.
             const picked = selectedKeys().filter(isWidgetKey);
             if (picked.length === 1)
                 openWidgetSettings(picked[0]);
@@ -1102,7 +1053,6 @@ Item {
         return true;
     }
 
-    // Edit mode copies widgets, not files: type, size and config travel, ids do not.
     function copyWidgets(keys: var): void {
         const specs = [];
         for (const key of keys) {
@@ -1122,12 +1072,9 @@ Item {
         const specs = WidgetEditor.clipboard;
         if (specs.length === 0)
             return;
-        // Land next to whatever is selected, so a paste reads as a duplicate.
         const anchor = selectedKeys().map(key => DesktopLayout.positions[key]).find(pos => !!pos);
         placeWidgets(specs, anchor ? { col: anchor.col + 1, row: anchor.row } : null);
     }
-
-    // ---- Renaming ---------------------------------------------------------
 
     function startRename(key: string): void {
         const tile = tiles[key];
@@ -1145,7 +1092,6 @@ Item {
         const e = entryOf(key);
         if (!e)
             return;
-        // Launchers are renamed by their shown name, not the file name.
         // Otherwise preselect the base name so typing keeps the extension.
         const dot = e.fileName.lastIndexOf(".");
         tile.startRename(e.isDesktopFile ? e.displayName : e.fileName, !e.isDesktopFile && !e.fileIsDir && dot > 0 ? dot : 0);
@@ -1174,7 +1120,6 @@ Item {
             }
             return;
         }
-        // Stay inside the desktop folder: no separators, no relative walks.
         if (trimmed === e.fileName || trimmed === "." || trimmed === ".." || trimmed.includes("/"))
             return;
         const renames = Object.assign({}, pendingRenames);
@@ -1182,8 +1127,6 @@ Item {
         pendingRenames = renames;
         runFileOp(["kioclient", "move", e.url, "file://" + desktopDir + "/" + encodeURIComponent(trimmed)], qsTr("Rename failed"), null);
     }
-
-    // ---- File operations --------------------------------------------------
 
     function runFileOp(command: var, failTitle: string, done: var): void {
         fileOpQueue = fileOpQueue.concat([{ command, failTitle, done }]);
@@ -1207,12 +1150,10 @@ Item {
             runFileOp(["kioclient", "move", ...urls, "trash:/"], qsTr("File operation failed"), null);
     }
 
-    // action is "move", "copy" or "link"; dest is a local directory.
     function transfer(urls: var, dest: string, action: string, cell: var): void {
         const sources = urls.filter(u => {
             if (action !== "move")
                 return true;
-            // Moving something into the folder it is already in does nothing.
             const local = decodeURIComponent(u.replace(/^file:\/\//, ""));
             return local.substring(0, local.lastIndexOf("/")) !== dest;
         });
@@ -1227,7 +1168,6 @@ Item {
             pendingPlacements = placements;
         }
         if (action === "link") {
-            // kioclient has no link command; only local files can be linked.
             const local = sources.filter(u => u.startsWith("file://")).map(u => decodeURIComponent(u.substring(7)));
             if (local.length > 0)
                 runFileOp(["ln", "-s", "--", ...local, dest + "/"], qsTr("File operation failed"), null);
@@ -1248,19 +1188,48 @@ Item {
         Quickshell.execDetached(["wl-copy", "--type", "text/uri-list", urls.join("\r\n") + "\r\n"]);
     }
 
+    function createNew(template: var, x: real, y: real): void {
+        if (!template)
+            return;
+        const dot = template.kind === "folder" ? -1 : template.name.lastIndexOf(".");
+        const base = dot > 0 ? template.name.substring(0, dot) : template.name;
+        const ext = dot > 0 ? template.name.substring(dot) : "";
+        let name = template.name;
+        for (let i = 2; files[name]; i++)
+            name = base + " " + i + ext;
+        const placements = Object.assign({}, pendingPlacements);
+        placements[name] = cellAt(x, y);
+        pendingPlacements = placements;
+        pendingNewName = name;
+        const path = desktopDir + "/" + name;
+        const cmd = template.kind === "folder"
+            ? ["mkdir", "--", path]
+            : template.source
+                ? ["cp", "--no-clobber", "--", template.source, path]
+                : ["sh", "-c", "set -C; : > \"$1\"", "sh", path];
+        const failTitle = template.kind === "folder" ? qsTr("Could not create the folder") : qsTr("Could not create the file");
+        runFileOp(cmd, failTitle, exitCode => {
+            if (exitCode === 0)
+                return;
+            if (pendingNewName === name)
+                pendingNewName = "";
+            if (pendingPlacements[name]) {
+                const next = Object.assign({}, pendingPlacements);
+                delete next[name];
+                pendingPlacements = next;
+            }
+        });
+    }
+
     function paste(cell: var): void {
         pasteProc.cell = cell;
         pasteProc.running = true;
     }
 
-    // ---- Drag and drop ----------------------------------------------------
-
     function prepareDragImage(key: string): void {
         dragImageReady = false;
         dragImageKey = key;
         pendingDragKey = "";
-        // Large items are grabbed as they look; icons go through dragPreview
-        // so several files get a count badge.
         let source = tiles[key];
         if (!isBigKey(key)) {
             dragPreview.key = key;
@@ -1287,7 +1256,6 @@ Item {
     function beginDrag(key: string): void {
         if (renameActive || isKeyLocked(key))
             return;
-        // The first drag can outrun the async image grab; starting without it flickers.
         if (!dragImageReady && dragImageKey === key) {
             pendingDragKey = key;
             return;
@@ -1295,7 +1263,6 @@ Item {
         const keys = (isSelected(key) ? selectedKeys() : [key]).filter(k => !isKeyLocked(k));
         if (keys.length === 0)
             return;
-        // For big widgets, adjust the hotSpot to the card's position within the tile.
         let hotSpot = pressPoint;
         if (isBigKey(key)) {
             const tile = tiles[key];
@@ -1311,7 +1278,6 @@ Item {
         startDrag(keys, key, openGroupId, hotSpot);
     }
 
-    // Drags one app straight out of a large folder, without opening it.
     function beginMemberDrag(groupId: string, name: string, item: Item, x: real, y: real): void {
         if (renameActive)
             return;
@@ -1328,8 +1294,6 @@ Item {
         });
     }
 
-    // Drags files that are not desktop items, such as those in a folder view.
-    // Desktop drops treat them like files coming from another app.
     function beginFileDrag(urls: var, item: Item, x: real, y: real): void {
         if (renameActive || urls.length === 0)
             return;
@@ -1360,6 +1324,7 @@ Item {
             mime["text/uri-list"] = urls.join("\r\n") + "\r\n";
         dragSource.Drag.mimeData = mime;
         dragSource.Drag.hotSpot = hotSpot;
+        DesktopDrag.start(keys, fromGroup, anchor, hotSpot, screenData.name);
         if (!dragImageReady || dragImageKey !== anchor)
             dragSource.Drag.imageSource = "";
         dragSource.Drag.active = true;
@@ -1367,6 +1332,7 @@ Item {
 
     function endDrag(): void {
         dragSource.Drag.active = false;
+        Qt.callLater(() => DesktopDrag.finish());
         dragKeys = [];
         dragGroup = "";
         dragAnchor = "";
@@ -1388,10 +1354,49 @@ Item {
     }
 
     function isInternal(drag: var): bool {
-        return drag.source === dragSource && dragKeys.length > 0;
+        if (drag.source === dragSource)
+            return dragKeys.length > 0;
+        return DesktopDrag.active && DesktopDrag.screen !== screenData.name;
     }
 
-    // Works out what dropping at (x, y) in root coordinates would do.
+    function adoptForeignDrag(drag: var): void {
+        if (drag.source === dragSource || !DesktopDrag.active || DesktopDrag.screen === screenData.name)
+            return;
+        dragKeys = DesktopDrag.keys;
+        dragGroup = DesktopDrag.group;
+        dragAnchor = DesktopDrag.anchor;
+        dragHotSpot = DesktopDrag.hotSpot;
+        foreignDrag = true;
+    }
+
+    function resetForeignDrag(): void {
+        if (!foreignDrag)
+            return;
+        foreignDrag = false;
+        dragKeys = [];
+        dragGroup = "";
+        dragAnchor = "";
+    }
+
+    function screenPositions(positions: var): var {
+        const out = {};
+        for (const key in positions)
+            if (belongsToThisScreen(positions[key]))
+                out[key] = positions[key];
+        return out;
+    }
+
+    // Only this screen's items and the dragged ones take part in a cross-screen
+    // drop: the items left behind must not block the landing spot or be moved.
+    function dropBase(keys: var): var {
+        if (!foreignDrag)
+            return contextPositionsTopLevel();
+        const owned = {};
+        for (const key in DesktopLayout.positions)
+            owned[key] = belongsToThisScreen(DesktopLayout.positions[key]);
+        return Engine.screenBase(DesktopLayout.positions, keys, owned);
+    }
+
     function dropPlan(x: real, y: real, internal: bool): var {
         const gx = x - gridItem.x;
         const gy = y - gridItem.y;
@@ -1401,8 +1406,6 @@ Item {
         };
         const moving = internal && dragGroup === "" ? dragKeys : [];
         const target = cellOccupant(cell.col, cell.row, moving);
-        // Large items land where their top-left corner is closest to, not
-        // where the pointer is, so they stay under the dragged image.
         const place = moving.length > 0 && isBigKey(dragAnchor) ? {
             col: Math.max(0, Math.min(cols - 1, Math.round((gx - dragHotSpot.x) / cellWidth))),
             row: Math.max(0, Math.min(rows - 1, Math.round((gy - dragHotSpot.y) / cellHeight)))
@@ -1412,7 +1415,6 @@ Item {
             return plan;
         const draggingFiles = !internal || dragKeys.every(k => isGroupKey(k) ? dragGroup === "" : entryOf(k)?.fileIsDir === false);
 
-        // Large items take drops anywhere on them.
         if (isBigKey(target)) {
             if (isGroupKey(target)) {
                 if (internal && dragGroup === nameOf(target))
@@ -1460,22 +1462,18 @@ Item {
             previewPositions = null;
             return;
         }
-        const base = contextPositionsTopLevel();
         let moving = dragKeys;
         let anchor = dragAnchor;
         if (dragGroup !== "") {
-            // Members coming out of a group start off where the pointer is.
             moving = dragKeys.filter(k => !isGroupKey(k));
             anchor = moving.indexOf(dragAnchor) !== -1 ? dragAnchor : moving[0];
-            moving.forEach((k, i) => base[k] = { col: plan.cell.col, row: plan.cell.row + i });
         }
+        const base = dropBase(moving);
+        if (dragGroup !== "")
+            moving.forEach((k, i) => base[k] = { col: plan.cell.col, row: plan.cell.row + i });
         // Widgets are placed by hand: auto arrangement must not re-pack them into
         // the first free cells next to the icons.
         const widgetMove = moving.some(k => isWidgetKey(k));
-        // Compute the safe drop target:
-        //   – icon drag: snap away from locked-widget cells
-        //   – widget drag: always snap away from locked-widget cells
-        //   – widget drag + autoArrange: also snap away from all icon/group cells
         let safePlace;
         let immovable;
         if (widgetMove && DesktopLayout.autoArrange) {
@@ -1505,7 +1503,6 @@ Item {
             next = Engine.planMove(base, moving, anchor, safePlace, cols, rows, spans, immovable);
         }
         dropCells = moving.map(k => Object.assign({}, next[k], spanOf(k)));
-        // The dragged items stay faded where they were; only the others move aside.
         const shown = Object.assign({}, DesktopLayout.positions, next);
         for (const k of moving)
             if (DesktopLayout.positions[k])
@@ -1514,6 +1511,7 @@ Item {
     }
 
     function commitDrop(drop: var): void {
+        adoptForeignDrag(drop);
         const internal = isInternal(drop);
         const plan = dropPlan(drop.x, drop.y, internal);
         clearDropPreview();
@@ -1535,6 +1533,7 @@ Item {
         drop.accept(Qt.MoveAction);
         const keys = dragKeys;
         const fromGroup = dragGroup;
+        const current = dropBase(keys);
         if (plan.mode === "none")
             return;
         if (plan.mode === "folder") {
@@ -1560,7 +1559,6 @@ Item {
         let safePlace;
         let immovable;
         if (widgetMove && DesktopLayout.autoArrange) {
-            const current = contextPositionsTopLevel();
             const locked = lockedKeys();
             const iconKeys = Object.keys(current).filter(k => !isWidgetKey(k));
             const avoidKeys = locked.filter(k => !keys.includes(k)).concat(iconKeys);
@@ -1575,7 +1573,6 @@ Item {
         }
         let landed;
         if (DesktopLayout.autoArrange && !widgetMove) {
-            const current = contextPositionsTopLevel();
             const iconObstacles = {};
             for (const k of Object.keys(current)) {
                 if (isWidgetKey(k))
@@ -1583,7 +1580,7 @@ Item {
             }
             landed = Engine.planInsert(current, keys, safePlace, rows, spans, iconObstacles);
         } else {
-            landed = Engine.planMove(contextPositionsTopLevel(), keys, dragAnchor || keys[0], safePlace, cols, rows, spans, immovable);
+            landed = Engine.planMove(current, keys, dragAnchor || keys[0], safePlace, cols, rows, spans, immovable);
         }
         for (const k of keys) {
             if (landed[k])
@@ -1593,8 +1590,6 @@ Item {
         if (DesktopLayout.sortKey !== "")
             DesktopLayout.setSortKey("");
     }
-
-    // ---- Keyboard ---------------------------------------------------------
 
     function focusOn(key: string, extend: bool): void {
         if (key === "")
@@ -1642,7 +1637,6 @@ Item {
             if (keys.length === 1)
                 startRename(keys[0]);
         } else if (event.key === Qt.Key_Delete) {
-            // Widgets go too, except notes that hold text.
             const keys = selectedKeys();
             trashKeys(keys);
             removeWidgets(keys.filter(k => isWidgetKey(k) && !(widgetOf(k)?.type === "note" && (widgetOf(k)?.config.text ?? "").length > 0)));
@@ -1676,7 +1670,6 @@ Item {
                 tileContextMenu(key, tiles[key].width / 2, tiles[key].height / 2);
             }
         } else if (!ctrl && event.text.length === 1 && event.text.trim().length === 1) {
-            // Type to jump to the next icon starting with what was typed.
             typeAhead += event.text.toLowerCase();
             typeAheadTimer.restart();
             const start = Math.max(0, order.indexOf(current));
@@ -1756,6 +1749,10 @@ Item {
             Qt.callLater(root.syncEntries);
         }
 
+        function onScreenAssignmentsChanged(): void {
+            Qt.callLater(root.syncEntries);
+        }
+
         function onAutoArrangeChanged(): void {
             if (DesktopLayout.autoArrange)
                 root.refit();
@@ -1798,7 +1795,10 @@ Item {
             nameFilters: ["*"]
         }
         delegate: FileEntry {}
-        onObjectAdded: (index, object) => root.registerFile(object)
+        onObjectAdded: (index, object) => {
+            root.registerFile(object);
+            object.fileNameChanged.connect(() => root.registerFile(object));
+        }
         onObjectRemoved: (index, object) => root.unregisterFile(object)
     }
 
@@ -1823,7 +1823,7 @@ Item {
             if (exitCode !== 0 && op)
                 Toaster.toast(op.failTitle, fileOpErr.text.trim().length > 0 ? fileOpErr.text.trim() : qsTr("%1 could not complete the request").arg(op.command[0]), "error");
             if (op?.done)
-                op.done();
+                op.done(exitCode);
             current = null;
             root.nextFileOp();
         }
@@ -1854,13 +1854,11 @@ wl-paste --no-newline --type text/uri-list`]
         }
     }
 
-    // Empty desktop: click to clear the selection, drag to select a range.
     Item {
         id: bandArea
 
         property point origin
         property var base: ({})
-        // Read here: a DragHandler has no screen, so Tokens logged a warning on every move
         readonly property real bandPadding: Tokens.padding.small
 
         // The box the drag draws. Its geometry lives here, next to the handler that
@@ -1931,6 +1929,7 @@ wl-paste --no-newline --type text/uri-list`]
     DropArea {
         anchors.fill: parent
         onEntered: drag => {
+            root.adoptForeignDrag(drag);
             if (!drag.hasUrls && !root.isInternal(drag)) {
                 drag.accepted = false;
                 return;
@@ -1938,14 +1937,20 @@ wl-paste --no-newline --type text/uri-list`]
             drag.accept(root.isInternal(drag) ? Qt.MoveAction : Qt.CopyAction);
             root.updateDropPreview(drag.x, drag.y, root.isInternal(drag));
         }
-        onPositionChanged: drag => root.updateDropPreview(drag.x, drag.y, root.isInternal(drag))
-        onExited: root.clearDropPreview()
-        onDropped: drop => root.commitDrop(drop)
+        onPositionChanged: drag => {
+            root.adoptForeignDrag(drag);
+            root.updateDropPreview(drag.x, drag.y, root.isInternal(drag));
+        }
+        onExited: {
+            root.clearDropPreview();
+            root.resetForeignDrag();
+        }
+        onDropped: drop => {
+            root.commitDrop(drop);
+            root.resetForeignDrag();
+        }
     }
 
-    // Frosted glass for the cards of large items: the wallpaper is blurred
-    // once here and each card shows its own part of it. The blur starts at
-    // half size anyway, so the wallpaper is taken at half size too.
     Loader {
         id: glassLoader
 
@@ -1983,8 +1988,6 @@ wl-paste --no-newline --type text/uri-list`]
         readonly property int marginRight: barPosition === "right" ? baseMargin + barZone : baseMargin
         readonly property int marginTop: barPosition === "top" ? baseMargin + barZone : baseMargin
         readonly property int marginBottom: barPosition === "bottom" ? baseMargin + barZone : baseMargin
-        // Space the cells may use. Only whole cells fit, so the grid is centred in it
-        // and the leftover is split between both sides instead of all going right and down.
         readonly property real areaWidth: root.width - marginLeft - marginRight
         readonly property real areaHeight: root.height - marginTop - marginBottom
 
@@ -1993,8 +1996,6 @@ wl-paste --no-newline --type text/uri-list`]
         width: root.cols * root.cellWidth
         height: root.rows * root.cellHeight
 
-        // Edit mode shows the cells the widgets snap to, which is what makes the
-        // grid readable while dragging. Only built while the mode is on.
         Loader {
             anchors.fill: parent
             active: root.widgetEditMode
@@ -2028,7 +2029,6 @@ wl-paste --no-newline --type text/uri-list`]
             }
         }
 
-        // Where the dragged items would land.
         Repeater {
             model: root.dropCells
 
@@ -2179,7 +2179,6 @@ wl-paste --no-newline --type text/uri-list`]
         z: 100
     }
 
-    // Carries the system drag; the image is grabbed from dragPreview.
     // The probe decodes the grab into the pixmap cache, so the drag finds it ready.
     Image {
         id: dragImageProbe

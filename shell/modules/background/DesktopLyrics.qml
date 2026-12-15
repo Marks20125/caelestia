@@ -198,7 +198,6 @@ Item {
             root.reloadTrack();
         }
 
-        // Browser track fields may arrive after the track-change notification.
         function onTrackTitleChanged() { root.reloadTrack(); }
         function onTrackArtistChanged() { root.reloadTrack(); }
         function onTrackAlbumChanged() { root.reloadTrack(); }
@@ -283,7 +282,7 @@ Item {
             clip: true
             opacity: root.hasLyrics ? 1 : 0
 
-            layer.enabled: true
+            layer.enabled: fadeContainer.opacity > 0
             layer.effect: Mask {
                 maskSource: fadeMask
             }
@@ -297,7 +296,7 @@ Item {
             Rectangle {
                 id: fadeMask
 
-                layer.enabled: true
+                layer.enabled: fadeContainer.opacity > 0
                 visible: false
                 implicitWidth: fadeContainer.width
                 implicitHeight: fadeContainer.height

@@ -1,16 +1,12 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import Quickshell
 import Caelestia.Config
 import qs.components.controls
 import "items"
 import "services"
 
-// An overview-style alternative to the carousel: windows fill a grid in reading
-// order. `Windows.items` is kept most-recently-focused first (the active window
-// moves to the front on every focus change), so the latest windows take the
-// first cells. Selection still comes from Windows, so Alt+Tab cycling works the
-// same in both layouts.
 Item {
     id: root
 
@@ -72,7 +68,10 @@ Item {
         anchors.margins: Tokens.padding.large
 
         Repeater {
-            model: root.values
+            model: ScriptModel {
+                objectProp: "address"
+                values: root.values
+            }
 
             delegate: WindowSwitcherTile {
                 id: tile

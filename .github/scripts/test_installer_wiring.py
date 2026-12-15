@@ -140,14 +140,10 @@ class InstallerTests(unittest.TestCase):
         }
         self.assertTrue(entries, "caelestia-update should still write the sparse-checkout list")
 
-        # ${CAELESTIA_ROOT_DIR} is the repository root and ${CMAKE_CURRENT_SOURCE_DIR} the
-        # directory of the CMakeLists.txt being read, both as shell/CMakeLists.txt spells
-        # them. Resolving the two is what tells an install rule for a path authored
-        # outside shell/ from one that sits inside it and travels with the tree.
         root_refs = re.compile(r"\$\{CAELESTIA_ROOT_DIR\}/([^\"\s)]+)")
         here_refs = re.compile(r"\$\{CMAKE_CURRENT_SOURCE_DIR\}/([^\"\s)]+)")
 
-        required = {"shell"}  # the build configures from the shell/ tree itself
+        required = {"shell"}
         for cmake_lists in sorted((ROOT / "shell").rglob("CMakeLists.txt")):
             relative = cmake_lists.relative_to(ROOT)
             if "build" in relative.parts:
@@ -228,14 +224,18 @@ class InstallStepSafetyTests(unittest.TestCase):
         script = (ROOT / "update.sh").read_text(encoding="utf-8")
 
         start_at = script.find('"$SHELL_IPC" start')
-        wait_at = script.find("wait_for_nonempty_file")
+        wait_at = script.find('wait_for_shell_start "$SCHEME_FILE"')
 
         self.assertNotEqual(start_at, -1, "update.sh should still start the shell through the IPC wrapper")
-        self.assertNotEqual(wait_at, -1, "update.sh should wait for the restarted shell to persist the scheme")
+        self.assertNotEqual(
+            wait_at,
+            -1,
+            "update.sh should wait for the restarted shell to come back before it reports success",
+        )
         self.assertLess(
             start_at,
             wait_at,
-            "the scheme.json wait must run after the shell is restarted, not before",
+            "the wait for the restarted shell must run after the restart, not before",
         )
 
     def test_the_tui_build_configures_from_a_clean_directory(self) -> None:

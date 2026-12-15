@@ -16,10 +16,7 @@ The compilation database comes from a configured build directory. Precompiled
 headers are disabled there: the database then names the sources alone, and
 clang-tidy does not try to read a PCH the configure step never built.
 
-    cmake -G Ninja -B build-tidy -S shell -DCMAKE_BUILD_TYPE=Debug \\
-        -DCAELESTIA_CACHE_DEPS=ON -DCAELESTIA_OFFLINE=ON \\
-        -DCAELESTIA_PACKAGE=OFF -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \\
-        -DCMAKE_DISABLE_PRECOMPILE_HEADERS=ON
+    cmake --preset tidy    # run from shell/
 
 Usage:
     python3 .github/scripts/check_cpp_tidy.py --build-dir build-tidy
@@ -143,8 +140,6 @@ def compilation_database(build_dir: Path) -> set[str]:
 def has_entry(known: set[str], absolute: Path, rel: str) -> bool:
     if str(absolute) in known:
         return True
-    # The build may have been configured from a different mount point, so fall
-    # back to the part of the path that lives inside the repository.
     suffix = "/" + rel.replace("\\", "/")
     return any(candidate.replace("\\", "/").endswith(suffix) for candidate in known)
 

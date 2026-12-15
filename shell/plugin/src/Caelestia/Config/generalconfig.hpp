@@ -18,7 +18,7 @@ class GeneralApps : public settings::ObjectNode {
     CONFIG_GLOBAL_PROPERTY(QStringList, audio, { u"xdg-open"_s })
     CONFIG_GLOBAL_PROPERTY(QStringList, playback, { u"xdg-open"_s })
     CONFIG_GLOBAL_PROPERTY(QStringList, explorer, { u"xdg-open"_s })
-    CONFIG_GLOBAL_PROPERTY(QStringList, browser, QStringList({ u"xdg-open"_s, u"about:blank"_s }))
+    CONFIG_GLOBAL_PROPERTY(QStringList, browser, QStringList({ u"xdg-open"_s }))
     CONFIG_GLOBAL_PROPERTY(QStringList, editor, { u"kate"_s })
 };
 
@@ -60,6 +60,14 @@ class GeneralBattery : public settings::ObjectNode {
         }))
 };
 
+class GeneralUpdates : public settings::ObjectNode {
+    CONFIG_NODE(GeneralUpdates, settings::ObjectNode)
+
+    CONFIG_PROPERTY(int, holdDays, 2)
+    CONFIG_PROPERTY(bool, autoStage, true)
+    CONFIG_PROPERTY(QString, notifyPolicy, QStringLiteral("all"))
+};
+
 class GeneralConfig : public settings::ObjectNode {
     CONFIG_NODE(GeneralConfig, settings::ObjectNode)
 
@@ -70,12 +78,14 @@ class GeneralConfig : public settings::ObjectNode {
     CONFIG_PROPERTY(QString, language, QStringLiteral("system"))
     CONFIG_PROPERTY(bool, debugLogs, false)
     CONFIG_PROPERTY(bool, checkUpdates, true)
+    CONFIG_PROPERTY(bool, checkSystemUpdates, true)
     CONFIG_PROPERTY(bool, magicLampEnabled, true)
     CONFIG_PROPERTY(bool, caelestiaMode, false)
     CONFIG_PROPERTY(bool, krohnkiteEnabled, false)
     CONFIG_PROPERTY(QString, krohnkiteLastLayout, QStringLiteral("BTree"))
     CONFIG_SUBOBJECT(GeneralApps, apps)
     CONFIG_SUBOBJECT(GeneralBattery, battery)
+    CONFIG_SUBOBJECT(GeneralUpdates, updates)
 };
 
 } // namespace caelestia::config

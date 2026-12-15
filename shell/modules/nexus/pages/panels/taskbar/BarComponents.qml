@@ -48,13 +48,11 @@ PageBase {
             "shortcuts": { icon: "toggle_on", name: qsTr("Shortcuts"), category: "utilities" },
             "screencapture": { icon: "screenshot_region", name: qsTr("Screen Capture"), category: "utilities" },
             "keepawake": { icon: "coffee", name: qsTr("Keep Awake"), category: "utilities" },
-            "notes": { icon: "sticky_note_2", name: qsTr("Notes"), category: "utilities" },
             "performance": { icon: "speed", name: qsTr("Performance"), category: "utilities" },
             "weather": { icon: "cloud", name: qsTr("Weather"), category: "utilities" },
             "statusIcon:clipboard": { icon: "content_paste", name: qsTr("Clipboard"), category: "utilities" }
         };
 
-        // Plugin widgets add themselves here; built-in ids win on collision.
         for (const widget of BarWidgetRegistry.widgets) {
             if (meta[widget.id])
                 continue;
@@ -382,7 +380,6 @@ PageBase {
         if (!pushedTrayOverrides)
             newEntries.push(...trayOverrides);
 
-        // Sync statusIcons list enabled flags for any statusIcon:* moved to/from library.
         const iconDisabled = {};
         for (let i = 0; i < libraryModel.count; i++) {
             const id = libraryModel.get(i).compId;

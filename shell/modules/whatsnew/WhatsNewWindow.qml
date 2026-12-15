@@ -3,7 +3,6 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
-import QtMultimedia
 import Quickshell
 import Quickshell.Wayland
 import Quickshell.Io
@@ -12,6 +11,7 @@ import Caelestia.Config
 import Caelestia.Blobs
 import qs.components
 import qs.components.controls
+import qs.components.images
 import qs.components.misc
 import qs.services
 import qs.utils
@@ -25,7 +25,7 @@ FloatingWindow {
     readonly property var history: entriesModel.list.slice().sort((a, b) => b.revision - a.revision)
     readonly property int unreadCount: entriesModel.list.filter(entry => !root.acknowledged.includes(entry.revision)).length
     readonly property string latestRelease: root.history.length > 0 ? root.history[0].version : ""
-    // A dot on every row marks nothing, so the dots only appear once part of the release is read.
+    readonly property string releaseNotesUrl: CUtils.version ? `https://github.com/caelestia-kde/caelestia/releases/tag/v${CUtils.version}` : ""
     readonly property bool partlyRead: root.unreadCount > 0 && root.unreadCount < root.entries.length
 
     property var acknowledged: []
@@ -36,6 +36,9 @@ FloatingWindow {
     property bool shown: false
     property bool hasAnimated: false
     property string expandedId: ""
+    property var initialState: null
+
+    signal dismissed()
 
     function isUnread(entry: var): bool {
         return !root.acknowledged.includes(entry.revision);
@@ -64,7 +67,7 @@ FloatingWindow {
             const parts = String(entry.date).split("-");
             if (parts.length !== 3)
                 return String(entry.date);
-            return Qt.formatDate(new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2])), "d MMM yyyy");
+            return new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2])).toLocaleDateString(Time.locale, "d MMM yyyy");
         }
         return "";
     }
@@ -112,15 +115,14 @@ FloatingWindow {
         root.loaded = true;
         if (root.unreadCount > 0 && root.showAfterUpdate)
             root.reveal(true);
-        else
-            root.applyVisibility();
+        else if (!root.shown)
+            root.dismissed();
     }
 
     function reveal(animate: bool): void {
         if (!animate || !Tokens.anim.enabled)
             root.hasAnimated = true;
         root.shown = true;
-        root.applyVisibility();
     }
 
     function skipIntro(): void {
@@ -131,12 +133,9 @@ FloatingWindow {
         root.hasAnimated = true;
     }
 
-    // Closing is the acknowledgement. It used to write nothing, so a user who dismissed the
-    // window was handed the same release again at the next login.
     function close(): void {
         root.acknowledgeAll();
         root.shown = false;
-        root.applyVisibility();
     }
 
     function toggle(): void {
@@ -146,9 +145,10 @@ FloatingWindow {
             root.reveal(false);
     }
 
-    function applyVisibility(): void {
-        root.visible = root.loaded && root.shown;
-    }
+    // A window is visible unless it is told otherwise, so this has to be a binding: set from
+    // the state file instead, the window maps for the moment it takes to read that file and
+    // anyone with everything already read sees a flash of it at every start.
+    visible: root.loaded && root.shown
 
     color: Colours.tPalette.m3surface
     surfaceFormat.opaque: false
@@ -163,6 +163,16 @@ FloatingWindow {
         if (!root.visible && root.shown) {
             root.shown = false;
             root.acknowledgeAll();
+            root.dismissed();
+        }
+    }
+
+    onInitialStateChanged: {
+        if (root.initialState && !root.stateResolved) {
+            root.acknowledged = Array.isArray(root.initialState.acknowledged) ? root.initialState.acknowledged : [];
+            root.showAfterUpdate = root.initialState.showAfterUpdate !== false;
+            root.stateResolved = true;
+            root.resolveState();
         }
     }
 
@@ -200,26 +210,6 @@ FloatingWindow {
             root.stateResolved = true;
             root.resolveState();
         }
-    }
-
-    // qmllint disable unresolved-type
-    CustomShortcut {
-        // qmllint enable unresolved-type
-        name: "whatsnew"
-        description: qsTr("What's New")
-        onPressed: root.toggle()
-    }
-
-    IpcHandler {
-        function open(): void {
-            root.reveal(false);
-        }
-
-        function toggle(): void {
-            root.toggle();
-        }
-
-        target: "whatsnew"
     }
 
     Item {
@@ -346,9 +336,6 @@ FloatingWindow {
                 onTriggered: holdTimer.start()
             }
 
-            // The animation finishes on its own but the header holds its centred place for a
-            // beat before the window rearranges. Moving the logo and title to the top on the
-            // frame the animation stops reads as the hand-off arriving too early.
             Timer {
                 id: holdTimer
 
@@ -451,6 +438,17 @@ FloatingWindow {
 
                 Item {
                     Layout.fillWidth: true
+                }
+
+                IconTextButton {
+                    visible: root.releaseNotesUrl !== ""
+                    icon: "open_in_new"
+                    text: qsTr("Release notes")
+
+                    onClicked: {
+                        Launch.openUrl(root.releaseNotesUrl);
+                        root.close();
+                    }
                 }
 
                 TextButton {
@@ -661,50 +659,33 @@ FloatingWindow {
                             playing: visible
                         }
 
-                        VideoOutput {
-                            id: vidOut
-
+                        LazyVideo {
                             anchors.fill: parent
                             anchors.margins: Tokens.padding.small
-                            visible: row.expanded && row.hasMedia && root.isVideo(row.entry.mediaUrl)
-                            fillMode: VideoOutput.PreserveAspectFit
-                        }
-
-                        AudioOutput {
-                            id: aOut
-
-                            muted: true
-                        }
-
-                        MediaPlayer {
-                            id: mediaPlayer
-
-                            videoOutput: vidOut
-                            audioOutput: aOut
-                            source: vidOut.visible ? entriesModel.mediaSource(row.entry) : ""
-                            loops: MediaPlayer.Infinite
-
-                            onSourceChanged: {
-                                if (vidOut.visible)
-                                    mediaPlayer.play();
-                            }
+                            active: row.expanded && row.hasMedia && root.isVideo(row.entry.mediaUrl)
+                            source: entriesModel.mediaSource(row.entry)
+                            fillMode: Image.PreserveAspectFit
                         }
                     }
 
-                    IconTextButton {
+                    RowLayout {
                         Layout.alignment: Qt.AlignLeft
-                        visible: row.entry && row.entry.settingsPage !== undefined
-                        icon: "settings"
-                        text: qsTr("Open in Settings")
+                        spacing: Tokens.spacing.small
 
-                        onClicked: {
-                            const pageKey = row.entry.settingsPage;
-                            const subPage = row.entry.settingsSubPage ?? PageRegistry.defaultSubPageForKey(pageKey);
-                            WindowFactory.create(null, {
-                                initialPageIdx: pageKey,
-                                initialSubPage: subPage
-                            });
-                            root.close();
+                        IconTextButton {
+                            visible: row.entry && row.entry.settingsPage !== undefined
+                            icon: "settings"
+                            text: qsTr("Open in Settings")
+
+                            onClicked: {
+                                const pageKey = row.entry.settingsPage;
+                                const subPage = row.entry.settingsSubPage ?? PageRegistry.defaultSubPageForKey(pageKey);
+                                WindowFactory.create(null, {
+                                    initialPageIdx: pageKey,
+                                    initialSubPage: subPage
+                                });
+                                root.close();
+                            }
                         }
                     }
                 }

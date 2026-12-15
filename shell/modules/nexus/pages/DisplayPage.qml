@@ -71,9 +71,6 @@ PageBase {
         }
     ]
 
-    /// The density worth scaling to, which depends on how far the screen sits: a 13.5" laptop
-    /// is read from about 40 cm, a 27" monitor from about 70 cm, and a desktop is drawn for
-    /// 96 dpi at 63 cm, so the same pixels-per-inch wants a different scale on each.
     function targetDpi(diagonalInches: real): real {
         const distance = Math.max(30, 40 + 2.2 * (diagonalInches - 13.5));
         return 96 * 63 / distance;
@@ -123,20 +120,18 @@ PageBase {
 
     title: qsTr("Displays")
 
-    // The layout can be changed from System Settings while Nexus is closed, so the page
-    // asks KScreen again when it is shown instead of trusting what it read last time.
     Component.onCompleted: Displays.refresh()
 
     ColumnLayout {
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.top: parent.top
         width: root.cappedWidth
-        spacing: Tokens.spacing.extraSmall / 2
+        spacing: Tokens.spacing.large
 
         StyledText {
             Layout.fillWidth: true
             visible: !Displays.available
-            text: qsTr("This machine has no kscreen-doctor, so the shell can neither read nor change the screen setup. Install Plasma's kscreen package to manage displays here.")
+            text: qsTr("Screen settings need Plasma's kscreen package. Install it to manage displays here.")
             color: Colours.palette.m3onSurfaceVariant
             font: NexusStyle.secondaryFont
             wrapMode: Text.Wrap
@@ -145,7 +140,7 @@ PageBase {
         Repeater {
             model: Displays.connected
 
-            delegate: ColumnLayout {
+            delegate: SettingsSection {
                 id: outputSection
 
                 required property var modelData
@@ -154,15 +149,10 @@ PageBase {
                 readonly property var output: outputSection.modelData
 
                 Layout.fillWidth: true
-                spacing: Tokens.spacing.extraSmall / 2
-
-                SectionHeader {
-                    first: index === 0
-                    text: outputSection.output.enabled ? outputSection.output.name : qsTr("%1 (off)").arg(outputSection.output.name)
-                }
+                firstGroup: index === 0
+                title: outputSection.output.enabled ? outputSection.output.name : qsTr("%1 (off)").arg(outputSection.output.name)
 
                 ToggleRow {
-                    first: true
                     text: qsTr("Enabled")
                     subtext: Displays.enabled.length > 1 || !outputSection.output.enabled ? qsTr("Drives a picture for this screen") : qsTr("The last enabled screen has to stay on")
                     checked: outputSection.output.enabled
@@ -201,34 +191,31 @@ PageBase {
                 }
 
                 ToggleRow {
-                    last: true
                     visible: Displays.supportsHdr(outputSection.output)
                     text: qsTr("HDR")
-                    subtext: qsTr("High dynamic range, and the wide colour gamut that goes with it")
+                    subtext: qsTr("High dynamic range, and the wide color gamut that goes with it")
                     checked: outputSection.output.hdr
                     onToggled: Displays.setHdr(outputSection.output.name, checked)
                 }
             }
         }
 
-        SectionHeader {
-            text: qsTr("Input")
-        }
+        SettingsSection {
+            title: qsTr("Input")
 
-        NavRow {
-            first: true
-            icon: "mouse"
-            label: qsTr("Mouse & touchpad")
-            status: qsTr("Speed, tap to click, natural scrolling")
-            onClicked: Launch.kcm("kcm_touchpad")
-        }
+            NavRow {
+                icon: "mouse"
+                label: qsTr("Mouse & touchpad")
+                status: qsTr("Speed, tap to click, natural scrolling")
+                onClicked: Launch.kcm("kcm_touchpad")
+            }
 
-        NavRow {
-            last: true
-            icon: "keyboard"
-            label: qsTr("Keyboard")
-            status: qsTr("Repeat rate, layouts, advanced settings")
-            onClicked: Launch.kcm("kcm_keyboard")
+            NavRow {
+                icon: "keyboard"
+                label: qsTr("Keyboard")
+                status: qsTr("Repeat rate, layouts, advanced settings")
+                onClicked: Launch.kcm("kcm_keyboard")
+            }
         }
     }
 }

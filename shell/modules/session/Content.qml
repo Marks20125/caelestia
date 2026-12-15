@@ -10,6 +10,7 @@ import qs.components.controls
 import qs.components.images
 import qs.services
 import qs.utils
+import "sessionLabels.js" as SessionLabels
 
 Column {
     id: root
@@ -27,8 +28,6 @@ Column {
         changeUser: qsTr("Switch user")
     })
 
-    // Localised labels vary a lot in width ("Log out" vs "Перезагрузка"), so the
-    // buttons share the width of the longest one instead of a fixed square.
     readonly property real buttonWidth: {
         let maxW = Tokens.sizes.session.button;
         for (let i = 0; i < entriesRepeater.count; i++) {
@@ -40,11 +39,7 @@ Column {
     }
 
     function resolvedLabel(entry: var): string {
-        if (!entry)
-            return "";
-        if (entry.label && entry.label.length > 0)
-            return entry.label;
-        return root.defaultLabels[entry.id] ?? "";
+        return SessionLabels.resolve(entry, root.defaultLabels);
     }
 
     function resolvedIcon(entry: var): string {

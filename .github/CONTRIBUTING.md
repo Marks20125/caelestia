@@ -53,13 +53,41 @@ caelestia-shell-ipc log
 - Run `touch ~/.config/quickshell/caelestia/.qmlls.ini` for QML language server support
 - In VS Code, install the "Qt Qml" extension and set the `qmlls` path to `/usr/bin/qmlls6`
 
-
 ### For C++ plugin changes
 
 ```bash
 bash scripts/08-build-shell.sh   # Recompiles and installs the plugins
 bash shell/scripts/restart_shell.sh  # Restart to pick up the new .so
 ```
+
+`08-build-shell.sh` is the install path. To iterate without installing, use the
+presets in `shell/CMakePresets.json`:
+
+```bash
+cd shell
+cmake --preset dev        # clang, RelWithDebInfo, ccache, mold or lld when installed
+cmake --build --preset dev
+```
+
+The presets build with clang because it compiles this tree in about 40 % of the
+time gcc takes. `08-build-shell.sh` and the `package` preset stay on gcc so a
+local build matches what distribution packages ship.
+
+For the fastest compile, `dev-fast` drops optimisation to `-O0`; it builds in
+about 60 % of the time `dev` takes and is meant for iterating, never for timing
+the shell. Measured cold builds of this tree: gcc `-O2` 280 s, clang `-O2` 113 s,
+clang `-O0` 69 s.
+
+`ci`, `package`, `sanitizers` and `tidy` are the configurations CI uses; they
+match the install layouts and offline settings the workflows pass. CI restores a
+`ccache` directory around each build job, so a rerun compiles only what changed:
+the `source` and `package` builds in `build-parity` take ~185 s and ~19 s cold,
+and ~19 s each once the cache is warm.
+
+The compiler cache is `ccache` when installed, then `sccache`. Point
+`CAELESTIA_COMPILER_CACHE` at either binary to be explicit, and export
+`SCCACHE_BUCKET`, `SCCACHE_WEBDAV_ENDPOINT` or `SCCACHE_REDIS` when using
+`sccache` so a build on one machine can serve another.
 
 The build keeps one core free and runs at a lower priority so the session stays
 usable. Set `CAELESTIA_BUILD_JOBS` to override the job count.
@@ -109,8 +137,7 @@ tools/update-translations.sh es       # start a new one (Spanish here)
 ```
 
 Translate `shell/translations/caelestia_<code>.ts`, rebuild the shell, then pick
-the language in Nexus -> Language & region. See
-[Translations](../docs/translations.md) for the full guide.
+the language in Nexus -> Language & region.
 
 ### For creating plugins
 
@@ -149,10 +176,12 @@ Head to [plugins](https://github.com/caelestia-kde/plugins) for the plugin templ
 
 ## Architecture docs
 
-- [Brand rules](../docs/brand.md) - the name, palette, logo and voice every user-facing change must follow
-- [KWin port architecture](../docs/architecture/kwin_port_architecture.md) - C++ plugin design and QML APIs
-- [Lock screen architecture](../docs/architecture/lockscreen_architecture.md) - native Plasma 6 greeter design and component structure
-- [Translations](../docs/translations.md) - i18n pipeline and how to add a language
+- [Blur architecture](/docs/architecture/blur_architecture.md) - KWin background blur via `BlurMask` surface regions
+- [KWin port architecture](/docs/architecture/kwin_port_architecture.md) - C++ plugin design and QML APIs
+- [Lock screen architecture](/docs/architecture/lockscreen_architecture.md) - native Plasma 6 greeter design and component structure
+- [Shortcut system architecture](/docs/architecture/shortcut_architecture.md) - how key sequences reach Caelestia actions
+- [Troubleshooting](/docs/TROUBLESHOOTING.md) - known failure modes and repair commands
+- [Upstream sync](/docs/upstream-sync.md) - process for syncing `shell/` with `caelestia-dots/shell`
 
 ## Stuck?
 

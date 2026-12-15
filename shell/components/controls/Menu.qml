@@ -25,22 +25,11 @@ MouseArea {
     required property Item attachTo
     property bool autoFlipY: true
     readonly property real _menuH: menu && menu.implicitHeight > 0 ? menu.implicitHeight : 200
-    readonly property bool flippedY: {
-        if (!autoFlipY || !attachTo || !parent)
-            return false;
-        watcher.transform;
-        try {
-            const pt = attachTo.mapToItem(parent, 0, attachTo.height);
-            if (!pt)
-                return false;
-            const spaceBelow = parent.height - pt.y;
-            const ptTop = attachTo.mapToItem(parent, 0, 0);
-            const spaceAbove = ptTop ? ptTop.y : 0;
-            return (spaceBelow < _menuH + Tokens.spacing.small + Tokens.padding.small) && (spaceAbove > spaceBelow);
-        } catch (e) {
-            return false;
-        }
-    }
+    /// Whether the menu opens above its anchor because there is not enough room below.
+    /// Worked out when the menu opens and again after a move or resize, rather than as a
+    /// binding: measuring the anchor while the binding runs can report a change to what it
+    /// just read, which Qt flags as a binding loop on flippedY.
+    property bool flippedY: false
 
     property int attachSideX: Menu.Right
     property int attachSideY: autoFlipY && flippedY ? Menu.Top : Menu.Bottom
@@ -61,8 +50,6 @@ MouseArea {
     readonly property alias backgroundItem: menu
     readonly property alias submenuPanel: submenu
     property bool transparentBackground: false
-    // Unfold sideways from the anchor with a short, non-overshooting curve
-    // instead of dropping down.
     property bool revealHorizontal: false
     property var submenuRow: null
     property var submenuItems: []
@@ -98,6 +85,28 @@ MouseArea {
 
     signal itemSelected(item: MenuItem)
     signal rightClickedAt(real x, real y)
+
+    function measureFlipY(): bool {
+        if (!autoFlipY || !attachTo || !parent)
+            return false;
+        try {
+            const pt = attachTo.mapToItem(parent, 0, attachTo.height);
+            if (!pt)
+                return false;
+            const spaceBelow = parent.height - pt.y;
+            const ptTop = attachTo.mapToItem(parent, 0, 0);
+            const spaceAbove = ptTop ? ptTop.y : 0;
+            return (spaceBelow < _menuH + Tokens.spacing.small + Tokens.padding.small) && (spaceAbove > spaceBelow);
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function updateFlipY(): void {
+        const flipped = measureFlipY();
+        if (flipped !== flippedY)
+            flippedY = flipped;
+    }
 
     function openSubmenu(row: Item, entries: var): void {
         closeTimer.stop();
@@ -150,8 +159,15 @@ MouseArea {
         expanded = false;
     }
 
+    on_MenuHChanged: Qt.callLater(updateFlipY)
+    onAutoFlipYChanged: Qt.callLater(updateFlipY)
+    onAttachToChanged: Qt.callLater(updateFlipY)
+    onParentChanged: Qt.callLater(updateFlipY)
+    Component.onCompleted: Qt.callLater(updateFlipY)
+
     onExpandedChanged: {
         if (expanded) {
+            updateFlipY();
             closeTimer.stop();
         } else {
             submenuOpen = false;
@@ -206,8 +222,6 @@ MouseArea {
         }
     }
 
-    // The menu lives outside the item it is attached to, so it would outlast a
-    // drawer or popout that hides that item. Close it along with the item.
     Connections {
         function onVisibleChanged(): void {
             if (!root.attachTo || !root.attachTo.visible) {
@@ -253,6 +267,15 @@ MouseArea {
 
         a: root.parent
         b: root.attachTo
+        onTransformChanged: Qt.callLater(root.updateFlipY)
+    }
+
+    Connections {
+        function onHeightChanged() {
+            Qt.callLater(root.updateFlipY);
+        }
+
+        target: root.parent
     }
 
     Elevation {
@@ -274,8 +297,6 @@ MouseArea {
             if (root.thisSideX === Menu.Right)
                 off -= width;
             const pt = item.mapToItem(root.parent, off, 0);
-            // Keep the panel inside the window: near the right edge there is no room
-            // to unfold outwards, and it used to end up half off screen.
             const w = Math.max(menu.implicitWidth, menu.width);
             return Math.max(0, Math.min(root.parent.width - w, (pt ? pt.x : 0) + root.marginX));
         }
@@ -288,7 +309,6 @@ MouseArea {
             if (root.thisSideY === Menu.Bottom)
                 off -= height;
             const pt = item.mapToItem(root.parent, 0, off);
-            // Same for the vertical axis: never leave the window.
             const h = Math.max(menu.implicitHeight, menu.height);
             return Math.max(0, Math.min(root.parent.height - h, (pt ? pt.y : 0) + root.marginY));
         }
@@ -315,8 +335,6 @@ MouseArea {
         }
 
         StyledRect {
-            // Sideways, the content stays pinned to the edge the menu grows
-            // from and trails it by a few pixels while the panel unfolds.
             x: {
                 if (!root.revealHorizontal)
                     return 0;
@@ -382,8 +400,6 @@ MouseArea {
         property string vAnchor: "none"
         property string hAnchor: opensRight ? "left" : "right"
 
-        /* Same stacking and backdrop as the menu itself: over it, and drawn by
-           whoever paints the menu background when that one is transparent. */
         z: root.z + 1
         radius: Tokens.rounding.large
         level: root.transparentBackground ? 0 : 2
@@ -516,6 +532,7 @@ MouseArea {
             bottomRightRadius: index === lastIndex ? Tokens.rounding.medium : radius
 
             color: "transparent"
+            opacity: (item.modelData?.enabled ?? true) ? 1 : 0.45
 
             Behavior on radius {
                 Anim {}
@@ -528,7 +545,7 @@ MouseArea {
                 bottomRightRadius: parent.bottomRightRadius
 
                 color: Colours.palette.m3onSurface
-                disabled: !(root?.expanded ?? false)
+                disabled: !(root?.expanded ?? false) || !(item.modelData?.enabled ?? true)
                 onContainsMouseChanged: {
                     if (!containsMouse || item.inSubmenu)
                         return;
@@ -558,6 +575,7 @@ MouseArea {
 
                 MaterialIcon {
                     Layout.alignment: Qt.AlignVCenter
+                    Layout.preferredWidth: implicitWidth
                     text: item.modelData?.icon ?? ""
                     color: Colours.palette.m3onSurfaceVariant
                 }

@@ -28,10 +28,19 @@ Controls.Menu {
 
         root.close();
 
+        if (entry.pluginId !== undefined) {
+            PluginLoader.invokeMenuItem(entry.pluginId, entry.pluginAction);
+            return;
+        }
+
         // In-shell state changes run right away; anything that opens a window
         // or spawns a process waits for the menu to finish closing.
         if (entry.action === "Paste") {
             DesktopLayout.pasteRequested(root.screenName, root.attachTo.x, root.attachTo.y);
+            return;
+        }
+        if (entry.action === "CreateNewItem") {
+            DesktopLayout.controllerFor(root.screenName)?.createNew(entry.template, root.attachTo.x, root.attachTo.y);
             return;
         }
         if (entry.action === "AddWidget") {
@@ -42,10 +51,6 @@ Controls.Menu {
             DesktopLayout.viewOptionsRequested(root.screenName, root.attachTo.x, root.attachTo.y);
             return;
         }
-        if (entry.action === "ToggleDesktopIcons") {
-            ContextMenuStore.toggleIcons(root.screenName);
-            return;
-        }
         if (entry.action === "EnterEditMode") {
             WidgetEditor.close();
             ContextMenuStore.editMode = true;
@@ -53,15 +58,11 @@ Controls.Menu {
         }
         if (entry.action === "EditWidgets") {
             WidgetEditor.toggle();
-            // The menu held the keyboard while it was open, so the desktop has to
-            // take it back for Escape and Delete to reach the editor.
             if (WidgetEditor.active)
                 DesktopLayout.controllerFor(root.screenName)?.grabKeyboard();
             return;
         }
         if (entry.action === "ToggleWidgetLock") {
-            // Any unlocked widget means the next click locks them all; only when
-            // everything is already locked does the entry unlock the set.
             DesktopLayout.setAllWidgetsLocked(DesktopLayout.anyWidgetUnlocked());
             return;
         }
@@ -77,7 +78,12 @@ Controls.Menu {
         execTimer.pendingAction = () => {
             if (entry.action) {
                 if (entry.action === "Quickshell.reload()") Quickshell.reload();
-                else if (entry.action === "WindowFactory.create()") WindowFactory.create();
+                else if (entry.id === "wallpaper_style") {
+                    WindowFactory.create(null, {
+                        initialPageIdx: "wallpaperSelect",
+                        initialSubPage: "wallpaperSelect"
+                    });
+                } else if (entry.action === "WindowFactory.create()") WindowFactory.create();
                 else if (entry.action === "OpenRightClickMenu") {
                     WindowFactory.create(null, {
                         initialPageIdx: PageRegistry.indexForKey("desktop"),
@@ -101,6 +107,37 @@ Controls.Menu {
         return entry.type === "group" && entry.children && entry.children.length > 0;
     }
 
+    // The entries plugins declare, as one group the built-ins do not have to know about. An
+    // entry whose plugin was not granted menu access is still listed, dimmed: the reader can
+    // see that something is there and that it is not available.
+    function pluginGroupEntry(): var {
+        const children = [];
+        const items = MenuRegistry.desktopItems;
+        for (let i = 0; i < items.length; i++) {
+            const item = items[i];
+            children.push({
+                id: "plugin_" + item.pluginId + "_" + item.id,
+                label: item.label,
+                icon: item.icon === "" ? "extension" : item.icon,
+                type: "plugin",
+                enabled: true,
+                granted: item.granted,
+                pluginId: item.pluginId,
+                pluginAction: item.action
+            });
+        }
+        if (children.length === 0)
+            return null;
+        return {
+            id: "__plugin_items",
+            label: qsTr("Plugins"),
+            icon: "extension",
+            type: "group",
+            enabled: true,
+            children: children
+        };
+    }
+
     function submenuEntry(key, entry) {
         let item = root.submenuRows[key];
         if (!item) {
@@ -108,6 +145,8 @@ Controls.Menu {
             item.clicked.connect(() => root.executeEntryByKey(key));
             root.submenuRows[key] = item;
         }
+
+        item.enabled = entry.granted !== false;
 
         if (entry.action === "EditWidgets") {
             item.text = Qt.binding(() => WidgetEditor.active ? qsTr("Done Editing Widgets") : (entry.label || qsTr("Edit Widgets")));
@@ -139,6 +178,9 @@ Controls.Menu {
         const normalized = (!entries || entries.length === 0)
             ? ContextMenuStore.cloneEntries(ContextMenuStore.defaultEntries())
             : ContextMenuStore.cloneEntries(entries);
+        const plugins = root.pluginGroupEntry();
+        if (plugins !== null)
+            normalized.push(plugins);
         const newArr = [];
         const nextEntryByKey = {};
         const nextSubmenuKeys = {};
@@ -149,6 +191,31 @@ Controls.Menu {
 
             let key = (entry.id && entry.id.length > 0) ? entry.id : ("idx_" + i);
             nextEntryByKey[key] = entry;
+
+            if (entry.action === "CreateNew") {
+                const children = [];
+                const templates = NewFileTemplates.items;
+                for (let t = 0; t < templates.length; t++) {
+                    const childKey = key + "_" + t;
+                    const child = { action: "CreateNewItem", label: templates[t].label, icon: templates[t].icon, template: templates[t] };
+                    nextEntryByKey[childKey] = child;
+                    nextSubmenuKeys[childKey] = true;
+                    children.push(root.submenuEntry(childKey, child));
+                }
+
+                let item = root.itemPool[key];
+                if (!item) {
+                    item = menuItemComp.createObject(root);
+                    root.itemPool[key] = item;
+                }
+
+                item.text = entry.label;
+                item.icon = entry.icon || "add";
+                item.visible = Qt.binding(() => root.iconsShown);
+                item.submenu = children;
+                newArr.push(item);
+                continue;
+            }
 
             if (root.isGroupEntry(entry)) {
                 const children = [];
@@ -185,11 +252,7 @@ Controls.Menu {
                 root.itemPool[key] = item;
             }
 
-            if (entry.action === "ToggleDesktopIcons") {
-                item.text = Qt.binding(() => root.iconsEnabled ? qsTr("Hide Desktop Icons") : qsTr("Show Desktop Icons"));
-                item.icon = Qt.binding(() => root.iconsEnabled ? "visibility_off" : "visibility");
-                item.visible = true;
-            } else if (entry.action === "Paste") {
+            if (entry.action === "Paste") {
                 item.text = entry.label;
                 item.icon = entry.icon || "content_paste";
                 item.visible = Qt.binding(() => root.iconsShown && DesktopLayout.clipboardHasFiles);
@@ -199,8 +262,8 @@ Controls.Menu {
                 item.visible = Qt.binding(() => root.iconsShown);
             } else if (entry.action === "ArrangeIcons") {
                 item.text = entry.label;
-                item.icon = entry.icon || "sort";
-                item.visible = Qt.binding(() => root.iconsShown);
+                item.icon = entry.icon || "apps";
+                item.visible = true;
             } else {
                 item.text = entry.label;
                 item.icon = entry.icon || "widgets";
@@ -234,15 +297,10 @@ Controls.Menu {
         }
     }
 
-    // The model is rebuilt only when the store's entries change, so opening
-    // the menu does not recreate every row.
     function refresh() {
         ContextMenuStore.ensureLoaded(false);
     }
 
-    // Called when the menu is requested again while already open: the panel goes away and
-    // a new one unfolds where the pointer is now, instead of the open panel hopping
-    // sideways under the cursor.
     function reopen() {
         closeSubmenu();
         refresh();
@@ -257,10 +315,6 @@ Controls.Menu {
     transparentBackground: true
     revealHorizontal: true
 
-    // Every entry has to be reachable without scrolling, so the menu grows to its content.
-    // The window is the only real limit: past that the entries would be off-screen rather
-    // than a short flick away, and the menu flips above the cursor when it will not fit
-    // below. The floor keeps the old clamp if the window is not measured yet.
     maxHeight: Math.max(320, root.height > 0 ? root.height - Tokens.padding.large : 560)
 
     rightClickReposition: true
@@ -269,6 +323,7 @@ Controls.Menu {
     onExpandedChanged: {
         if (expanded) {
             DesktopLayout.refreshClipboard();
+            NewFileTemplates.refresh();
             refresh();
         }
     }
@@ -302,6 +357,14 @@ Controls.Menu {
         }
 
         target: ContextMenuStore
+    }
+
+    Connections {
+        function onItemsChanged() {
+            root.applyEntries(ContextMenuStore.entries, "templates_update");
+        }
+
+        target: NewFileTemplates
     }
 
     Component {

@@ -3,6 +3,7 @@ pragma Singleton
 import QtQuick
 import Quickshell
 import Quickshell.Wayland
+import Caelestia
 import Caelestia.Config
 import qs.components
 import qs.services
@@ -26,6 +27,8 @@ Singleton {
                     : props.initialPageIdx;
                 const subPage = props.initialSubPage || (isKey ? PageRegistry.defaultSubPageForKey(props.initialPageIdx) : "");
                 win.nexus.nState.goToSubPage(pageIdx, String(subPage));
+            } else if (!win.visible) {
+                win.nexus.nState.goToPage(0);
             }
             win.visible = true;
             Qt.callLater(win.raise);
@@ -60,7 +63,7 @@ Singleton {
         if (!root.openWindow)
             return;
         const state = root.openWindow.nexus.nState;
-        if (state.subPageKeyStack.length > 0)
+        if (state.hasOpenPages)
             state.closeSubPage();
     }
 
@@ -68,7 +71,6 @@ Singleton {
         id: dummy
     }
 
-    // building the window costs seconds of CPU, so it is built once while idle and then only hidden/shown
     Timer {
         running: true
         interval: 8000
@@ -111,6 +113,7 @@ Singleton {
                 Logger.mark("nexus=destroyed");
                 if (root.openWindow === win)
                     root.openWindow = null;
+                Qt.callLater(() => CUtils.trimComponentCache());
             }
 
             color: Colours.tPalette.m3surface

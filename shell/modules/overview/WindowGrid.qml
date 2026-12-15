@@ -72,7 +72,6 @@ Item {
         return filter.length === 0 ? wins : wins.filter(w => Kwin.windowMatchesApp(w, filter));
     }
 
-    /// The screen containing a point in global coordinates, or null.
     function screenAtGlobal(gx: real, gy: real): var {
         const all = Quickshell.screens;
         for (let i = 0; i < all.length; ++i) {
@@ -236,16 +235,12 @@ Item {
             id: page
 
             required property int index
-            readonly property int wsId: (Kwin.workspaces && index < Kwin.workspaces.length) ? Kwin.workspaces[index].index : index + 1
-            readonly property string wsName: (Kwin.workspaces && index < Kwin.workspaces.length) ? Kwin.workspaces[index].name : wsId.toString()
+            readonly property int wsId: Kwin.workspaces?.[index]?.index ?? index + 1
+            readonly property string wsName: Kwin.workspaces?.[index]?.name ?? wsId.toString()
             property var wsWindows: []
             readonly property var _winTrigger: Kwin.windowList
-            // Read here so a filter change re-runs the page, the way window changes do.
             readonly property var _appFilter: Visibilities.overviewAppFilter
 
-            // A new array rebuilds every card on the page, and a title or geometry change is
-            // enough for one. While the overview is hidden that happens for nothing, so the
-            // page catches up when it is shown instead.
             readonly property bool _shown: root.opacity > 0
 
             function _updateWsWindows(): void {
@@ -277,10 +272,8 @@ Item {
             height: listView.height
             Component.onCompleted: {
                 _updateWsWindows();
-                //console.log("WindowGrid Page initialized. wsId:", wsId, "windows found:", wsWindows.length, "Total windows globally:", Kwin.windowList.length);
             }
             onWsWindowsChanged: {
-                //console.log("WindowGrid Page updated. wsId:", wsId, "windows found:", wsWindows.length);
             }
 
             TapHandler {
@@ -313,7 +306,12 @@ Item {
                 anchors.margins: (root.panels ? root.panels.overviewBorderThickness : Tokens.padding.extraLarge) + hoverHeadroom
 
                 Repeater {
-                    model: page.wsWindows
+                    model: ScriptModel {
+                        // Keep the live preview attached when a window's title or geometry changes.
+                        objectProp: "address"
+                        values: page.wsWindows
+                    }
+
                     delegate: StyledRect {
                         id: activeWin
 

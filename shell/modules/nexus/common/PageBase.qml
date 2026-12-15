@@ -57,11 +57,19 @@ ColumnLayout {
             return;
         }
 
-        const isRow = (typeof item.clicked === "function" && item.parent !== null) ||
+        if (item.isNavContainer) {
+            if (item.children) {
+                for (let i = 0; i < item.children.length; i++)
+                    collectItems(item.children[i], list);
+            }
+            return;
+        }
+
+        const isRow = (typeof item.activate === "function") ||
+                      (typeof item.clicked === "function" && item.parent !== null) ||
                       (typeof item.toggle === "function") ||
                       (typeof item.toggled === "function") ||
                       (item.first !== undefined && item.last !== undefined) ||
-                      (item.spacious !== undefined) ||
                       (item.menuItems !== undefined) ||
                       (item.field !== undefined && item.smallField !== undefined) ||
                       (item.popup !== undefined && item.keepPopupAsChild !== undefined) ||
@@ -77,7 +85,7 @@ ColumnLayout {
         const isSectionHeader = item.font !== undefined && item.text !== undefined &&
                                 typeof item.clicked !== "function" && typeof item.toggle !== "function";
 
-        if (isRow && !isContainer && !isSectionHeader) {
+        if (isRow && item.navigable !== false && !isContainer && !isSectionHeader) {
             list.push(item);
             return;
         }
@@ -258,7 +266,9 @@ ColumnLayout {
         if (!root.selectionActive || !root.selectedItem)
             return;
         const item = root.selectedItem;
-        if (item.splitButton !== undefined) {
+        if (typeof item.activate === "function") {
+            item.activate();
+        } else if (item.splitButton !== undefined) {
             if (item.splitButton.expanded) {
                 if (typeof item.closeMenu === "function")
                     item.closeMenu(false);
@@ -280,7 +290,6 @@ ColumnLayout {
             item.isExpanded = !item.isExpanded;
         } else if (typeof item.toggle === "function") {
             item.toggle();
-            // if missing, onToggled / onClicked action is missed and only the switch flips with no action.
             if (typeof item.toggled === "function")
                 item.toggled();
             if (typeof item.clicked === "function")
@@ -346,7 +355,7 @@ ColumnLayout {
 
             Loader {
                 visible: active
-                active: root.isSubPage && (root.nState ? root.nState.subPageKeyStack.length > 0 : false)
+                active: root.isSubPage && (root.nState ? root.nState.hasOpenPages && !PageCompRegistry.isRootPage(root.nState.currentPageIdx, root.nState.activeSubPageKey) : false)
                 asynchronous: true
                 sourceComponent: IconButton {
                     icon: "arrow_back"
@@ -394,8 +403,6 @@ ColumnLayout {
             topMargin: 0
             bottomMargin: Tokens.padding.large
 
-            // The trailing space is what lets the last row scroll clear of the
-            // window edge instead of being cut in half at the bottom.
             contentHeight: root.scrollable ? (root.contentChild?.implicitHeight ?? 0) + Tokens.padding.large : height
             contentItem.children: [root.contentChild]
         }

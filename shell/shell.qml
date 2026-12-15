@@ -46,6 +46,7 @@ ShellRoot {
     property var _calendarInit: null
     property var _focusInit: null
     property var _accessibilityInit: null
+    property var _pluginStoreInit: null
 
     settings.watchFiles: false
 
@@ -76,7 +77,15 @@ ShellRoot {
 
     Background {}
 
-    EditModeOverlay {}
+    Loader {
+        active: ContextMenuStore.editMode || WidgetEditor.active
+        source: active ? Qt.resolvedUrl("modules/background/EditModeOverlay.qml") : ""
+
+        onActiveChanged: {
+            if (!active)
+                Qt.callLater(() => CUtils.trimComponentCache());
+        }
+    }
 
     Drawers {}
 
@@ -107,7 +116,7 @@ ShellRoot {
     IpcHandler {
         function lock(): void {
             Audio.playLock();
-            LockFrost.frost(() => Quickshell.execDetached(["loginctl", "lock-session"]));
+            Quickshell.execDetached(["loginctl", "lock-session"]);
         }
 
         function unlock(): void {
@@ -119,7 +128,6 @@ ShellRoot {
 
     Shortcuts {}
     ScreenCorners {}
-    LockFrost {}
 
     Timer {
         id: deferredStartup
@@ -142,11 +150,12 @@ ShellRoot {
             root._calendarInit = CalendarEvents;
             root._focusInit = Focus;
             root._accessibilityInit = Accessibility;
+            root._pluginStoreInit = PluginStore;
         }
     }
 
     Services.StartupTasks {}
-    WhatsNew.WhatsNewWindow {}
+    WhatsNew.WhatsNewGate {}
 
     Process {
         id: bbdxCheckProcess

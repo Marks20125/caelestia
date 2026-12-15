@@ -5,10 +5,6 @@ import QtQuick.Effects
 import qs.components.effects
 import qs.services
 
-// The icon of a FileEntry, tinted when Material You icons are on and falling
-// back to the system theme when the bundled set has no match. Optionally
-// clipped to a rounded square: full-bleed square icons get rounded corners
-// while shaped icons on a transparent background are left as they are.
 Item {
     id: root
 
@@ -29,13 +25,13 @@ Item {
         id: image
 
         anchors.fill: parent
-        source: !root.entry ? "" : root.failed ? root.entry.fallbackIconSource() : root.entry.iconSource(root.materialYou)
+        source: !root.entry || !root.visible ? "" : root.failed ? root.entry.fallbackIconSource() : root.entry.iconSource(root.materialYou)
         sourceSize.width: width
         sourceSize.height: height
         fillMode: Image.PreserveAspectFit
         asynchronous: true
         visible: !clip.active
-        layer.enabled: root.tinted
+        layer.enabled: root.visible && root.tinted
         layer.effect: Colouriser {
             sourceColor: "black"
             colorizationColor: {
@@ -47,17 +43,17 @@ Item {
         }
 
         onStatusChanged: {
-            if (status === Image.Error && root.materialYou && !root.failed)
+            // A picture that cannot be read falls back to the generic image icon.
+            if (status === Image.Error && (root.materialYou || root.entry?.isImage) && !root.failed)
                 root.failed = true;
         }
     }
 
-    // Tinted icons are glyphs, so only full-colour icons get the corners.
     Loader {
         id: clip
 
         anchors.fill: parent
-        active: root.rounded && !root.tinted && image.status === Image.Ready
+        active: root.visible && root.rounded && !root.tinted && image.status === Image.Ready
 
         sourceComponent: MultiEffect {
             source: image
@@ -68,13 +64,25 @@ Item {
         }
     }
 
-    Rectangle {
+    Item {
         id: mask
 
         anchors.fill: parent
-        radius: width * 0.24
         visible: false
-        layer.enabled: true
+        layer.enabled: clip.active
         layer.smooth: true
+
+        Rectangle {
+            anchors.centerIn: parent
+            width: image.paintedWidth > 0 ? image.paintedWidth : parent.width
+            height: image.paintedHeight > 0 ? image.paintedHeight : parent.height
+            radius: Math.min(width, height) * 0.24
+        }
+    }
+
+    Connections {
+        target: DesktopLayout
+
+        onShowPreviewsChanged: root.failed = false
     }
 }
