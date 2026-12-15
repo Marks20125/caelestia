@@ -1612,7 +1612,7 @@
 <context>
     <name>AppList</name>
     <message>
-        <location filename="../modules/launcher/AppList.qml" line="+64"/>
+        <location filename="../modules/launcher/AppList.qml" line="+83"/>
         <source>Search %1 for &quot;%2&quot;</source>
         <translation>Buscar %1 por &quot;%2&quot;</translation>
     </message>
@@ -2731,16 +2731,6 @@
     </message>
     <message>
         <location line="+1"/>
-        <source>Keyboard layout</source>
-        <translation>Distribución del teclado</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Notifications</source>
-        <translation>Notificaciones</translation>
-    </message>
-    <message>
-        <location line="+1"/>
         <source>CPU</source>
         <translation>CPU</translation>
     </message>
@@ -2823,6 +2813,11 @@
         <location line="+1"/>
         <source>Weather</source>
         <translation>Tiempo</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Clipboard</source>
+        <translation type="unfinished">Portapapeles</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -3438,6 +3433,11 @@
         <location line="+1"/>
         <source>Notifications</source>
         <translation>Notificaciones</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Clipboard</source>
+        <translation type="unfinished">Portapapeles</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -4946,6 +4946,69 @@
     </message>
 </context>
 <context>
+    <name>ClipboardPage</name>
+    <message>
+        <location filename="../modules/nexus/pages/services/ClipboardPage.qml" line="+18"/>
+        <source>Bar popout</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Launcher</source>
+        <translation>Lanzador</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Clipboard</source>
+        <translation>Portapapeles</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Behavior</source>
+        <translation>Comportamiento</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Default clipboard</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Which clipboard panel Meta+V opens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Bar status icon</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show the clipboard icon in the bar status pill</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Max clipboard entries</source>
+        <translation>Máximo de entradas del portapapeles</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Number of copied items kept in history</source>
+        <translation>Número de elementos copiados que se conservan en el historial</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Confirm clear</source>
+        <translation>Confirmar borrado</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Ask before clearing the clipboard history</source>
+        <translation>Preguntar antes de borrar el historial del portapapeles</translation>
+    </message>
+</context>
+<context>
     <name>ColourSelect</name>
     <message>
         <location filename="../modules/nexus/pages/wallandstyle/ColourSelect.qml" line="+39"/>
@@ -5002,7 +5065,7 @@
 <context>
     <name>Content</name>
     <message>
-        <location filename="../modules/bar/popouts/Content.qml" line="+86"/>
+        <location filename="../modules/bar/popouts/Content.qml" line="+87"/>
         <source>Greeter settings</source>
         <translation>Configuración de la pantalla de bienvenida</translation>
     </message>
@@ -5012,7 +5075,7 @@
         <location line="+19"/>
         <location line="+12"/>
         <location line="+12"/>
-        <location line="+154"/>
+        <location line="+161"/>
         <location line="+29"/>
         <location line="+12"/>
         <location line="+12"/>
@@ -5025,7 +5088,7 @@
         <translation>Elementos y módulos</translation>
     </message>
     <message>
-        <location line="-324"/>
+        <location line="-331"/>
         <source>Clock settings</source>
         <translation>Configuración del reloj</translation>
     </message>
@@ -5045,7 +5108,7 @@
         <translation>Configuración de los iconos de estado</translation>
     </message>
     <message>
-        <location line="+154"/>
+        <location line="+161"/>
         <source>Workspaces settings</source>
         <translation>Configuración de los espacios de trabajo</translation>
     </message>
@@ -5234,6 +5297,26 @@
         <location line="+3"/>
         <source>News</source>
         <translation>Noticias</translation>
+    </message>
+    <message>
+        <location filename="../modules/clipboard/Content.qml" line="+137"/>
+        <source>Search clipboard history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+99"/>
+        <source>Clipboard history needs cliphist. Install it to keep a history of what you copy.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Nothing matches that search</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>The clipboard is empty</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7604,7 +7687,7 @@ Pulsa para continuar</translation>
 <context>
     <name>FolderContents</name>
     <message>
-        <location filename="../components/filedialog/FolderContents.qml" line="+63"/>
+        <location filename="../components/filedialog/FolderContents.qml" line="+64"/>
         <source>This folder is empty</source>
         <translation>Esta carpeta está vacía</translation>
     </message>
@@ -9070,7 +9153,12 @@ Pulsa para continuar</translation>
         <translation>Activado</translation>
     </message>
     <message>
-        <location line="+45"/>
+        <location line="+8"/>
+        <source>Modern brings flair while Classic keeps minimalism.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
         <source>Use alternative logo</source>
         <translation>Usar logotipo alternativo</translation>
     </message>
@@ -9095,7 +9183,37 @@ Pulsa para continuar</translation>
         <translation>Seleccionar un logotipo personalizado</translation>
     </message>
     <message>
-        <location line="-47"/>
+        <location line="+77"/>
+        <source>Show the categorized app grid in the launcher when the search field is empty.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Search the system with KRunner</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>See system-wide results without typing &gt;search.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Default gives categories, Simple gives all apps &amp; Compact follows minimalism.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Chooste how to show app names that are too long for the tile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Shutdown, sleep, logout, restart right from the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-156"/>
         <location line="+48"/>
         <source>Image files</source>
         <translation>Archivos de imagen</translation>
@@ -9116,12 +9234,7 @@ Pulsa para continuar</translation>
         <translation>Estilo del lanzador</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Classic: the session buttons under the search field. Modern: your profile picture on top of the launcher, with the session menu in the top right corner</source>
-        <translation>Clásico: los botones de sesión debajo del campo de búsqueda. Moderno: tu imagen de perfil encima del lanzador, con el menú de sesión en la esquina superior derecha</translation>
-    </message>
-    <message>
-        <location line="+8"/>
+        <location line="+9"/>
         <source>Custom avatar</source>
         <translation>Avatar personalizado</translation>
     </message>
@@ -9196,42 +9309,22 @@ Pulsa para continuar</translation>
         <translation>Explorar aplicaciones cuando la búsqueda esté vacía</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Show the categorized app grid in the launcher when the search field is empty</source>
-        <translation>Mostrar la cuadrícula de aplicaciones por categorías en el lanzador cuando el campo de búsqueda esté vacío</translation>
-    </message>
-    <message>
-        <location line="+7"/>
+        <location line="+16"/>
         <source>App browser layout</source>
         <translation>Diseño del explorador de aplicaciones</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Default: a sidebar of categories next to the apps. Simple: full-width app grid with favourites on top. Compact: vertical list of apps like search results</source>
-        <translation>Predeterminado: un panel lateral de categorías junto a las aplicaciones. Simple: una cuadrícula de ancho completo con las favoritas arriba. Compacto: una lista vertical de aplicaciones como los resultados de búsqueda</translation>
-    </message>
-    <message>
-        <location line="+7"/>
+        <location line="+8"/>
         <source>Truncated app names</source>
         <translation>Nombres de app truncados</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>How to show app names that are too long for the tile: a hover tooltip, shrinking the icon to make room for a second line, or flipping the icon away to show the full name</source>
-        <translation>Cómo enseñar nombres de aplicaciones que son demasiado largos para el título: un tooltip al pasar el cursor, hacer el icono más pequeño para que quepa una segunda línea, o quitar el icono para enseñar el nombre completo</translation>
-    </message>
-    <message>
-        <location line="+7"/>
+        <location line="+8"/>
         <source>Show power menu</source>
         <translation>Mostrar menú de apagado</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Show the quick session controls (shutdown, sleep, logout): under the search field in the classic style, in the top right menu in the modern one</source>
-        <translation>Mostrar los controles rápidos de sesión (apagar, suspender, cerrar sesión): debajo del campo de búsqueda en el estilo clásico, en la esquina superior derecha en el moderno</translation>
-    </message>
-    <message>
-        <location line="+7"/>
+        <location line="+8"/>
         <source>Max items shown</source>
         <translation>Máximo de elementos mostrados</translation>
     </message>
@@ -9272,31 +9365,6 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+10"/>
-        <source>Clipboard</source>
-        <translation>Portapapeles</translation>
-    </message>
-    <message>
-        <location line="+5"/>
-        <source>Max clipboard entries</source>
-        <translation>Máximo de entradas del portapapeles</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Number of copied items kept in history</source>
-        <translation>Número de elementos copiados que se conservan en el historial</translation>
-    </message>
-    <message>
-        <location line="+11"/>
-        <source>Confirm clear</source>
-        <translation>Confirmar borrado</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Ask before clearing the clipboard history</source>
-        <translation>Preguntar antes de borrar el historial del portapapeles</translation>
-    </message>
-    <message>
-        <location line="+7"/>
         <source>Behavior</source>
         <translation>Comportamiento</translation>
     </message>
@@ -9432,7 +9500,7 @@ Pulsa para continuar</translation>
         <translation>Restaurar la disposición predeterminada de los componentes de la barra de tareas</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+209"/>
         <source>All components active</source>
         <translation>Todos los componentes activos</translation>
     </message>
@@ -10000,7 +10068,7 @@ Pulsa para continuar</translation>
 <context>
     <name>MediaCard</name>
     <message>
-        <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/MediaCard.qml" line="+72"/>
+        <location filename="../../src/kde/shells/caelestia.desktop/contents/lockscreen/components/MediaCard.qml" line="+76"/>
         <source>Nothing playing</source>
         <translation>No hay nada en reproducción</translation>
     </message>
@@ -10100,12 +10168,12 @@ Pulsa para continuar</translation>
         <translation>Mostrar perfiles VPN</translation>
     </message>
     <message>
-        <location line="+25"/>
+        <location line="+24"/>
         <source>Rescan networks</source>
         <translation>Volver a buscar redes</translation>
     </message>
     <message>
-        <location line="+422"/>
+        <location line="+416"/>
         <source>Unknown</source>
         <translation>Desconocido</translation>
     </message>
@@ -12009,11 +12077,12 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+2"/>
+        <location line="+11"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-10"/>
         <source>Islands, Pitch Black, Transparency</source>
         <translation>Islas, negro absoluto y transparencia</translation>
     </message>
@@ -12023,7 +12092,7 @@ Pulsa para continuar</translation>
         <translation>Difuminado de la UI, opacidad, modo de bisel negro absoluto, fuentes, y radio de las esquinas</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+18"/>
         <source>Nexus settings</source>
         <translation>Configuración de Nexus</translation>
     </message>
@@ -12270,7 +12339,8 @@ Pulsa para continuar</translation>
         <translation>Tiempo</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-112"/>
+        <location line="+113"/>
         <location line="+234"/>
         <source>Performance</source>
         <translation>Rendimiento</translation>
@@ -12346,7 +12416,22 @@ Pulsa para continuar</translation>
         <translation>Vista general</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-157"/>
+        <source>Preset active — restore available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Visual presets</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Quality and performance presets for transparency, blur, animations and the compositor&apos;s effects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+159"/>
         <source>Window overview, workspace thumbnails, and gesture hot corners</source>
         <translation>Vista de ventanas, miniaturas de espacio de trabajo, y esquinas para gestos</translation>
     </message>
@@ -12691,6 +12776,26 @@ Pulsa para continuar</translation>
         <location line="+1"/>
         <source>Nearby file sharing over Wi-Fi and Bluetooth to Android and Linux devices</source>
         <translation>Compartir archivos por Wi-Fi y Bluetooth a dispositivos Android y Linux cercanos</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Clipboard</source>
+        <translation type="unfinished">Portapapeles</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Tools</source>
+        <translation type="unfinished">Herramientas</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>History limit, clear confirmation, and default panel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Clipboard history panel, bar icon, and Meta+V target</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+7"/>
@@ -13130,12 +13235,12 @@ Pulsa para continuar</translation>
     <message>
         <location line="+6"/>
         <location line="+563"/>
-        <location line="+2063"/>
+        <location line="+2084"/>
         <source>Mode</source>
         <translation>Modo</translation>
     </message>
     <message>
-        <location line="-2620"/>
+        <location line="-2641"/>
         <source>Color intensity</source>
         <translation>Intensidad del color</translation>
     </message>
@@ -13358,12 +13463,12 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+3101"/>
+        <location line="+3122"/>
         <source>Transparency</source>
         <translation>Transparencia</translation>
     </message>
     <message>
-        <location line="-3100"/>
+        <location line="-3121"/>
         <source>Enable transparency across the shell</source>
         <translation>Activar la transparencia en todo el shell</translation>
     </message>
@@ -13496,12 +13601,12 @@ Pulsa para continuar</translation>
         <location line="+1"/>
         <location line="+6"/>
         <location line="+7"/>
-        <location line="+1773"/>
+        <location line="+1794"/>
         <source>Apps</source>
         <translation>Aplicaciones</translation>
     </message>
     <message>
-        <location line="-1781"/>
+        <location line="-1802"/>
         <source>All apps</source>
         <translation>Todas las aplicaciones</translation>
     </message>
@@ -13531,12 +13636,12 @@ Pulsa para continuar</translation>
         <location line="+7"/>
         <location line="+6"/>
         <location line="+7"/>
-        <location line="+2391"/>
+        <location line="+2412"/>
         <source>Discord Rich Presence</source>
         <translation>Presencia enriquecida de Discord</translation>
     </message>
     <message>
-        <location line="-2413"/>
+        <location line="-2434"/>
         <source>Auto-detect Steam games</source>
         <translation>Detectar automáticamente los juegos de Steam</translation>
     </message>
@@ -13609,7 +13714,7 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+2478"/>
+        <location line="+2499"/>
         <location line="+7"/>
         <location line="+6"/>
         <location line="+6"/>
@@ -13624,7 +13729,7 @@ Pulsa para continuar</translation>
         <translation>Sonidos</translation>
     </message>
     <message>
-        <location line="-2533"/>
+        <location line="-2554"/>
         <source>Muted notification apps</source>
         <translation>Aplicaciones con notificaciones silenciadas</translation>
     </message>
@@ -13652,12 +13757,12 @@ Pulsa para continuar</translation>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+340"/>
-        <location line="+2180"/>
+        <location line="+2201"/>
         <source>Clock</source>
         <translation>Reloj</translation>
     </message>
     <message>
-        <location line="-2542"/>
+        <location line="-2563"/>
         <source>Show date</source>
         <translation>Mostrar fecha</translation>
     </message>
@@ -13705,7 +13810,7 @@ Pulsa para continuar</translation>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+284"/>
-        <location line="+597"/>
+        <location line="+625"/>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
@@ -13739,30 +13844,30 @@ Pulsa para continuar</translation>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
-        <location line="+1352"/>
+        <location line="+1345"/>
         <source>Dock</source>
         <translation>Dock</translation>
     </message>
     <message>
-        <location line="-2515"/>
-        <location line="+1049"/>
+        <location line="-2536"/>
+        <location line="+1077"/>
         <source>Icon size</source>
         <translation>Tamaño de los iconos</translation>
     </message>
     <message>
-        <location line="-1048"/>
+        <location line="-1076"/>
         <source>Size of app icons in the dock</source>
         <translation>Tamaño de los iconos de las aplicaciones en el dock</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+422"/>
-        <location line="+690"/>
+        <location line="+718"/>
         <source>Recolor icons</source>
         <translation>Recolorear iconos</translation>
     </message>
     <message>
-        <location line="-1111"/>
+        <location line="-1139"/>
         <source>Recolor application icons using the system theme</source>
         <translation>Recolorear los iconos de las aplicaciones usando el tema del sistema</translation>
     </message>
@@ -13778,42 +13883,42 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+979"/>
-        <location line="+1437"/>
+        <location line="+1007"/>
+        <location line="+1430"/>
         <source>Filter by current desktop</source>
         <translation>Filtrar por escritorio actual</translation>
     </message>
     <message>
-        <location line="-2415"/>
+        <location line="-2436"/>
         <source>Only show applications and windows belonging to the active virtual desktop</source>
         <translation>Mostrar solo las aplicaciones y ventanas que pertenecen al escritorio virtual activo</translation>
     </message>
     <message>
         <location line="+13"/>
-        <location line="+958"/>
+        <location line="+986"/>
         <source>Window grouping</source>
         <translation>Agrupación de ventanas</translation>
     </message>
     <message>
-        <location line="-957"/>
+        <location line="-985"/>
         <source>How windows of one app share a dock icon: grouped, pinned icon holds the first window only, or every window on its own icon</source>
         <translation>Cómo comparten las ventanas de una aplicación el icono del dock: agrupadas, el icono fijado muestra solo la primera ventana, o cada ventana en su propio icono</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+965"/>
-        <location line="+1437"/>
+        <location line="+993"/>
+        <location line="+1430"/>
         <source>Preview window on desktop</source>
         <translation>Previsualizar ventana en el escritorio</translation>
     </message>
     <message>
-        <location line="-2401"/>
-        <location line="+965"/>
+        <location line="-2422"/>
+        <location line="+993"/>
         <source>Highlight and show the window itself on the workspace while hovering over dock previews</source>
         <translation>Resaltar y mostrar la ventana en el espacio de trabajo al pasar el cursor sobre las vistas previas del Dock</translation>
     </message>
     <message>
-        <location line="-959"/>
+        <location line="-987"/>
         <source>Component background</source>
         <translation>Fondo del componente</translation>
     </message>
@@ -13825,12 +13930,12 @@ Pulsa para continuar</translation>
     <message>
         <location line="+1"/>
         <location line="+283"/>
-        <location line="+2180"/>
+        <location line="+2201"/>
         <source>GitHub</source>
         <translation>GitHub</translation>
     </message>
     <message>
-        <location line="-2457"/>
+        <location line="-2478"/>
         <location line="+6"/>
         <location line="+7"/>
         <location line="+7"/>
@@ -13854,19 +13959,19 @@ Pulsa para continuar</translation>
         <location line="+6"/>
         <location line="+6"/>
         <location line="+96"/>
-        <location line="+2192"/>
+        <location line="+2213"/>
         <source>Greeter</source>
         <translation>Pantalla de bienvenida</translation>
     </message>
     <message>
-        <location line="-2422"/>
+        <location line="-2443"/>
         <source>Inverted</source>
         <translation>Invertido</translation>
     </message>
     <message>
-        <location line="+524"/>
+        <location line="+552"/>
         <location line="+901"/>
-        <location line="+511"/>
+        <location line="+504"/>
         <location line="+28"/>
         <location line="+296"/>
         <location line="+257"/>
@@ -13875,7 +13980,7 @@ Pulsa para continuar</translation>
         <translation>Mostrar al pasar el cursor</translation>
     </message>
     <message>
-        <location line="-2382"/>
+        <location line="-2403"/>
         <source>Popout on hover</source>
         <translation>Ventana emergente al pasar el cursor</translation>
     </message>
@@ -14022,12 +14127,12 @@ Pulsa para continuar</translation>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
-        <location line="+361"/>
+        <location line="+389"/>
         <source>Media</source>
         <translation>Multimedia</translation>
     </message>
     <message>
-        <location line="-398"/>
+        <location line="-426"/>
         <source>Show visualiser</source>
         <translation>Mostrar el visualizador</translation>
     </message>
@@ -14103,13 +14208,13 @@ Pulsa para continuar</translation>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
-        <location line="+339"/>
-        <location line="+1913"/>
+        <location line="+367"/>
+        <location line="+1906"/>
         <source>Performance</source>
         <translation>Rendimiento</translation>
     </message>
     <message>
-        <location line="-2268"/>
+        <location line="-2289"/>
         <source>Show values</source>
         <translation>Mostrar valores</translation>
     </message>
@@ -14170,12 +14275,12 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="-67"/>
-        <location line="+367"/>
+        <location line="+395"/>
         <source>Battery</source>
         <translation>Batería</translation>
     </message>
     <message>
-        <location line="-361"/>
+        <location line="-389"/>
         <location line="+224"/>
         <location line="+1"/>
         <location line="+7"/>
@@ -14190,8 +14295,8 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+361"/>
-        <location line="+1050"/>
+        <location line="+389"/>
+        <location line="+1043"/>
         <location line="+6"/>
         <location line="+6"/>
         <location line="+6"/>
@@ -14203,8 +14308,8 @@ Pulsa para continuar</translation>
         <translation>Red</translation>
     </message>
     <message>
-        <location line="-1449"/>
-        <location line="+1560"/>
+        <location line="-1470"/>
+        <location line="+1581"/>
         <location line="+6"/>
         <location line="+6"/>
         <location line="+6"/>
@@ -14212,7 +14317,7 @@ Pulsa para continuar</translation>
         <translation>Notificaciones</translation>
     </message>
     <message>
-        <location line="-1572"/>
+        <location line="-1593"/>
         <source>Peripheral battery</source>
         <translation>Batería de periféricos</translation>
     </message>
@@ -14228,13 +14333,13 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+2144"/>
+        <location line="+2165"/>
         <location line="+190"/>
         <source>Now playing</source>
         <translation>Reproduciendo ahora</translation>
     </message>
     <message>
-        <location line="-2328"/>
+        <location line="-2349"/>
         <source>Show screenshot buttons</source>
         <translation>Mostrar botones de captura</translation>
     </message>
@@ -14247,12 +14352,12 @@ Pulsa para continuar</translation>
         <location line="+1"/>
         <location line="+7"/>
         <location line="+7"/>
-        <location line="+2461"/>
+        <location line="+2482"/>
         <source>Screen Capture</source>
         <translation>Captura de pantalla</translation>
     </message>
     <message>
-        <location line="-2470"/>
+        <location line="-2491"/>
         <source>Show recording buttons</source>
         <translation>Mostrar botones de grabación</translation>
     </message>
@@ -14273,34 +14378,34 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+12"/>
-        <location line="+1347"/>
+        <location line="+1368"/>
         <source>Wi-Fi</source>
         <translation>Wi-Fi</translation>
     </message>
     <message>
-        <location line="-1346"/>
+        <location line="-1367"/>
         <source>Show the Wi-Fi icon alongside the network icon</source>
         <translation>Mostrar el icono de Wi-Fi junto al icono de red</translation>
     </message>
     <message>
         <location line="-6"/>
         <location line="+7"/>
-        <location line="+2085"/>
+        <location line="+2106"/>
         <source>Status icons</source>
         <translation>Iconos de estado</translation>
     </message>
     <message>
-        <location line="-2078"/>
+        <location line="-2099"/>
         <location line="+6"/>
         <location line="+6"/>
         <location line="+7"/>
         <location line="+7"/>
-        <location line="+2046"/>
+        <location line="+2067"/>
         <source>Tray</source>
         <translation>Bandeja del sistema</translation>
     </message>
     <message>
-        <location line="-2055"/>
+        <location line="-2076"/>
         <source>Compact</source>
         <translation>Compacto</translation>
     </message>
@@ -14318,7 +14423,7 @@ Pulsa para continuar</translation>
     <message>
         <location line="+1"/>
         <location line="+6"/>
-        <location line="+2082"/>
+        <location line="+2103"/>
         <location line="+262"/>
         <location line="+6"/>
         <location line="+6"/>
@@ -14326,32 +14431,32 @@ Pulsa para continuar</translation>
         <translation>Actualizaciones</translation>
     </message>
     <message>
-        <location line="-2357"/>
+        <location line="-2378"/>
         <source>Turn on update checking</source>
         <translation>Activar la comprobación de actualizaciones</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+939"/>
+        <location line="+967"/>
         <source>Temperature</source>
         <translation>Temperatura</translation>
     </message>
     <message>
-        <location line="-938"/>
-        <location line="+939"/>
+        <location line="-966"/>
+        <location line="+967"/>
         <source>Units for weather temperatures</source>
         <translation>Unidades para la temperatura del clima</translation>
     </message>
     <message>
-        <location line="-938"/>
+        <location line="-966"/>
         <location line="+6"/>
-        <location line="+156"/>
-        <location line="+1901"/>
+        <location line="+184"/>
+        <location line="+1894"/>
         <source>Weather</source>
         <translation>Tiempo</translation>
     </message>
     <message>
-        <location line="-2058"/>
+        <location line="-2079"/>
         <source>Location</source>
         <translation>Localización</translation>
     </message>
@@ -14376,13 +14481,13 @@ Pulsa para continuar</translation>
         <location line="+6"/>
         <location line="+6"/>
         <location line="+7"/>
-        <location line="+1937"/>
+        <location line="+1958"/>
         <location line="+174"/>
         <source>Workspaces</source>
         <translation>Espacios de trabajo</translation>
     </message>
     <message>
-        <location line="-2165"/>
+        <location line="-2186"/>
         <source>Active indicator</source>
         <translation>Indicador activo</translation>
     </message>
@@ -14449,12 +14554,12 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+12"/>
-        <location line="+1613"/>
+        <location line="+1634"/>
         <source>Discoverable</source>
         <translation>Visible para otros dispositivos</translation>
     </message>
     <message>
-        <location line="-1612"/>
+        <location line="-1633"/>
         <source>Allow nearby devices to find this one</source>
         <translation>Permitir que los dispositivos cercanos encuentren este dispositivo</translation>
     </message>
@@ -14470,12 +14575,12 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+615"/>
+        <location line="+643"/>
         <source>Name</source>
         <translation>Nombre</translation>
     </message>
     <message>
-        <location line="-614"/>
+        <location line="-642"/>
         <location line="+6"/>
         <location line="+7"/>
         <source>Calendar</source>
@@ -14498,9 +14603,37 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
+        <source>Default clipboard</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Which clipboard panel Meta+V opens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <location line="+7"/>
+        <location line="+7"/>
+        <location line="+7"/>
+        <source>Clipboard</source>
+        <translation type="unfinished">Portapapeles</translation>
+    </message>
+    <message>
+        <location line="-16"/>
+        <source>Bar status icon</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show the clipboard icon in the bar status pill</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
         <location line="+298"/>
         <location line="+551"/>
-        <location line="+521"/>
+        <location line="+514"/>
         <location line="+338"/>
         <location line="+28"/>
         <location line="+502"/>
@@ -14508,16 +14641,16 @@ Pulsa para continuar</translation>
         <translation>Activado</translation>
     </message>
     <message>
-        <location line="-2237"/>
+        <location line="-2230"/>
         <location line="+7"/>
         <location line="+901"/>
-        <location line="+1330"/>
+        <location line="+1323"/>
         <location line="+7"/>
         <source>Reveal when the cursor reaches the screen edge</source>
         <translation>Mostrar cuando el cursor llegue al borde de la pantalla</translation>
     </message>
     <message>
-        <location line="-2244"/>
+        <location line="-2237"/>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
@@ -14600,18 +14733,18 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+1434"/>
+        <location line="+1427"/>
         <source>Ambient color mode</source>
         <translation>Modo de color ambiente</translation>
     </message>
     <message>
-        <location line="-1428"/>
-        <location line="+1434"/>
+        <location line="-1421"/>
+        <location line="+1427"/>
         <source>Ambient glow opacity</source>
         <translation>Opacidad del brillo ambiente</translation>
     </message>
     <message>
-        <location line="-1428"/>
+        <location line="-1421"/>
         <source>Welcome splash</source>
         <translation>Pantalla de bienvenida</translation>
     </message>
@@ -14622,12 +14755,12 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+12"/>
-        <location line="+1574"/>
+        <location line="+1567"/>
         <source>GPU</source>
         <translation>GPU</translation>
     </message>
     <message>
-        <location line="-1568"/>
+        <location line="-1561"/>
         <source>CPU</source>
         <translation>CPU</translation>
     </message>
@@ -14638,39 +14771,39 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+1724"/>
+        <location line="+1717"/>
         <source>Storage</source>
         <translation>Almacenamiento</translation>
     </message>
     <message>
-        <location line="-1712"/>
-        <location line="+822"/>
-        <location line="+1296"/>
+        <location line="-1705"/>
+        <location line="+829"/>
+        <location line="+1282"/>
         <source>Hover trigger depth</source>
         <translation>Profundidad del activador al pasar el cursor</translation>
     </message>
     <message>
-        <location line="-2117"/>
+        <location line="-2110"/>
         <source>Distance in from the screen edge that opens the dashboard</source>
         <translation>Distancia desde el borde de la pantalla que abre el panel</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+822"/>
-        <location line="+1296"/>
+        <location line="+829"/>
+        <location line="+1282"/>
         <source>Hover trigger width</source>
         <translation>Ancho del activador al pasar el cursor</translation>
     </message>
     <message>
-        <location line="-2117"/>
+        <location line="-2110"/>
         <source>How much of the top edge opens the dashboard, as a percentage of its width</source>
         <translation>Porcentaje del borde superior que abre el panel, según su ancho</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+252"/>
-        <location line="+570"/>
-        <location line="+491"/>
+        <location line="+577"/>
+        <location line="+477"/>
         <location line="+261"/>
         <location line="+35"/>
         <location line="+250"/>
@@ -14679,7 +14812,7 @@ Pulsa para continuar</translation>
         <translation>Umbral de arrastre</translation>
     </message>
     <message>
-        <location line="-2117"/>
+        <location line="-2110"/>
         <source>Pixels dragged before the dashboard opens</source>
         <translation>Píxeles que se deben arrastrar antes de abrir el panel</translation>
     </message>
@@ -14952,12 +15085,12 @@ Pulsa para continuar</translation>
         <location line="+1"/>
         <location line="+7"/>
         <location line="+6"/>
-        <location line="+753"/>
+        <location line="+746"/>
         <source>Focus Sessions</source>
         <translation>Sesiones de concentración</translation>
     </message>
     <message>
-        <location line="-761"/>
+        <location line="-754"/>
         <source>Follow the calendar</source>
         <translation>Seguir el calendario</translation>
     </message>
@@ -15044,12 +15177,12 @@ Pulsa para continuar</translation>
     <message>
         <location line="+6"/>
         <location line="+1"/>
-        <location line="+531"/>
+        <location line="+524"/>
         <source>Hotspot</source>
         <translation>Punto de acceso</translation>
     </message>
     <message>
-        <location line="-526"/>
+        <location line="-519"/>
         <location line="+2"/>
         <location line="+7"/>
         <location line="+7"/>
@@ -15313,13 +15446,7 @@ Pulsa para continuar</translation>
         <translation>Cómo se muestra la hora en todo el shell</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+7"/>
-        <source>Classic: the session buttons under the search field. Modern: your profile picture on top of the launcher, with the session menu in the top right corner</source>
-        <translation>Clásico: los botones de sesión debajo del campo de búsqueda. Moderno: tu imagen de perfil encima del lanzador, con el menú de sesión en la esquina superior derecha</translation>
-    </message>
-    <message>
-        <location line="-1"/>
+        <location line="+13"/>
         <source>Launcher style</source>
         <translation>Estilo del lanzador</translation>
     </message>
@@ -15340,12 +15467,7 @@ Pulsa para continuar</translation>
         <translation>Usar el logotipo de Caelestia o una imagen personalizada en lugar del logotipo de tu distribución</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <source>Show the quick session controls (shutdown, sleep, logout): under the search field in the classic style, in the top right menu in the modern one</source>
-        <translation>Mostrar los controles rápidos de sesión (apagar, suspender, cerrar sesión): debajo del campo de búsqueda en el estilo clásico, en la esquina superior derecha en el moderno</translation>
-    </message>
-    <message>
-        <location line="-86"/>
+        <location line="-26"/>
         <location line="+7"/>
         <location line="+6"/>
         <location line="+7"/>
@@ -15359,9 +15481,8 @@ Pulsa para continuar</translation>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
+        <location line="+7"/>
         <location line="+6"/>
-        <location line="+7"/>
-        <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
@@ -15377,19 +15498,19 @@ Pulsa para continuar</translation>
         <translation>Lanzador</translation>
     </message>
     <message>
-        <location line="-1581"/>
-        <location line="+1056"/>
+        <location line="-1602"/>
+        <location line="+1084"/>
         <source>Launch animation style</source>
         <translation>Animación de inicio</translation>
     </message>
     <message>
-        <location line="-1055"/>
-        <location line="+1056"/>
+        <location line="-1083"/>
+        <location line="+1084"/>
         <source>Animation or indicator style when an application is launching</source>
         <translation>Animación o estilo de indicador cuando una aplicación se está iniciando</translation>
     </message>
     <message>
-        <location line="-1145"/>
+        <location line="-1173"/>
         <location line="+128"/>
         <source>Enable popout</source>
         <translation>Activar ventana emergente</translation>
@@ -15409,12 +15530,12 @@ Pulsa para continuar</translation>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+349"/>
-        <location line="+2180"/>
+        <location line="+2201"/>
         <source>App menu</source>
         <translation>Menú de aplicaciones</translation>
     </message>
     <message>
-        <location line="-2573"/>
+        <location line="-2594"/>
         <source>Show application icon</source>
         <translation>Mostrar icono de aplicación</translation>
     </message>
@@ -15509,7 +15630,7 @@ Pulsa para continuar</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+506"/>
+        <location line="+534"/>
         <source>Enable dock panel</source>
         <translation>Activar panel del dock</translation>
     </message>
@@ -15520,12 +15641,12 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+1642"/>
+        <location line="+1635"/>
         <source>Screen edge</source>
         <translation>Borde de la pantalla</translation>
     </message>
     <message>
-        <location line="-1641"/>
+        <location line="-1634"/>
         <source>Position of the floating dock on the screen</source>
         <translation>Posición del dock flotante en pantalla</translation>
     </message>
@@ -15606,12 +15727,12 @@ Pulsa para continuar</translation>
     </message>
     <message>
         <location line="+13"/>
-        <location line="+1537"/>
+        <location line="+1530"/>
         <source>Island mode</source>
         <translation>Modo isla</translation>
     </message>
     <message>
-        <location line="-1536"/>
+        <location line="-1529"/>
         <source>Detach the dock from screen edges into a floating island pill</source>
         <translation>Separar el dock de los bordes de la pantalla creando una isla de píldora flotante</translation>
     </message>
@@ -15831,32 +15952,17 @@ Pulsa para continuar</translation>
         <translation>Explorar aplicaciones cuando la búsqueda esté vacía</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Show the categorized app grid in the launcher when the search field is empty</source>
-        <translation>Mostrar la cuadrícula de aplicaciones por categorías en el lanzador cuando el campo de búsqueda esté vacío</translation>
-    </message>
-    <message>
-        <location line="+6"/>
+        <location line="+14"/>
         <source>App browser layout</source>
         <translation>Diseño del explorador de aplicaciones</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Default: a sidebar of categories next to the apps. Simple: full-width app grid with favourites on top. Compact: vertical list of apps like search results</source>
-        <translation>Predeterminado: un panel lateral de categorías junto a las aplicaciones. Simple: una cuadrícula de ancho completo con las favoritas arriba. Compacto: una lista vertical de aplicaciones como los resultados de búsqueda</translation>
-    </message>
-    <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>Truncated app names</source>
         <translation>Nombres de app truncados</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>How to show app names that are too long for the tile: a hover tooltip, shrinking the icon to make room for a second line, or flipping the icon away to show the full name</source>
-        <translation>Cómo enseñar nombres de aplicaciones que son demasiado largos para el título: un tooltip al pasar el cursor, hacer el icono más pequeño para que quepa una segunda línea, o quitar el icono para enseñar el nombre completo</translation>
-    </message>
-    <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>Show power menu</source>
         <translation>Mostrar menú de apagado</translation>
     </message>
@@ -15887,7 +15993,7 @@ Pulsa para continuar</translation>
         <translation>Píxeles de arrastre necesarios para abrir el lanzador</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-992"/>
         <source>Max clipboard entries</source>
         <translation>Máximo de entradas del portapapeles</translation>
     </message>
@@ -15907,7 +16013,43 @@ Pulsa para continuar</translation>
         <translation>Preguntar antes de borrar el historial del portapapeles</translation>
     </message>
     <message>
+        <location line="+856"/>
+        <location line="+7"/>
+        <source>Modern brings flair while Classic keeps minimalism.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Show the categorized app grid in the launcher when the search field is empty.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+6"/>
+        <source>Search the system with KRunner</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>See system-wide results without typing &gt;search.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Default gives categories, Simple gives all apps &amp; Compact follows minimalism.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Chooste how to show app names that are too long for the tile.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Shutdown, sleep, logout, restart right from the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <location line="+724"/>
         <source>Vim keybinds</source>
         <translation>Atajos de Vim</translation>
@@ -16758,7 +16900,7 @@ Pulsa para continuar</translation>
         <translation>Entradas que se muestran en cada página del cajón</translation>
     </message>
     <message>
-        <location line="-2161"/>
+        <location line="-2154"/>
         <source>Media refresh</source>
         <translation>Actualización multimedia</translation>
     </message>
@@ -16768,7 +16910,7 @@ Pulsa para continuar</translation>
         <translation>Frecuencia de actualización de la posición multimedia (ms)</translation>
     </message>
     <message>
-        <location line="+1440"/>
+        <location line="+1433"/>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
@@ -16789,7 +16931,7 @@ Pulsa para continuar</translation>
         <translation>Servicios del sistema</translation>
     </message>
     <message>
-        <location line="-1541"/>
+        <location line="-1534"/>
         <source>System stats refresh</source>
         <translation>Actualización de estadísticas del sistema</translation>
     </message>
@@ -16799,7 +16941,7 @@ Pulsa para continuar</translation>
         <translation>Intervalo de actualización de CPU, memoria y GPU (segundos)</translation>
     </message>
     <message>
-        <location line="+1051"/>
+        <location line="+1044"/>
         <source>Wi-Fi rescan</source>
         <translation>Reescaneo de Wi-Fi</translation>
     </message>
@@ -16998,7 +17140,7 @@ Pulsa para continuar</translation>
         <translation>Pestaña mostrada al abrir el panel lateral</translation>
     </message>
     <message>
-        <location line="-2733"/>
+        <location line="-2754"/>
         <source>Show News tab</source>
         <translation>Mostrar pestaña de noticias</translation>
     </message>
@@ -17018,7 +17160,7 @@ Pulsa para continuar</translation>
         <translation>Mostrar el control de modo Caelestia en la parte inferior de las notificaciones</translation>
     </message>
     <message>
-        <location line="+2187"/>
+        <location line="+2208"/>
         <source>Show popups in fullscreen</source>
         <translation>Mostrar notifaciones emergentes en pantalla completa</translation>
     </message>
@@ -17263,8 +17405,8 @@ Pulsa para continuar</translation>
         <translation>Canal de actualizaciones</translation>
     </message>
     <message>
-        <location line="-1847"/>
-        <location line="+1607"/>
+        <location line="-1840"/>
+        <location line="+1600"/>
         <source>Dodge focused window only</source>
         <translation>Evitar solo la ventana enfocada</translation>
     </message>
@@ -17735,6 +17877,117 @@ Pulsa para continuar</translation>
     </message>
 </context>
 <context>
+    <name>PerformancePage</name>
+    <message>
+        <location filename="../modules/nexus/pages/wallandstyle/PerformancePage.qml" line="+23"/>
+        <source>Performance</source>
+        <translation>Rendimiento</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Pick how much of the shell&apos;s visual work stays on. The first preset you apply saves the values you have now, and Restore my settings brings them back.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Game Mode is on and already controls the compositor&apos;s blur and animations. Turn it off before applying a preset.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Presets</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Your settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Restore my settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Put back the values from before the preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>The values to restore are saved the first time you apply a preset.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Apply %1?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>%1 Your current values are saved first, and Restore my settings brings them back.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Apply</source>
+        <translation>Aplicar</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Restore my settings?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>This puts back every effect value from before you applied a preset, including the compositor&apos;s blur and animations.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Restore</source>
+        <translation>Restaurar</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
+    </message>
+</context>
+<context>
+    <name>PerformancePresets</name>
+    <message>
+        <location filename="../services/PerformancePresets.qml" line="+134"/>
+        <source>Quality</source>
+        <translation>Calidad</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Every effect on: transparency, animations, visualiser and the compositor&apos;s blur</source>
+        <translation>Todos los efectos activados: transparencia, animaciones, visualizador y el desenfoque del compositor</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>This turns on the shell&apos;s transparency, animations, visualiser and the compositor&apos;s blur and animations.</source>
+        <translation>Esto activa la transparencia de la shell, animaciones, visualizador y el desenfoque y animaciones del compositor.</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Performance</source>
+        <translation>Rendimiento</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Transparency, blur, animations, visualiser and overlay effects off</source>
+        <translation>La transparencia, desenfoque, animaciones, visualizador y efectos de superposición están desactivados</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>This turns off transparency, blur, animations, the visualiser and the compositor&apos;s effects.</source>
+        <translation>Esto apaga la transparencia, desenfoque, animaciones, el visualizador y los efectos del compositor.</translation>
+    </message>
+</context>
+<context>
     <name>PillOsd</name>
     <message>
         <location filename="../modules/osd/floating/PillOsd.qml" line="+101"/>
@@ -17750,7 +18003,7 @@ Pulsa para continuar</translation>
 <context>
     <name>Players</name>
     <message>
-        <location filename="../services/Players.qml" line="+252"/>
+        <location filename="../services/Players.qml" line="+298"/>
         <source>Now Playing</source>
         <translation>Reproduciendo ahora</translation>
     </message>
@@ -17760,7 +18013,7 @@ Pulsa para continuar</translation>
         <translation>%1 - %2</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+71"/>
         <source>Toggle media playback</source>
         <translation>Reproducir o pausar contenido multimedia</translation>
     </message>
@@ -18972,7 +19225,7 @@ Comprueba que %1 muestra este código antes de aceptar: %2</translation>
     <message>
         <location line="+11"/>
         <source>Session media</source>
-        <translation type="unfinished">Medios de sesión</translation>
+        <translation>Medios de sesión</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -19719,7 +19972,7 @@ Comprueba que %1 muestra este código antes de aceptar: %2</translation>
 <context>
     <name>Sidebar</name>
     <message>
-        <location filename="../components/filedialog/Sidebar.qml" line="+33"/>
+        <location filename="../components/filedialog/Sidebar.qml" line="+71"/>
         <source>Files</source>
         <translation>Archivos</translation>
     </message>
@@ -19946,12 +20199,12 @@ Comprueba que %1 muestra este código antes de aceptar: %2</translation>
         <translation>Usado</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
         <source>Storage</source>
         <translation>Almacenamiento</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+9"/>
         <source>No disks detected</source>
         <translation>No se detectaron discos</translation>
     </message>
